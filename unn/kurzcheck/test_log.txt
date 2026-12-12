@@ -1,8 +1,8 @@
-2026-12-12T10:04:04Z
+2026-12-12T10:05:44Z
 Secret TELEGRAM_TOKEN_KRYPTO_KURZCHECK: vorhanden
-Secret TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK: nicht gesetzt (optional)
+Secret TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK: leer (optional)
 [kryptofuehrerschein] Keine passende Gruppe in getUpdates (Ereignisse: 0, Gruppen gesehen: 0).
-[kryptofuehrerschein] Gruppe noch unbekannt: Bot in die Gruppe aufnehmen (als Admin).
-[kryptofuehrerschein] Telegram-Pruefung gescheitert: Bot @kursarzas_bot kennt die Gruppe noch nicht
+[kryptofuehrerschein] Gruppen-ID fehlt: Secret TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK setzen (Telegram Web oder Desktop zeigt die ID).
+[kryptofuehrerschein] Telegram-Pruefung gescheitert: Bot @kursarzas_bot gueltig, Gruppen-ID fehlt
 [kryptofuehrerschein] Drive-Ordner unlesbar: HTTP Error 401: Unauthorized
-ERGEBNIS: nicht bereit
+ERGEBNIS: unvollstaendig
