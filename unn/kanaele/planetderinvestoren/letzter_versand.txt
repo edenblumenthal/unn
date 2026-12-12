@@ -1,1 +1,1 @@
-2026-12-12T18:15:21.055175+00:00 | 2026-12-12-ledger-warnung-weitere-apps-422-adressen | message_id=3794
+2026-12-12T19:09:34.537746+00:00 | 2026-12-12-ex-openai-anthropic-sicherheit-encode | message_id=3795
