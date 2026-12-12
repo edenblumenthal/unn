@@ -3,5 +3,10 @@
     "file": "ssc-20261212T071058Z-lage-lesen-bahnsteig-kurshinweis.json",
     "message_id": 27,
     "sent_at": "2026-12-12T07:12:31.689806+00:00"
+  },
+  "2026-12-12-gedankenspiel-heimweg-verfolger": {
+    "file": "ssc-20261212T111050Z-gedankenspiel-heimweg-verfolger.json",
+    "message_id": 28,
+    "sent_at": "2026-12-12T11:14:30.610874+00:00"
   }
 }
