@@ -18,5 +18,10 @@
     "file": "pdi-20261212T120801Z-airlines-datenleck-575000-jet2-wizz.json",
     "message_id": 3782,
     "sent_at": "2026-12-12T12:11:40.963648+00:00"
+  },
+  "2026-12-12-amodei-claude-60-minutes": {
+    "file": "pdi-20261212T131101Z-amodei-claude-60-minutes.json",
+    "message_id": 3784,
+    "sent_at": "2026-12-12T13:14:07.257468+00:00"
   }
 }
