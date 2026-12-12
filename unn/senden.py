@@ -35,11 +35,14 @@ TOKEN_ENV = "TELEGRAM_TOKEN"
 GRUPPE = False
 TITEL_MUSTER = ""
 STATE_DIR = BASE_DIR
+# Gruppe automatisch per getUpdates suchen, solange die ID fehlt. Fuer Bots, die noch fuer anderes
+# laufen, auf false setzen: dann sucht nur --pruefen bzw. --gruppe-suchen (einmalig von Hand).
+AUTO_SUCHEN = True
 
 
 def waehle_kanal(name: str):
     global KANAL, PREFIX, SIGNATUR, TOKEN_ENV, FOLDER_ID, CHAT_ID, MAX_MIN, SCAN_WINDOW_MIN, SENT_FILE, LAST_FILE
-    global GRUPPE, TITEL_MUSTER, STATE_DIR
+    global GRUPPE, TITEL_MUSTER, STATE_DIR, AUTO_SUCHEN
     if name == "unn":
         return
     cfg = json.loads(KANAELE_FILE.read_text(encoding="utf-8"))[name]
@@ -53,12 +56,17 @@ def waehle_kanal(name: str):
     SCAN_WINDOW_MIN = max(MAX_MIN + 60, 180)
     GRUPPE = bool(cfg.get("gruppe"))
     TITEL_MUSTER = cfg.get("titel_muster") or ""
+    AUTO_SUCHEN = bool(cfg.get("auto_suchen", True))
     state = BASE_DIR / "kanaele" / name
     state.mkdir(parents=True, exist_ok=True)
     STATE_DIR = state
     SENT_FILE = state / "gesendet.json"
     LAST_FILE = state / "letzter_versand.txt"
-    if CHAT_ID == "auto":
+    # Optional: Chat-ID aus einem GitHub-Secret (cfg "chat_id_env"), dann steht sie nirgends im Repo.
+    env_id = os.environ.get(cfg.get("chat_id_env") or "", "").strip()
+    if env_id:
+        CHAT_ID = env_id
+    elif CHAT_ID == "auto":
         CHAT_ID = lade_gruppe() or ""
 
 
@@ -84,7 +92,15 @@ def speichere_gruppe(chat_id, titel: str, grund: str):
 
 
 def gruppe_finden(token: str) -> str:
-    """Sucht in getUpdates die Gruppe, in die der Bot aufgenommen wurde. Sendet nichts."""
+    """Sucht in getUpdates die Gruppe, in die der Bot aufgenommen wurde. Sendet nichts.
+    getUpdates liefert nur Ereignisse der letzten 24 Stunden und klappt nur ohne aktiven Webhook."""
+    try:
+        hook = tg_api(token, "getWebhookInfo", {}).get("result") or {}
+        if hook.get("url"):
+            print(f"[{KANAL}] Webhook aktiv: getUpdates gesperrt, Gruppen-ID bitte von Hand eintragen.")
+            return ""
+    except Exception as e:
+        print(f"[{KANAL}] getWebhookInfo gescheitert: {e}")
     try:
         res = tg_api(token, "getUpdates", {"timeout": 0, "limit": 100})
     except Exception as e:
@@ -113,8 +129,13 @@ def gruppe_finden(token: str) -> str:
         if TITEL_MUSTER and not re.search(TITEL_MUSTER, g["titel"], re.I):
             continue
         kandidaten.append((cid, g))
-    (STATE_DIR / "gruppen_gesehen.json").write_text(json.dumps(
-        [{"chat_id": cid, **g} for cid, g in gruppen.items()], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # Das Repo ist oeffentlich: nur die Anzahl gesehener Gruppen und die passenden Treffer festhalten.
+    (STATE_DIR / "gruppen_gesehen.json").write_text(json.dumps({
+        "geprueft": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "updates": len(res.get("result") or []),
+        "gruppen_gesehen": len(gruppen),
+        "passend": [{"chat_id": cid, "titel": g["titel"], "status": g["status"]} for cid, g in kandidaten],
+    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     aktiv = [(cid, g) for cid, g in gruppen.items() if g["status"] not in ("left", "kicked", "migriert")]
     if not kandidaten and len(aktiv) == 1:
         kandidaten = aktiv  # der Bot ist in genau einer Gruppe: das ist sie
@@ -125,7 +146,8 @@ def gruppe_finden(token: str) -> str:
     if kandidaten:
         print(f"[{KANAL}] Mehrere passende Gruppen, keine gewaehlt: {[g['titel'] for _, g in kandidaten]}")
     else:
-        print(f"[{KANAL}] Keine passende Gruppe gefunden (gesehen: {[g['titel'] for g in gruppen.values()]}).")
+        print(f"[{KANAL}] Keine passende Gruppe in getUpdates (Ereignisse: {len(res.get('result') or [])}, "
+              f"Gruppen gesehen: {len(gruppen)}).")
     return ""
 
 
@@ -476,11 +498,24 @@ def pruefen(token: str) -> int:
         member = tg_api(token, "getChatMember", {"chat_id": CHAT_ID, "user_id": me["id"]})["result"]
         if GRUPPE:
             st = member.get("status")
-            darf = st in ("creator", "administrator", "member") or (st == "restricted" and bool(member.get("can_send_messages")))
+            rechte = chat.get("permissions") or {}
+            if st in ("creator", "administrator"):
+                darf_text, darf_foto = True, True
+            elif st == "member":
+                darf_text = rechte.get("can_send_messages", True)
+                darf_foto = rechte.get("can_send_photos", darf_text)
+            elif st == "restricted":
+                darf_text = bool(member.get("can_send_messages"))
+                darf_foto = bool(member.get("can_send_photos"))
+            else:
+                darf_text = darf_foto = False
+            darf = bool(darf_text and darf_foto)
+            print(f"[{KANAL}] Bot @{me.get('username')} (ID {me.get('id')}) | Gruppe {chat.get('title')} | "
+                  f"Typ {chat.get('type')} | Status {st} | Text erlaubt: {darf_text} | Bilder erlaubt: {darf_foto}")
         else:
             darf = member.get("status") == "creator" or bool(member.get("can_post_messages"))
-        print(f"[{KANAL}] Bot @{me.get('username')} | Kanal {chat.get('title')} (@{chat.get('username')}) | "
-              f"Status {member.get('status')} | darf posten: {darf}")
+            print(f"[{KANAL}] Bot @{me.get('username')} | Kanal {chat.get('title')} (@{chat.get('username')}) | "
+                  f"Status {member.get('status')} | darf posten: {darf}")
         ok = ok and darf
     except Exception as e:
         print(f"[{KANAL}] Telegram-Pruefung gescheitert: {e}")
@@ -523,6 +558,9 @@ def main() -> int:
     if args.pruefen:
         return pruefen(token)
     if GRUPPE and not CHAT_ID and not args.trocken:
+        if not AUTO_SUCHEN:
+            print(f"[{KANAL}] Gruppen-ID fehlt – Beitraege warten (Suche nur ueber --pruefen).")
+            return 0
         if not gruppe_finden(token):
             print(f"[{KANAL}] Gruppe unbekannt – Beitraege warten, bis der Bot in der Gruppe ist.")
             return 0

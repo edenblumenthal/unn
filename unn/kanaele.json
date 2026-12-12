@@ -30,7 +30,9 @@
     "folder_id": "1hy68HmrAu4hXrhdU6AmJJl2s9pTBN4C3",
     "prefix": "kfs",
     "signatur": "",
-    "token_env": "TELEGRAM_TOKEN_PLANETDERINVESTOREN",
-    "max_min": 240
+    "token_env": "TELEGRAM_TOKEN_KRYPTO_KURZCHECK",
+    "max_min": 240,
+    "chat_id_env": "TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK",
+    "auto_suchen": false
   }
 }
