@@ -1,10 +1,8 @@
-2026-12-12T09:52:01Z
-[kryptofuehrerschein] Kurs-Schnappschuss 2026-12-12 10:52 (CoinGecko) gespeichert.
-unn/kurzcheck/muster.png
-[kryptofuehrerschein] Keine passende Gruppe gefunden (gesehen: []).
-[kryptofuehrerschein] Gruppe: unbekannt
-[kryptofuehrerschein] Keine passende Gruppe gefunden (gesehen: []).
+2026-12-12T10:04:04Z
+Secret TELEGRAM_TOKEN_KRYPTO_KURZCHECK: vorhanden
+Secret TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK: nicht gesetzt (optional)
+[kryptofuehrerschein] Keine passende Gruppe in getUpdates (Ereignisse: 0, Gruppen gesehen: 0).
 [kryptofuehrerschein] Gruppe noch unbekannt: Bot in die Gruppe aufnehmen (als Admin).
-[kryptofuehrerschein] Telegram-Pruefung gescheitert: Bot @financplanet_bot kennt die Gruppe noch nicht
+[kryptofuehrerschein] Telegram-Pruefung gescheitert: Bot @kursarzas_bot kennt die Gruppe noch nicht
 [kryptofuehrerschein] Drive-Ordner unlesbar: HTTP Error 401: Unauthorized
-Pruefen: nicht bereit
+ERGEBNIS: nicht bereit
