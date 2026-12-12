@@ -13,5 +13,10 @@
     "file": "gs-20261212T152421Z-studie-sting-mikroglia-alzheimer.json",
     "message_id": 8554,
     "sent_at": "2026-12-12T15:28:32.158875+00:00"
+  },
+  "2026-12-12-studie-knochenaufbau-pkg-maeuse": {
+    "file": "gs-20261212T183052Z-studie-knochenaufbau-pkg-maeuse.json",
+    "message_id": 8555,
+    "sent_at": "2026-12-12T18:32:05.583563+00:00"
   }
 }
