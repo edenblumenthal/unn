@@ -1,0 +1,106 @@
+{
+  "sent": {
+    "2026-12-11-bundestag-spritpreisdeckel-klingbeil": {
+      "status": "abgelaufen",
+      "alter_min": 758,
+      "datei": "unn-20261211T125325Z.json"
+    },
+    "2026-12-11-sporrer-strafmuendigkeit-nicht-absenken": {
+      "status": "abgelaufen",
+      "alter_min": 758,
+      "datei": "unn-20261211T125326Z.json"
+    },
+    "2026-12-11-pistorius-marinesoldaten-braunschweig": {
+      "status": "abgelaufen",
+      "alter_min": 697,
+      "datei": "unn-20261211T135346Z.json"
+    },
+    "2026-12-11-eu-tabaksteuer-freimenge-200": {
+      "status": "abgelaufen",
+      "alter_min": 636,
+      "datei": "unn-20261211T145509Z.json"
+    },
+    "2026-12-11-saporischschja-bus-20-tote": {
+      "status": "abgelaufen",
+      "alter_min": 576,
+      "datei": "unn-20261211T155445Z.json"
+    },
+    "2026-12-11-koeln-weihnachtsmarkt-gewahrsam": {
+      "status": "abgelaufen",
+      "alter_min": 576,
+      "datei": "unn-20261211T155446Z.json"
+    },
+    "2026-12-11-vg-berlin-oehme-bundestagsausweis": {
+      "status": "abgelaufen",
+      "alter_min": 576,
+      "datei": "unn-20261211T155447Z.json"
+    },
+    "2026-12-11-merz-telefonat-eisenkot-einladung": {
+      "status": "abgelaufen",
+      "alter_min": 518,
+      "datei": "unn-20261211T165325Z.json"
+    },
+    "2026-12-11-trump-putin-waffenruhen-gefangenenaustausch": {
+      "status": "abgelaufen",
+      "alter_min": 457,
+      "datei": "unn-20261211T175354Z.json"
+    },
+    "2026-12-11-macron-selenskyj-weihnachtswaffenruhe": {
+      "status": "abgelaufen",
+      "alter_min": 396,
+      "datei": "unn-20261211T185507Z.json"
+    },
+    "2026-12-11-merz-respekt-klingbeil-rueckzug": {
+      "status": "abgelaufen",
+      "alter_min": 396,
+      "datei": "unn-20261211T185508Z.json"
+    },
+    "2026-12-11-eisenkot-iran-angriff-uebergabe": {
+      "status": "abgelaufen",
+      "alter_min": 336,
+      "datei": "unn-20261211T195452Z.json"
+    },
+    "2026-12-11-guterres-eisenkot-zusammenarbeit": {
+      "status": "abgelaufen",
+      "alter_min": 336,
+      "datei": "unn-20261211T195453Z.json"
+    },
+    "2026-12-11-trump-selenskyj-telefonat-waffenruhen": {
+      "status": "abgelaufen",
+      "alter_min": 277,
+      "datei": "unn-20261211T205431Z.json"
+    },
+    "2026-12-11-selenskyj-drei-waffenruhen-zustimmung": {
+      "status": "abgelaufen",
+      "alter_min": 217,
+      "datei": "unn-20261211T215428Z.json"
+    },
+    "2026-12-11-milwaukee-schuesse-islamisches-zentrum": {
+      "status": "abgelaufen",
+      "alter_min": 217,
+      "datei": "unn-20261211T215429Z.json"
+    },
+    "2026-12-11-milwaukee-polizei-gezielter-angriff": {
+      "status": "abgelaufen",
+      "alter_min": 157,
+      "datei": "unn-20261211T225345Z.json"
+    },
+    "2026-12-12-milwaukee-taeter-identifiziert": {
+      "status": "gesendet",
+      "message_id": 30631,
+      "um": "2026-12-12T01:31:06Z",
+      "datei": "unn-20261211T235541Z.json"
+    }
+  },
+  "2026-12-11-milwaukee-polizei-gezielter-angriff": {
+    "file": "unn-20261211T225345Z.json",
+    "skipped": "expired",
+    "age_min": 175.4,
+    "checked_at": "2026-12-12T01:49:09.031624+00:00"
+  },
+  "2026-12-12-milwaukee-taeter-identifiziert": {
+    "file": "unn-20261211T235541Z.json",
+    "message_id": 30632,
+    "sent_at": "2026-12-12T01:49:09.031624+00:00"
+  }
+}
