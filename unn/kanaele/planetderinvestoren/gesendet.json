@@ -88,5 +88,10 @@
     "file": "pdi-20261212T221150Z-openai-mathe-beweise-riemann-schanuel.json",
     "message_id": 3801,
     "sent_at": "2026-12-12T22:14:21.207828+00:00"
+  },
+  "2026-12-12-miner-kassiert-23-btc-adressfehler": {
+    "file": "pdi-20261212T231132Z-miner-kassiert-23-btc-adressfehler.json",
+    "message_id": 3803,
+    "sent_at": "2026-12-12T23:12:20.201159+00:00"
   }
 }
