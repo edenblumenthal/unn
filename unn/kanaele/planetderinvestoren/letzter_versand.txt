@@ -1,1 +1,1 @@
-2026-12-12T17:08:28.059523+00:00 | 2026-12-12-bitcoin-ueber-48000 | message_id=3792
+2026-12-12T17:12:40.856403+00:00 | 2026-12-12-bitcoin-mining-difficulty-minus-7-18 | message_id=3793
