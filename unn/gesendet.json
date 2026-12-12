@@ -166,5 +166,10 @@
     "file": "unn-20261212T175310Z.json",
     "message_id": 30654,
     "sent_at": "2026-12-12T17:56:56.684932+00:00"
+  },
+  "2026-12-12-telaviv-kundgebungen-kaplan-geiselplatz-abend": {
+    "file": "unn-20261212T195433Z.json",
+    "message_id": 30656,
+    "sent_at": "2026-12-12T19:55:56.162834+00:00"
   }
 }
