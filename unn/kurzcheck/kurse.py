@@ -70,6 +70,43 @@ def angst_gier():
         return None
 
 
+def rsi_wilder(closes, n: int = 14):
+    """RSI nach Wilder aus Tagesschlusskursen (aelteste zuerst)."""
+    if len(closes) < n + 1:
+        return None
+    diffs = [b - a for a, b in zip(closes[:-1], closes[1:])]
+    gew = sum(d for d in diffs[:n] if d > 0) / n
+    verl = sum(-d for d in diffs[:n] if d < 0) / n
+    for d in diffs[n:]:
+        gew = (gew * (n - 1) + max(d, 0)) / n
+        verl = (verl * (n - 1) + max(-d, 0)) / n
+    if verl == 0:
+        return 100.0
+    return round(100 - 100 / (1 + gew / verl), 1)
+
+
+def btc_tagesschluesse():
+    """Tagesschlusskurse Bitcoin in USD, letzte ~60 Tage (CoinGecko, Ersatz CryptoCompare)."""
+    try:
+        d = hole_json("https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=60&interval=daily")
+        closes = [float(p[1]) for p in d["prices"]]
+        return closes[:-1] if len(closes) > 30 else closes  # letzter Punkt = laufender Tag
+    except Exception as e:
+        print(f"CoinGecko-Verlauf gescheitert, nehme CryptoCompare: {e}")
+        d = hole_json("https://min-api.cryptocompare.com/data/v2/histoday?fsym=BTC&tsym=USD&limit=60")
+        return [float(x["close"]) for x in d["Data"]["Data"]][:-1]
+
+
+def btc_technik():
+    try:
+        closes = btc_tagesschluesse()
+        aend_7t = round((closes[-1] / closes[-8] - 1) * 100, 1) if len(closes) >= 8 else None
+        return {"rsi_14_tage": rsi_wilder(closes, 14), "aenderung_7_tage": aend_7t, "quelle": "Tagesschluss USD"}
+    except Exception as e:
+        print(f"RSI fehlt: {e}")
+        return None
+
+
 def schnappschuss() -> dict:
     try:
         coins, quelle = kurse_coingecko()
@@ -87,6 +124,7 @@ def schnappschuss() -> dict:
         "volumen_usd": vol,
         "volumen_mrd_usd": round(vol / 1e9, 1) if vol else None,
         "fng": angst_gier(),
+        "btc_technik": btc_technik(),
     }
 
 

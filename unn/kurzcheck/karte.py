@@ -80,8 +80,8 @@ def datum_text(iso: str) -> str:
     return f"{WOCHENTAGE[d.weekday()]}, {d.strftime('%d.%m.%Y')}"
 
 
-def kopf(canvas: Image.Image):
-    """Teleskop-Bild oben, weicher Uebergang in das dunkle Blau."""
+def kopf(canvas: Image.Image, start: int = 430, ende: int = 660):
+    """Teleskop-Bild oben, weicher Uebergang in das dunkle Blau (ab start, voll ab ende)."""
     foto = Image.open(KOPFBILD).convert("RGB")
     breite = 1100
     hoehe = round(foto.height * breite / foto.width)
@@ -89,9 +89,7 @@ def kopf(canvas: Image.Image):
     links = 38
     foto = foto.crop((links, 0, links + W, hoehe))
     canvas.paste(foto, (0, 0))
-    # Verlauf: ab y=430 langsam in NAVY, ab y=660 voll NAVY
     verlauf = Image.new("L", (1, H), 0)
-    start, ende = 430, 660
     for y in range(H):
         if y <= start:
             a = 0
@@ -166,7 +164,91 @@ def render(daten: dict, ausgabe: str):
     return ausgabe
 
 
+# ---------------------------------------------------------------- Woechentliche Makroanalyse
+MAKRO_KACHELN = [
+    ("ppi", "PPI"), ("cpi", "CPI"), ("zinsen", "Zinsen (Fed)"),
+    ("inflation", "US-Inflation"), ("arbeitsmarkt", "Arbeitslosenzahlen"), ("schulden", "US-Schuldenstand"),
+    ("rsi", "RSI Bitcoin"), ("etf", "Krypto-ETF-Flüsse"), ("fng", "Fear & Greed"),
+]
+SIGNALFARBE = {"positiv": GRUEN, "negativ": ROT}
+
+
+def passend(d: ImageDraw.ImageDraw, text: str, stil: str, groesse: int, breite: int, minimum: int = 18):
+    """Groesste Schrift bis `groesse`, in der `text` in `breite` passt."""
+    while groesse > minimum and d.textlength(text, font=font(stil, groesse)) > breite:
+        groesse -= 1
+    return font(stil, groesse)
+
+
+def kopfkasten(d_img: Image.Image, titel: str, unterzeile: str):
+    d = ImageDraw.Draw(d_img)
+    f_titel = font("Bold", 40)
+    breite = int(128 + d.textlength(titel, font=f_titel) + 34)
+    ebene = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    e = ImageDraw.Draw(ebene)
+    e.rounded_rectangle((46, 41, 46 + breite, 162), radius=12, fill=KASTEN + (235,))
+    d_img.paste(ebene, (0, 0), ebene)
+    d = ImageDraw.Draw(d_img)
+    d.rounded_rectangle((46, 41, 52, 162), radius=3, fill=ORANGE)
+    d.rectangle((49, 41, 52, 162), fill=ORANGE)
+    icon(d, 76, 64)
+    d.text((128, 83), titel, font=f_titel, fill=WEISS, anchor="lm")
+    d.text((78, 133), unterzeile, font=font("Regular", 25), fill=(208, 214, 224), anchor="lm")
+    return d
+
+
+def render_makro(daten: dict, ausgabe: str):
+    """daten: {"datum": "2026-12-14", "kw": 51, "stand": "14.12.2026, 06:00 Uhr",
+               "kacheln": {"ppi": {"wert": "3,1 %", "info": "Erw. 3,0 %", "signal": "neutral"}, ...},
+               "quellen": "BLS, BEA, CME, Treasury, SoSoValue, alternative.me"}"""
+    img = Image.new("RGB", (W, H), NAVY)
+    kopf(img, 330, 560)
+    kw = daten.get("kw")
+    unter = (f"KW {kw} · " if kw else "") + datum_text(daten["datum"])
+    d = kopfkasten(img, "Krypto-Makroanalyse", unter)
+
+    f_name = font("Bold", 30)
+    d.text((46, 522), f"{NAME} · ", font=f_name, fill=WEISS, anchor="lm")
+    x = 46 + d.textlength(f"{NAME} · ", font=f_name)
+    d.text((x, 522), MARKE, font=f_name, fill=ORANGE, anchor="lm")
+
+    kacheln = daten.get("kacheln") or {}
+    spalten = [46, 362, 678]
+    zeilen = [562, 754, 946]
+    for i, (schluessel, titel) in enumerate(MAKRO_KACHELN):
+        x0, y0 = spalten[i % 3], zeilen[i // 3]
+        k = kacheln.get(schluessel) or {}
+        d.rounded_rectangle((x0, y0, x0 + 300, y0 + 176), radius=14, fill=KARTE)
+        d.text((x0 + 22, y0 + 34), k.get("titel") or titel,
+               font=passend(d, k.get("titel") or titel, "Regular", 23, 256), fill=LABEL, anchor="lm")
+        wert = str(k.get("wert") or "k. A.")
+        farbe = WEISS
+        if schluessel == "fng" and k.get("wert") not in (None, ""):
+            try:
+                farbe = fng_text(int(str(k["wert"]).split()[0]))[1]
+            except ValueError:
+                pass
+        d.text((x0 + 21, y0 + 88), wert, font=passend(d, wert, "Bold", 40, 258, 24), fill=farbe, anchor="lm")
+        info = str(k.get("info") or "")
+        if info:
+            d.text((x0 + 22, y0 + 140), info, font=passend(d, info, "SemiBold", 21, 258, 15),
+                   fill=SIGNALFARBE.get(k.get("signal"), LABEL), anchor="lm")
+
+    f_fuss = font("Regular", 20)
+    if daten.get("quellen"):
+        q = f"Quellen: {daten['quellen']}"
+        d.text((46, 1180), q, font=passend(d, q, "Regular", 20, 932, 14), fill=FUSS, anchor="lm")
+    d.text((46, 1235), f"Wöchentliche Makroanalyse · Stand {daten.get('stand', '')}".rstrip(" ·"),
+           font=f_fuss, fill=FUSS, anchor="lm")
+    d.text((978, 1235), "Keine Anlageberatung", font=f_fuss, fill=FUSS, anchor="rm")
+    img.save(ausgabe, "PNG")
+    return ausgabe
+
+
 if __name__ == "__main__":
     daten = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
-    render(daten, sys.argv[2])
+    if len(sys.argv) > 3 and sys.argv[3] == "makro":
+        render_makro(daten, sys.argv[2])
+    else:
+        render(daten, sys.argv[2])
     print(sys.argv[2])

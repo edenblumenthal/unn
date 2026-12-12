@@ -165,30 +165,40 @@ def kurse_datei() -> Path:
     return STATE_DIR / "kurse.json"
 
 
+def makro_kurse_datei() -> Path:
+    return STATE_DIR / "makro_kurse.json"
+
+
+def _datum_der_datei(f: Path) -> str:
+    try:
+        return json.loads(f.read_text(encoding="utf-8")).get("datum") or ""
+    except Exception:
+        return ""
+
+
 def kurse_aktualisieren(erzwingen: bool = False) -> int:
-    """Taeglicher Kurs-Schnappschuss ab 07:30 Uhr deutscher Zeit (einmal pro Tag)."""
+    """Kurs-Schnappschuesse (einmal pro Tag bzw. Woche, deutsche Zeit):
+    kurse.json ab 07:30 Uhr fuer den Kurzcheck, makro_kurse.json montags 05:00-06:59 Uhr fuer die Makroanalyse."""
     from zoneinfo import ZoneInfo
     sys.path.insert(0, str(BASE_DIR / "kurzcheck"))
     import kurse  # noqa: E402
     jetzt = datetime.now(ZoneInfo("Europe/Berlin"))
-    vorhanden = {}
-    if kurse_datei().exists():
-        try:
-            vorhanden = json.loads(kurse_datei().read_text(encoding="utf-8"))
-        except Exception:
-            vorhanden = {}
-    if not erzwingen:
-        if not ((jetzt.hour, jetzt.minute) >= (7, 30) and jetzt.hour < 11):
-            return 0
-        if vorhanden.get("datum") == jetzt.date().isoformat():
-            return 0
+    heute = jetzt.date().isoformat()
+    ziele = []
+    if erzwingen or ((jetzt.hour, jetzt.minute) >= (7, 30) and jetzt.hour < 11 and _datum_der_datei(kurse_datei()) != heute):
+        ziele.append(kurse_datei())
+    if jetzt.weekday() == 0 and 5 <= jetzt.hour < 7 and _datum_der_datei(makro_kurse_datei()) != heute:
+        ziele.append(makro_kurse_datei())
+    if not ziele:
+        return 0
     try:
         daten = kurse.schnappschuss()
     except Exception as e:
         print(f"[{KANAL}] Kurs-Schnappschuss gescheitert: {e}")
         return 1
-    kurse_datei().write_text(json.dumps(daten, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"[{KANAL}] Kurs-Schnappschuss {daten['datum']} {daten['stand_de']} ({daten['quelle']}) gespeichert.")
+    for f in ziele:
+        f.write_text(json.dumps(daten, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"[{KANAL}] Kurs-Schnappschuss {f.name} {daten['datum']} {daten['stand_de']} ({daten['quelle']}) gespeichert.")
     return 0
 
 
@@ -217,38 +227,189 @@ def kurzcheck_bild(item: dict) -> bytes:
     return ziel.read_bytes()
 
 
+# ---------------------------------------------------------------- Lange Texte und Bild + Text
+TG_CAPTION = 1024   # Telegram: Bildunterschrift hoechstens 1024 Zeichen
+TG_TEXT = 4096      # Telegram: Nachricht hoechstens 4096 Zeichen
+TEIL_LIMIT = 4000   # etwas Luft fuer Formatierung
+
+
+def _tags_ausgleichen(teil: str) -> str:
+    """Faellt eine Teilung mitten in <b>…</b>, die Formatierung in diesem Teil entfernen."""
+    if teil.count("<b>") != teil.count("</b>"):
+        return re.sub(r"</?b>", "", teil)
+    return teil
+
+
+def teile_text(text: str, limit: int = TEIL_LIMIT, trenner=("\n\n", "\n", ". ", " ")) -> list:
+    """Teilt einen langen Text an Absatzgrenzen (sonst Zeilen, Saetze, Woerter) in Stuecke <= limit."""
+    text = text.strip()
+    if len(text) <= limit:
+        return [text] if text else []
+    if not trenner:
+        return [text[i:i + limit] for i in range(0, len(text), limit)]
+    sep, rest = trenner[0], trenner[1:]
+    stuecke = text.split(sep)
+    verbinder = " " if sep == ". " else sep
+    out, cur = [], ""
+    for i, st in enumerate(stuecke):
+        if sep == ". " and i < len(stuecke) - 1:
+            st += "."
+        kandidat = st if not cur else cur + verbinder + st
+        if len(kandidat) <= limit:
+            cur = kandidat
+            continue
+        if cur:
+            out.append(cur)
+            cur = ""
+        if len(st) <= limit:
+            cur = st
+        else:
+            unter = teile_text(st, limit, rest)
+            out.extend(unter[:-1])
+            cur = unter[-1] if unter else ""
+    if cur:
+        out.append(cur)
+    return [_tags_ausgleichen(t.strip()) for t in out if t.strip()]
+
+
+def kurze_ueberschrift(item: dict, text: str) -> str:
+    titel = (item.get("bild_titel") or "").strip()
+    if titel:
+        return titel[:TG_CAPTION]
+    erste = text.strip().split("\n", 1)[0].strip()
+    if len(erste) > 200:
+        erste = re.sub(r"</?b>", "", erste)[:197].rsplit(" ", 1)[0] + " …"
+    return _tags_ausgleichen(erste)
+
+
+def _sende_teil(token: str, teil: str) -> dict:
+    try:
+        return tg_api(token, "sendMessage", {"chat_id": CHAT_ID, "text": teil, "parse_mode": "HTML",
+                                             "disable_web_page_preview": True})
+    except RuntimeError as e:
+        if "migrate_to_chat_id" in str(e):
+            raise
+        print(f"[{KANAL}] Textteil mit HTML abgelehnt, sende ohne Formatierung: {e}")
+        return tg_api(token, "sendMessage", {"chat_id": CHAT_ID, "text": html.unescape(re.sub(r"</?b>", "", teil)),
+                                             "disable_web_page_preview": True})
+
+
+def sende_text(token: str, text: str) -> dict:
+    """Sendet einen Text; ueber 4096 Zeichen in mehreren Nachrichten, an Absatzgrenzen geteilt.
+    Scheitert erst ein spaeterer Teil, gilt der Beitrag als gesendet (nie doppelte Teile)."""
+    teile = teile_text(text)
+    letzte = None
+    for nr, teil in enumerate(teile, 1):
+        try:
+            letzte = _sende_teil(token, teil)
+        except Exception as e:
+            if nr == 1:
+                raise
+            print(f"[{KANAL}] WARNUNG: nur {nr - 1} von {len(teile)} Textteilen gesendet: {e}")
+            break
+    return letzte
+
+
+def sende_bild_und_text(token: str, bilder: list, text: str, titel: str, bild_pflicht: bool = False) -> dict:
+    """Bis 1024 Zeichen: Bild(er) mit dem ganzen Text als Unterschrift.
+    Laenger: erst Bild(er) mit kurzer Ueberschrift, gleich danach der komplette Text
+    (ueber 4096 Zeichen an Absatzgrenzen geteilt). Nichts wird abgeschnitten.
+    Ist das Bild einmal raus, gilt der Beitrag als gesendet, damit es nie doppelt erscheint."""
+    text = text.rstrip()
+    if not bilder:
+        return sende_text(token, text)
+    unterschrift = text if len(text) <= TG_CAPTION else titel
+    try:
+        if len(bilder) == 1:
+            foto = tg_upload(token, "sendPhoto", {"chat_id": CHAT_ID, "caption": unterschrift, "parse_mode": "HTML"},
+                             {"photo": bilder[0]})
+        else:
+            media = [{"type": "photo", "media": f"attach://bild{i}"} for i in range(len(bilder))]
+            media[0]["caption"] = unterschrift
+            media[0]["parse_mode"] = "HTML"
+            foto = tg_upload(token, "sendMediaGroup", {"chat_id": CHAT_ID, "media": json.dumps(media)},
+                             {f"bild{i}": b for i, b in enumerate(bilder)})
+    except RuntimeError as e:
+        if bild_pflicht or "migrate_to_chat_id" in str(e):
+            raise
+        print(f"[{KANAL}] Foto abgelehnt, sende nur Text: {e}")
+        return sende_text(token, text)
+    if len(text) <= TG_CAPTION:
+        return foto
+    try:
+        return sende_text(token, text)
+    except Exception as e:
+        print(f"[{KANAL}] WARNUNG: Bild gesendet, Text unvollstaendig: {e}")
+        return foto
+
+
 def send_kurzcheck(token: str, item: dict) -> dict:
-    """Kachel als Foto, darunter der Text. Passt der Text in die Bildunterschrift (1024 Zeichen),
-    geht alles in einer Nachricht raus."""
+    """Kurzcheck-Kachel als Foto, danach der Text."""
     text = (item.get("text") or "").rstrip()
     try:
-        bild = kurzcheck_bild(item)
+        daten = kurzcheck_daten(item)
+        sys.path.insert(0, str(BASE_DIR / "kurzcheck"))
+        import karte  # noqa: E402
+        ziel = STATE_DIR / "kurzcheck_letzte.png"
+        karte.render(daten, str(ziel))
+        bilder = [ziel.read_bytes()]
+        titel = f"<b>Krypto-Kurzcheck</b> · {karte.datum_text(daten['datum'])}"
     except Exception as e:
         print(f"[{KANAL}] Kachel gescheitert, sende nur Text: {e}")
-        bild = None
-    if bild and len(text) <= 1024:
-        return tg_upload(token, "sendPhoto", {"chat_id": CHAT_ID, "caption": text, "parse_mode": "HTML"},
-                         {"photo": bild})
-    foto = None
-    if bild:
-        # Scheitert das Foto, bricht der Lauf ab und der Beitrag bleibt fuer den naechsten Durchlauf liegen.
-        foto = tg_upload(token, "sendPhoto", {"chat_id": CHAT_ID}, {"photo": bild})
-    for versuch in range(2):
-        try:
-            return tg_api(token, "sendMessage", {"chat_id": CHAT_ID, "text": text, "parse_mode": "HTML",
-                                                 "disable_web_page_preview": True})
-        except Exception as e:
-            print(f"[{KANAL}] Text nach der Kachel gescheitert (Versuch {versuch + 1}): {e}")
-            if foto is None and versuch == 1:
-                raise
-    # Die Kachel ist raus: den Text ohne Formatierung senden und den Beitrag in jedem Fall als
-    # gesendet verbuchen, damit die Kachel nie doppelt erscheint.
+        bilder, titel = [], ""
+    return sende_bild_und_text(token, bilder, text, kurze_ueberschrift(item, text) if item.get("bild_titel") else titel,
+                               bild_pflicht=True)
+
+
+def makro_daten(item: dict) -> dict:
+    """Kacheldaten der Makroanalyse; RSI und Fear & Greed notfalls aus dem Montags-Schnappschuss."""
+    from zoneinfo import ZoneInfo
+    sys.path.insert(0, str(BASE_DIR / "kurzcheck"))
+    d = dict(item.get("makro") or {})
+    kacheln = {k: dict(v) for k, v in (d.get("kacheln") or {}).items() if isinstance(v, dict)}
+    heute = datetime.now(ZoneInfo("Europe/Berlin")).date().isoformat()
+    d.setdefault("datum", heute)
+    fehlt = lambda k: not str((kacheln.get(k) or {}).get("wert") or "").strip()  # noqa: E731
+    if fehlt("rsi") or fehlt("fng"):
+        snap = {}
+        for f in (makro_kurse_datei(), kurse_datei()):
+            if _datum_der_datei(f) == heute:
+                snap = json.loads(f.read_text(encoding="utf-8"))
+                break
+        if not snap:
+            sys.path.insert(0, str(BASE_DIR / "kurzcheck"))
+            import kurse  # noqa: E402
+            snap = kurse.schnappschuss()
+        tech = snap.get("btc_technik") or {}
+        if fehlt("rsi") and tech.get("rsi_14_tage") is not None:
+            r = float(tech["rsi_14_tage"])
+            lage = "überkauft" if r >= 70 else "überverkauft" if r <= 30 else "neutral"
+            kacheln["rsi"] = {"wert": f"{r:.1f}".replace(".", ","), "info": f"14 Tage · {lage}"}
+        fng = snap.get("fng") or {}
+        if fehlt("fng") and fng.get("wert") is not None:
+            import karte  # noqa: E402
+            kacheln["fng"] = {"wert": str(fng["wert"]), "info": karte.fng_text(int(fng["wert"]))[0]}
+    d["kacheln"] = kacheln
+    return d
+
+
+def send_makro(token: str, item: dict) -> dict:
+    """Woechentliche Makroanalyse: Makro-Kachel mit kurzer Ueberschrift, danach der komplette Text."""
+    text = (item.get("text") or "").rstrip()
     try:
-        return tg_api(token, "sendMessage", {"chat_id": CHAT_ID, "text": html.unescape(re.sub(r"</?b>", "", text)),
-                                             "disable_web_page_preview": True})
+        daten = makro_daten(item)
+        sys.path.insert(0, str(BASE_DIR / "kurzcheck"))
+        import karte  # noqa: E402
+        ziel = STATE_DIR / "makro_letzte.png"
+        karte.render_makro(daten, str(ziel))
+        bilder = [ziel.read_bytes()]
+        kw = daten.get("kw")
+        titel = "<b>Krypto-Makroanalyse</b>" + (f" · KW {kw}" if kw else "")
     except Exception as e:
-        print(f"[{KANAL}] Text endgueltig gescheitert, Kachel bleibt allein: {e}")
-        return foto
+        print(f"[{KANAL}] Makro-Kachel gescheitert, sende nur Text: {e}")
+        bilder, titel = [], ""
+    return sende_bild_und_text(token, bilder, text, kurze_ueberschrift(item, text) if item.get("bild_titel") else titel,
+                               bild_pflicht=True)
 
 
 def name_re() -> str:
@@ -450,11 +611,16 @@ def send_item(token: str, item: dict) -> dict:
 def _send_item(token: str, item: dict) -> dict:
     if item.get("typ") == "kurzcheck":
         return send_kurzcheck(token, item)
+    if item.get("typ") == "makro":
+        return send_makro(token, item)
     text = (item.get("text") or "").rstrip()
     if not text:
         raise ValueError("Leerer Beitragstext")
     if SIGNATUR and not text.endswith(SIGNATUR):
         text += "\n\n" + SIGNATUR
+    # Ueber 1024 Zeichen mit Bild: Bild mit kurzer Ueberschrift, danach der komplette Text.
+    if len(text) > TG_CAPTION:
+        return sende_bild_und_text(token, collect_images(item), text, kurze_ueberschrift(item, text))
 
     # Bilder: bei einer Absage von Telegram (HTTP 4xx) geht der Beitrag als reiner Text raus.
     # Andere Stoerungen (Zeitueberschreitung) brechen ab, damit nie Bild und Text doppelt erscheinen.
@@ -499,7 +665,9 @@ def pruefen(token: str) -> int:
         if GRUPPE:
             st = member.get("status")
             rechte = chat.get("permissions") or {}
-            if st in ("creator", "administrator"):
+            if chat.get("type") == "channel":
+                darf_text = darf_foto = st == "creator" or bool(member.get("can_post_messages"))
+            elif st in ("creator", "administrator"):
                 darf_text, darf_foto = True, True
             elif st == "member":
                 darf_text = rechte.get("can_send_messages", True)
