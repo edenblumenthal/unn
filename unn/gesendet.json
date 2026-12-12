@@ -91,5 +91,10 @@
     "sent_at": "2026-12-12T01:49:09.031624+00:00",
     "earlier_message_id": 30631,
     "earlier_sent_at": "2026-12-12T01:31:06Z"
+  },
+  "2026-12-12-russland-892-drohnen-abgefangen": {
+    "file": "unn-20261212T055325Z.json",
+    "message_id": 30633,
+    "sent_at": "2026-12-12T05:56:41.341629+00:00"
   }
 }
