@@ -5,7 +5,9 @@ import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
+import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -25,6 +27,98 @@ def fetch_text(url: str, timeout: int = 25) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (UNN-Bot)"})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read().decode("utf-8", errors="replace")
+
+
+UA = "UNN-Bot/1.0 (https://t.me/unabhaengig_neutral)"
+MAX_IMAGE_BYTES = 9_500_000
+
+
+def fetch_bytes(url: str, timeout: int = 25) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        ctype = (resp.headers.get("Content-Type") or "").lower()
+        data = resp.read(MAX_IMAGE_BYTES + 1)
+    if len(data) > MAX_IMAGE_BYTES:
+        raise ValueError("Bild zu gross")
+    if not (ctype.startswith("image/jpeg") or ctype.startswith("image/png") or ctype.startswith("image/webp")):
+        raise ValueError(f"kein Foto ({ctype})")
+    return data
+
+
+def wiki_portrait_urls(title: str) -> list:
+    """Bild des englischen Wikipedia-Artikels: erst 960 px, dann die Vorschau."""
+    api = "https://en.wikipedia.org/api/rest_v1/page/summary/" + urllib.parse.quote(title.strip().replace(" ", "_"), safe="")
+    req = urllib.request.Request(api, headers={"User-Agent": UA, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    if data.get("type") == "disambiguation":
+        return []
+    thumb = (data.get("thumbnail") or {}).get("source") or ""
+    orig = data.get("originalimage") or {}
+    urls = []
+    if thumb and int(orig.get("width") or 0) >= 960:
+        bigger = re.sub(r"/\d+px-", "/960px-", thumb)
+        if bigger != thumb:
+            urls.append(bigger)
+    if thumb:
+        urls.append(thumb)
+    return [u for u in urls if not u.lower().split("?")[0].endswith(".svg")]
+
+
+def commons_url(url: str) -> str:
+    """Macht aus einer Commons-Dateiseite eine direkte Bildadresse."""
+    m = re.match(r"^https?://(?:commons\.wikimedia|[a-z]+\.wikipedia)\.org/wiki/(?:File|Datei):(.+)$", url.strip())
+    if m:
+        return "https://commons.wikimedia.org/wiki/Special:FilePath/" + m.group(1) + "?width=960"
+    return url.strip()
+
+
+def collect_images(item: dict) -> list:
+    """Bis zu zwei Bilder als Bytes: zuerst "bilder"/"images", sonst Portraets aus "personen"."""
+    out = []
+    direct = item.get("bilder") or item.get("images") or []
+    if isinstance(direct, str):
+        direct = [direct]
+    for url in [u for u in direct if isinstance(u, str) and u.strip().lower().startswith("http")][:2]:
+        try:
+            out.append(fetch_bytes(commons_url(url)))
+        except Exception as e:
+            print(f"Bild uebersprungen ({url[:80]}): {e}")
+    if out:
+        return out
+    persons = item.get("personen") or []
+    if isinstance(persons, str):
+        persons = [persons]
+    for name in [p for p in persons if isinstance(p, str) and p.strip()][:2]:
+        try:
+            for url in wiki_portrait_urls(name):
+                try:
+                    out.append(fetch_bytes(url))
+                    break
+                except Exception as e:
+                    print(f"Portraet-Adresse uebersprungen ({name}): {e}")
+        except Exception as e:
+            print(f"Portraet uebersprungen ({name}): {e}")
+    return out
+
+
+def tg_upload(token: str, method: str, fields: dict, files: dict) -> dict:
+    """Telegram-Aufruf mit hochgeladenen Bildern (multipart/form-data)."""
+    boundary = "----unn" + uuid.uuid4().hex
+    body = b""
+    for key, val in fields.items():
+        body += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"{key}\"\r\n\r\n{val}\r\n").encode("utf-8")
+    for key, data in files.items():
+        body += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"{key}\"; filename=\"{key}.jpg\"\r\n"
+                 "Content-Type: application/octet-stream\r\n\r\n").encode("utf-8") + data + b"\r\n"
+    body += f"--{boundary}--\r\n".encode("utf-8")
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", data=body,
+                                 headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Telegram HTTP {e.code}: {e.read().decode('utf-8', errors='replace')}")
 
 
 def parse_iso_utc(value: str):
@@ -117,26 +211,24 @@ def send_item(token: str, item: dict) -> dict:
     if not text.endswith("@unabhaengig_neutral"):
         text += "\n\n@unabhaengig_neutral"
 
-    images = item.get("images") or []
-    if isinstance(images, list) and len(images) == 1 and len(text) <= 1024:
-        return tg_api(token, "sendPhoto", {
-            "chat_id": CHAT_ID,
-            "photo": images[0],
-            "caption": text,
-            "parse_mode": "HTML",
-        })
-    if isinstance(images, list) and len(images) > 1 and len(text) <= 1024:
-        media = []
-        for idx, img in enumerate(images[:10]):
-            entry = {"type": "photo", "media": img}
-            if idx == 0:
-                entry["caption"] = text
-                entry["parse_mode"] = "HTML"
-            media.append(entry)
-        return tg_api(token, "sendMediaGroup", {
-            "chat_id": CHAT_ID,
-            "media": media,
-        })
+    # Bilder: bei einer Absage von Telegram (HTTP 4xx) geht der Beitrag als reiner Text raus.
+    # Andere Stoerungen (Zeitueberschreitung) brechen ab, damit nie Bild und Text doppelt erscheinen.
+    images = collect_images(item) if len(text) <= 1024 else []
+    if len(images) == 1:
+        try:
+            return tg_upload(token, "sendPhoto", {"chat_id": CHAT_ID, "caption": text, "parse_mode": "HTML"},
+                             {"photo": images[0]})
+        except RuntimeError as e:
+            print(f"Foto abgelehnt, sende Text: {e}")
+    elif len(images) > 1:
+        media = [{"type": "photo", "media": f"attach://bild{i}"} for i in range(len(images))]
+        media[0]["caption"] = text
+        media[0]["parse_mode"] = "HTML"
+        try:
+            return tg_upload(token, "sendMediaGroup", {"chat_id": CHAT_ID, "media": json.dumps(media)},
+                             {f"bild{i}": img for i, img in enumerate(images)})
+        except RuntimeError as e:
+            print(f"Fotos abgelehnt, sende Text: {e}")
     return tg_api(token, "sendMessage", {
         "chat_id": CHAT_ID,
         "text": text,
@@ -208,6 +300,7 @@ def main() -> int:
                 "sent_at": now_utc.isoformat(),
             }
             LAST_FILE.write_text(f"{now_utc.isoformat()} | {item_id} | message_id={msg_id}\n", encoding="utf-8")
+            save_sent(sent)  # sofort sichern, damit ein spaeterer Abbruch nie zu einem zweiten Versand fuehrt
             changed = True
 
     if changed:
