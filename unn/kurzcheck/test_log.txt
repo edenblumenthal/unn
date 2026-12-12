@@ -1,4 +1,4 @@
-2026-12-12T10:22:16Z
+2026-12-12T10:30:50Z
 Secret TELEGRAM_TOKEN_KRYPTO_KURZCHECK: vorhanden
 Secret TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK: vorhanden
 [kryptofuehrerschein] Bot @kursarzas_bot (ID 8839749883) | Gruppe Kryptoführerschein - Insiderclub | Typ channel | Status administrator | Text erlaubt: True | Bilder erlaubt: True
