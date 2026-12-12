@@ -83,5 +83,10 @@
     "file": "pdi-20261212T201147Z-uk-atombehoerde-ukaea-cyberangriff.json",
     "message_id": 3800,
     "sent_at": "2026-12-12T20:12:47.671177+00:00"
+  },
+  "2026-12-12-openai-mathe-beweise-riemann-schanuel": {
+    "file": "pdi-20261212T221150Z-openai-mathe-beweise-riemann-schanuel.json",
+    "message_id": 3801,
+    "sent_at": "2026-12-12T22:14:21.207828+00:00"
   }
 }
