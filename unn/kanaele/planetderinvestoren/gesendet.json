@@ -13,5 +13,10 @@
     "file": "pdi-20261212T120754Z-nasdaq-100-anthropic-rein-coreweave-raus.json",
     "message_id": 3780,
     "sent_at": "2026-12-12T12:07:29.621769+00:00"
+  },
+  "2026-12-12-airlines-datenleck-575000-jet2-wizz": {
+    "file": "pdi-20261212T120801Z-airlines-datenleck-575000-jet2-wizz.json",
+    "message_id": 3782,
+    "sent_at": "2026-12-12T12:11:40.963648+00:00"
   }
 }
