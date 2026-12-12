@@ -48,5 +48,10 @@
     "file": "pdi-20261212T161136Z-openai-astra-ignoriert-warnungen.json",
     "message_id": 3791,
     "sent_at": "2026-12-12T16:14:25.724612+00:00"
+  },
+  "2026-12-12-bitcoin-ueber-48000": {
+    "file": "pdi-20261212T170809Z-bitcoin-ueber-48000.json",
+    "message_id": 3792,
+    "sent_at": "2026-12-12T17:08:28.059523+00:00"
   }
 }
