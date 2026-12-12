@@ -33,5 +33,10 @@
     "file": "pdi-20261212T131115Z-bitcoin-wochenbilanz-minus-7-5.json",
     "message_id": 3786,
     "sent_at": "2026-12-12T13:22:37.266330+00:00"
+  },
+  "2026-12-12-ramaphosa-altman-openai-suedafrika": {
+    "file": "pdi-20261212T141311Z-ramaphosa-altman-openai-suedafrika.json",
+    "message_id": 3788,
+    "sent_at": "2026-12-12T14:17:19.610358+00:00"
   }
 }
