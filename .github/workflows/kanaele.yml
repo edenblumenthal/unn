@@ -1,0 +1,60 @@
+name: Kanaele senden
+# Planet der Investoren, Gesundheit staerken, Selbstschutz Courage.
+# Gleiche Bauart wie "UNN senden": ein Lauf bleibt rund 5,5 Stunden aktiv und prueft alle
+# 4 Minuten jeden Kanal; geplante Starts dienen als Anschluss. Eigene Gruppe, damit UNN
+# davon unberuehrt bleibt. Start von Hand mit modus=pruefen prueft nur Bots und Ordner.
+on:
+  schedule:
+    - cron: "8,23,38,53 * * * *"
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "schleife = senden, pruefen = nur Bots und Ordner pruefen (sendet keine Nachricht)"
+        default: "schleife"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kanaele
+  cancel-in-progress: false
+
+jobs:
+  senden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      TELEGRAM_TOKEN_PLANETDERINVESTOREN: ${{ secrets.TELEGRAM_TOKEN_PLANETDERINVESTOREN }}
+      TELEGRAM_TOKEN_GESUNDHEITSTAERKEN: ${{ secrets.TELEGRAM_TOKEN_GESUNDHEITSTAERKEN }}
+      TELEGRAM_TOKEN_SELBSTSCHUTZCOURAGE: ${{ secrets.TELEGRAM_TOKEN_SELBSTSCHUTZCOURAGE }}
+      MODUS: ${{ github.event.inputs.modus || 'schleife' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Nur pruefen (sendet keine Nachricht)
+        if: env.MODUS == 'pruefen'
+        run: |
+          rc=0
+          for k in planetderinvestoren gesundheitstaerken selbstschutzcourage; do
+            python3 unn/senden.py --kanal "$k" --pruefen || rc=1
+          done
+          exit $rc
+      - name: Beitraege pruefen und senden (Schleife)
+        if: env.MODUS != 'pruefen'
+        run: |
+          git config user.name "UNN Bot"
+          git config user.email "unn@users.noreply.github.com"
+          ende=$((SECONDS + 19800))
+          while [ "$SECONDS" -lt "$ende" ]; do
+            git pull -q --rebase origin main || echo "Pull gescheitert"
+            for k in planetderinvestoren gesundheitstaerken selbstschutzcourage; do
+              python3 unn/senden.py --kanal "$k" || echo "Durchlauf mit Stoerung: $k"
+            done
+            git add unn/kanaele 2>/dev/null || true
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Kanaele: gesendet"
+              git push -q || (git pull -q --rebase origin main && git push -q) || echo "Push gescheitert"
+            fi
+            sleep 240
+          done

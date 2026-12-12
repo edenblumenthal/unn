@@ -1,0 +1,26 @@
+{
+  "planetderinvestoren": {
+    "chat_id": "@planetderinvestoren",
+    "folder_id": "1Ll5n-f_MyuQ_QI7qymrs7kD3LpUaImSh",
+    "prefix": "pdi",
+    "signatur": "@planetderinvestoren",
+    "token_env": "TELEGRAM_TOKEN_PLANETDERINVESTOREN",
+    "max_min": 120
+  },
+  "gesundheitstaerken": {
+    "chat_id": "@gesundheitstaerken",
+    "folder_id": "1GPcqIaDwW7I8VppArCSwH9Zi2woEuE4h",
+    "prefix": "gs",
+    "signatur": "@gesundheitstaerken",
+    "token_env": "TELEGRAM_TOKEN_GESUNDHEITSTAERKEN",
+    "max_min": 360
+  },
+  "selbstschutzcourage": {
+    "chat_id": "@selbstschutzcourage",
+    "folder_id": "1EAEWd4TdMQNMSbyU1NcRHMCmEzd1PHEf",
+    "prefix": "ssc",
+    "signatur": "@selbstschutzcourage",
+    "token_env": "TELEGRAM_TOKEN_SELBSTSCHUTZCOURAGE",
+    "max_min": 360
+  }
+}

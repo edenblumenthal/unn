@@ -22,6 +22,38 @@ BASE_DIR = Path(__file__).resolve().parent
 SENT_FILE = BASE_DIR / "gesendet.json"
 LAST_FILE = BASE_DIR / "letzter_versand.txt"
 
+# Kanal-Einstellungen. Ohne --kanal gilt UNN wie bisher. Weitere Kanaele stehen in
+# unn/kanaele.json; ihr Stand liegt getrennt unter unn/kanaele/<name>/.
+KANAELE_FILE = BASE_DIR / "kanaele.json"
+KANAL = "unn"
+PREFIX = "unn"
+SIGNATUR = "@unabhaengig_neutral"
+TOKEN_ENV = "TELEGRAM_TOKEN"
+
+
+def waehle_kanal(name: str):
+    global KANAL, PREFIX, SIGNATUR, TOKEN_ENV, FOLDER_ID, CHAT_ID, MAX_MIN, SCAN_WINDOW_MIN, SENT_FILE, LAST_FILE
+    if name == "unn":
+        return
+    cfg = json.loads(KANAELE_FILE.read_text(encoding="utf-8"))[name]
+    KANAL = name
+    PREFIX = cfg["prefix"]
+    SIGNATUR = cfg["signatur"]
+    TOKEN_ENV = cfg["token_env"]
+    FOLDER_ID = cfg["folder_id"]
+    CHAT_ID = cfg["chat_id"]
+    MAX_MIN = int(cfg.get("max_min", 120))
+    SCAN_WINDOW_MIN = max(MAX_MIN + 60, 180)
+    state = BASE_DIR / "kanaele" / name
+    state.mkdir(parents=True, exist_ok=True)
+    SENT_FILE = state / "gesendet.json"
+    LAST_FILE = state / "letzter_versand.txt"
+
+
+def name_re() -> str:
+    """Dateiname: <prefix>-JJJJMMTTTHHMMSSZ.json, wahlweise mit -kurzname vor .json."""
+    return re.escape(PREFIX) + r"-\d{8}T\d{6}Z(?:-[A-Za-z0-9-]+)?\.json"
+
 
 def fetch_text(url: str, timeout: int = 25) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (UNN-Bot)"})
@@ -131,7 +163,7 @@ def parse_iso_utc(value: str):
 
 
 def parse_filename_utc(name: str):
-    m = re.match(r"^unn-(\d{8}T\d{6}Z)\.json$", name)
+    m = re.match(r"^" + re.escape(PREFIX) + r"-(\d{8}T\d{6}Z)(?:-[A-Za-z0-9-]+)?\.json$", name)
     if not m:
         return None
     try:
@@ -144,13 +176,13 @@ def list_recent_drive_files(now_utc: datetime):
     html = fetch_text(f"https://drive.google.com/embeddedfolderview?id={FOLDER_ID}#list")
     # Pair each /file/d/<id> link with the following unn-*.json filename in the same entry block
     pattern = re.compile(
-        r'/file/d/([A-Za-z0-9_-]+)[^<]*?</a>.*?flip-entry-title">(unn-\d{8}T\d{6}Z\.json)<',
+        r'/file/d/([A-Za-z0-9_-]+)[^<]*?</a>.*?flip-entry-title">(' + name_re() + r')<',
         re.S,
     )
     matches = pattern.findall(html)
     if not matches:
         # Fallback: loose pairing within 600 chars
-        loose = re.compile(r'/file/d/([A-Za-z0-9_-]+).{0,600}?(unn-\d{8}T\d{6}Z\.json)', re.S)
+        loose = re.compile(r'/file/d/([A-Za-z0-9_-]+).{0,600}?(' + name_re() + r')', re.S)
         matches = loose.findall(html)
 
     seen = {}
@@ -208,8 +240,8 @@ def send_item(token: str, item: dict) -> dict:
     text = (item.get("text") or "").rstrip()
     if not text:
         raise ValueError("Leerer Beitragstext")
-    if not text.endswith("@unabhaengig_neutral"):
-        text += "\n\n@unabhaengig_neutral"
+    if not text.endswith(SIGNATUR):
+        text += "\n\n" + SIGNATUR
 
     # Bilder: bei einer Absage von Telegram (HTTP 4xx) geht der Beitrag als reiner Text raus.
     # Andere Stoerungen (Zeitueberschreitung) brechen ab, damit nie Bild und Text doppelt erscheinen.
@@ -237,11 +269,46 @@ def send_item(token: str, item: dict) -> dict:
     })
 
 
+def pruefen(token: str) -> int:
+    """Prueft Bot, Kanal, Post-Recht und Drive-Ordner. Sendet keine Nachricht."""
+    ok = True
+    try:
+        me = tg_api(token, "getMe", {})["result"]
+        chat = tg_api(token, "getChat", {"chat_id": CHAT_ID})["result"]
+        member = tg_api(token, "getChatMember", {"chat_id": CHAT_ID, "user_id": me["id"]})["result"]
+        darf = member.get("status") == "creator" or bool(member.get("can_post_messages"))
+        print(f"[{KANAL}] Bot @{me.get('username')} | Kanal {chat.get('title')} (@{chat.get('username')}) | "
+              f"Status {member.get('status')} | darf posten: {darf}")
+        ok = ok and darf
+    except Exception as e:
+        print(f"[{KANAL}] Telegram-Pruefung gescheitert: {e}")
+        ok = False
+    try:
+        html = fetch_text(f"https://drive.google.com/embeddedfolderview?id={FOLDER_ID}#list")
+        n = len(set(re.findall(name_re(), html)))
+        lesbar = "flip-entry" in html or "folder" in html.lower()
+        print(f"[{KANAL}] Drive-Ordner {FOLDER_ID}: oeffentlich lesbar: {lesbar}, passende Dateien: {n}")
+    except Exception as e:
+        print(f"[{KANAL}] Drive-Ordner unlesbar: {e}")
+        ok = False
+    return 0 if ok else 1
+
+
 def main() -> int:
-    token = os.environ.get("TELEGRAM_TOKEN", "").strip()
-    if not token:
-        print("FEHLER: TELEGRAM_TOKEN fehlt.", file=sys.stderr)
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--kanal", default="unn")
+    ap.add_argument("--trocken", action="store_true", help="nur anzeigen, weder senden noch speichern")
+    ap.add_argument("--pruefen", action="store_true", help="Bot, Kanal und Ordner pruefen, ohne zu senden")
+    args = ap.parse_args()
+    waehle_kanal(args.kanal)
+
+    token = os.environ.get(TOKEN_ENV, "").strip()
+    if not token and not args.trocken:
+        print(f"FEHLER: {TOKEN_ENV} fehlt.", file=sys.stderr)
         return 1
+    if args.pruefen:
+        return pruefen(token)
 
     now_utc = datetime.now(timezone.utc)
     sent = load_sent()
@@ -249,7 +316,7 @@ def main() -> int:
     sent_now = 0
 
     recent = list_recent_drive_files(now_utc)
-    print(f"Drive-Pruefung ({now_utc.strftime('%Y-%m-%dT%H:%M:%SZ')}): {len(recent)} Datei(en) im {SCAN_WINDOW_MIN}-Min-Fenster.")
+    print(f"[{KANAL}] Drive-Pruefung ({now_utc.strftime('%Y-%m-%dT%H:%M:%SZ')}): {len(recent)} Datei(en) im {SCAN_WINDOW_MIN}-Min-Fenster.")
 
     for fname, file_id, fname_ts in recent:
         if fname in sent:
@@ -285,6 +352,13 @@ def main() -> int:
             if sent_now >= MAX_SEND:
                 print(f"Wartet auf den naechsten Durchlauf: {item_id}")
                 continue
+            if args.trocken:
+                vorschau = (item.get("text") or "").rstrip()
+                if not vorschau.endswith(SIGNATUR):
+                    vorschau += "\n\n" + SIGNATUR
+                print(f"TROCKEN an {CHAT_ID} ({item_id}):\n{vorschau}\n  personen={item.get('personen')} bilder={item.get('bilder')}")
+                sent_now += 1
+                continue
             try:
                 res = send_item(token, item)
             except Exception as e:
@@ -303,7 +377,7 @@ def main() -> int:
             save_sent(sent)  # sofort sichern, damit ein spaeterer Abbruch nie zu einem zweiten Versand fuehrt
             changed = True
 
-    if changed:
+    if changed and not args.trocken:
         save_sent(sent)
     return 0
 
