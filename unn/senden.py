@@ -488,12 +488,12 @@ def pruefen(token: str) -> int:
     if GRUPPE and not CHAT_ID:
         gruppe_finden(token)
         if not CHAT_ID:
-            print(f"[{KANAL}] Gruppe noch unbekannt: Bot in die Gruppe aufnehmen (als Admin).")
+            print(f"[{KANAL}] Gruppen-ID fehlt: Secret TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK setzen (Telegram Web oder Desktop zeigt die ID).")
             ok = False
     try:
         me = tg_api(token, "getMe", {})["result"]
         if not CHAT_ID:
-            raise RuntimeError(f"Bot @{me.get('username')} kennt die Gruppe noch nicht")
+            raise RuntimeError(f"Bot @{me.get('username')} gueltig, Gruppen-ID fehlt")
         chat = tg_api(token, "getChat", {"chat_id": CHAT_ID})["result"]
         member = tg_api(token, "getChatMember", {"chat_id": CHAT_ID, "user_id": me["id"]})["result"]
         if GRUPPE:

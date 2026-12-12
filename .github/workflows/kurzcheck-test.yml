@@ -30,8 +30,8 @@ jobs:
           {
             date -u +"%Y-%m-%dT%H:%M:%SZ"
             if [ -n "$TELEGRAM_TOKEN_KRYPTO_KURZCHECK" ]; then echo "Secret TELEGRAM_TOKEN_KRYPTO_KURZCHECK: vorhanden"; else echo "Secret TELEGRAM_TOKEN_KRYPTO_KURZCHECK: FEHLT"; fi
-            if [ -n "$TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK" ]; then echo "Secret TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK: vorhanden"; else echo "Secret TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK: nicht gesetzt (optional)"; fi
-            python3 unn/senden.py --kanal kryptofuehrerschein --pruefen 2>&1 && echo "ERGEBNIS: bereit" || echo "ERGEBNIS: nicht bereit"
+            if [ -n "$TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK" ]; then echo "Secret TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK: vorhanden"; else echo "Secret TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK: leer (optional)"; fi
+            python3 unn/senden.py --kanal kryptofuehrerschein --pruefen 2>&1 && echo "ERGEBNIS: bereit" || echo "ERGEBNIS: unvollstaendig"
           } > "$log"
           cat "$log"
       - name: Ergebnis sichern
