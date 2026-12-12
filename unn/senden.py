@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """UNN Telegram-Versand fuer GitHub Actions: liest neue unn-*.json aus dem oeffentlichen UNN-Drive-Ordner und sendet sie an @unabhaengig_neutral."""
+import html
 import json
 import os
 import re
@@ -29,25 +30,203 @@ KANAL = "unn"
 PREFIX = "unn"
 SIGNATUR = "@unabhaengig_neutral"
 TOKEN_ENV = "TELEGRAM_TOKEN"
+# Gruppen (z. B. Kryptofuehrerschein): chat_id "auto" = Gruppen-ID aus unn/kanaele/<name>/gruppe.json,
+# die der Bot selbst ueber getUpdates findet, sobald er in der Gruppe ist (Titel passt zu "titel_muster").
+GRUPPE = False
+TITEL_MUSTER = ""
+STATE_DIR = BASE_DIR
 
 
 def waehle_kanal(name: str):
     global KANAL, PREFIX, SIGNATUR, TOKEN_ENV, FOLDER_ID, CHAT_ID, MAX_MIN, SCAN_WINDOW_MIN, SENT_FILE, LAST_FILE
+    global GRUPPE, TITEL_MUSTER, STATE_DIR
     if name == "unn":
         return
     cfg = json.loads(KANAELE_FILE.read_text(encoding="utf-8"))[name]
     KANAL = name
     PREFIX = cfg["prefix"]
-    SIGNATUR = cfg["signatur"]
+    SIGNATUR = cfg.get("signatur") or ""
     TOKEN_ENV = cfg["token_env"]
     FOLDER_ID = cfg["folder_id"]
     CHAT_ID = cfg["chat_id"]
     MAX_MIN = int(cfg.get("max_min", 120))
     SCAN_WINDOW_MIN = max(MAX_MIN + 60, 180)
+    GRUPPE = bool(cfg.get("gruppe"))
+    TITEL_MUSTER = cfg.get("titel_muster") or ""
     state = BASE_DIR / "kanaele" / name
     state.mkdir(parents=True, exist_ok=True)
+    STATE_DIR = state
     SENT_FILE = state / "gesendet.json"
     LAST_FILE = state / "letzter_versand.txt"
+    if CHAT_ID == "auto":
+        CHAT_ID = lade_gruppe() or ""
+
+
+# ---------------------------------------------------------------- Gruppe finden
+def lade_gruppe() -> str:
+    f = STATE_DIR / "gruppe.json"
+    if not f.exists():
+        return ""
+    try:
+        return str(json.loads(f.read_text(encoding="utf-8")).get("chat_id") or "")
+    except Exception:
+        return ""
+
+
+def speichere_gruppe(chat_id, titel: str, grund: str):
+    global CHAT_ID
+    CHAT_ID = str(chat_id)
+    (STATE_DIR / "gruppe.json").write_text(json.dumps({
+        "chat_id": CHAT_ID, "titel": titel, "grund": grund,
+        "gespeichert": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"[{KANAL}] Gruppe gespeichert: {titel} ({CHAT_ID}) – {grund}")
+
+
+def gruppe_finden(token: str) -> str:
+    """Sucht in getUpdates die Gruppe, in die der Bot aufgenommen wurde. Sendet nichts."""
+    try:
+        res = tg_api(token, "getUpdates", {"timeout": 0, "limit": 100})
+    except Exception as e:
+        print(f"[{KANAL}] getUpdates gescheitert: {e}")
+        return ""
+    gruppen = {}
+    for upd in res.get("result") or []:
+        for key in ("my_chat_member", "message", "edited_message", "chat_member"):
+            obj = upd.get(key)
+            if not isinstance(obj, dict):
+                continue
+            chat = obj.get("chat") or {}
+            if chat.get("type") not in ("group", "supergroup"):
+                continue
+            eintrag = gruppen.setdefault(chat["id"], {"titel": chat.get("title") or "", "status": "", "typ": chat.get("type")})
+            eintrag["titel"] = chat.get("title") or eintrag["titel"]
+            if key == "my_chat_member":
+                eintrag["status"] = (obj.get("new_chat_member") or {}).get("status") or ""
+            if obj.get("migrate_to_chat_id"):
+                gruppen.setdefault(obj["migrate_to_chat_id"], {"titel": eintrag["titel"], "status": "member", "typ": "supergroup"})
+                eintrag["status"] = "migriert"
+    kandidaten = []
+    for cid, g in gruppen.items():
+        if g["status"] in ("left", "kicked", "migriert"):
+            continue
+        if TITEL_MUSTER and not re.search(TITEL_MUSTER, g["titel"], re.I):
+            continue
+        kandidaten.append((cid, g))
+    (STATE_DIR / "gruppen_gesehen.json").write_text(json.dumps(
+        [{"chat_id": cid, **g} for cid, g in gruppen.items()], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    aktiv = [(cid, g) for cid, g in gruppen.items() if g["status"] not in ("left", "kicked", "migriert")]
+    if not kandidaten and len(aktiv) == 1:
+        kandidaten = aktiv  # der Bot ist in genau einer Gruppe: das ist sie
+    if len(kandidaten) == 1:
+        cid, g = kandidaten[0]
+        speichere_gruppe(cid, g["titel"], "getUpdates")
+        return str(cid)
+    if kandidaten:
+        print(f"[{KANAL}] Mehrere passende Gruppen, keine gewaehlt: {[g['titel'] for _, g in kandidaten]}")
+    else:
+        print(f"[{KANAL}] Keine passende Gruppe gefunden (gesehen: {[g['titel'] for g in gruppen.values()]}).")
+    return ""
+
+
+def migration_pruefen(fehler: str) -> bool:
+    """Telegram meldet bei aufgewerteten Gruppen die neue ID; dann speichern und erneut senden."""
+    m = re.search(r'"migrate_to_chat_id"\s*:\s*(-?\d+)', fehler)
+    if m and GRUPPE:
+        speichere_gruppe(m.group(1), "", "migrate_to_chat_id")
+        return True
+    return False
+
+
+# ---------------------------------------------------------------- Krypto-Kurzcheck
+def kurse_datei() -> Path:
+    return STATE_DIR / "kurse.json"
+
+
+def kurse_aktualisieren(erzwingen: bool = False) -> int:
+    """Taeglicher Kurs-Schnappschuss ab 07:30 Uhr deutscher Zeit (einmal pro Tag)."""
+    from zoneinfo import ZoneInfo
+    sys.path.insert(0, str(BASE_DIR / "kurzcheck"))
+    import kurse  # noqa: E402
+    jetzt = datetime.now(ZoneInfo("Europe/Berlin"))
+    vorhanden = {}
+    if kurse_datei().exists():
+        try:
+            vorhanden = json.loads(kurse_datei().read_text(encoding="utf-8"))
+        except Exception:
+            vorhanden = {}
+    if not erzwingen:
+        if not ((jetzt.hour, jetzt.minute) >= (7, 30) and jetzt.hour < 11):
+            return 0
+        if vorhanden.get("datum") == jetzt.date().isoformat():
+            return 0
+    try:
+        daten = kurse.schnappschuss()
+    except Exception as e:
+        print(f"[{KANAL}] Kurs-Schnappschuss gescheitert: {e}")
+        return 1
+    kurse_datei().write_text(json.dumps(daten, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"[{KANAL}] Kurs-Schnappschuss {daten['datum']} {daten['stand_de']} ({daten['quelle']}) gespeichert.")
+    return 0
+
+
+def kurzcheck_daten(item: dict) -> dict:
+    """Zahlen fuer die Kachel: aus dem Beitrag, sonst heutiger Schnappschuss, sonst live."""
+    d = item.get("kurzcheck")
+    if isinstance(d, dict) and d.get("coins"):
+        return d
+    if kurse_datei().exists():
+        try:
+            snap = json.loads(kurse_datei().read_text(encoding="utf-8"))
+            if snap.get("coins") and snap.get("datum") == datetime.now(timezone.utc).date().isoformat():
+                return snap
+        except Exception:
+            pass
+    sys.path.insert(0, str(BASE_DIR / "kurzcheck"))
+    import kurse  # noqa: E402
+    return kurse.schnappschuss()
+
+
+def kurzcheck_bild(item: dict) -> bytes:
+    sys.path.insert(0, str(BASE_DIR / "kurzcheck"))
+    import karte  # noqa: E402
+    ziel = STATE_DIR / "kurzcheck_letzte.png"
+    karte.render(kurzcheck_daten(item), str(ziel))
+    return ziel.read_bytes()
+
+
+def send_kurzcheck(token: str, item: dict) -> dict:
+    """Kachel als Foto, darunter der Text. Passt der Text in die Bildunterschrift (1024 Zeichen),
+    geht alles in einer Nachricht raus."""
+    text = (item.get("text") or "").rstrip()
+    try:
+        bild = kurzcheck_bild(item)
+    except Exception as e:
+        print(f"[{KANAL}] Kachel gescheitert, sende nur Text: {e}")
+        bild = None
+    if bild and len(text) <= 1024:
+        return tg_upload(token, "sendPhoto", {"chat_id": CHAT_ID, "caption": text, "parse_mode": "HTML"},
+                         {"photo": bild})
+    foto = None
+    if bild:
+        # Scheitert das Foto, bricht der Lauf ab und der Beitrag bleibt fuer den naechsten Durchlauf liegen.
+        foto = tg_upload(token, "sendPhoto", {"chat_id": CHAT_ID}, {"photo": bild})
+    for versuch in range(2):
+        try:
+            return tg_api(token, "sendMessage", {"chat_id": CHAT_ID, "text": text, "parse_mode": "HTML",
+                                                 "disable_web_page_preview": True})
+        except Exception as e:
+            print(f"[{KANAL}] Text nach der Kachel gescheitert (Versuch {versuch + 1}): {e}")
+            if foto is None and versuch == 1:
+                raise
+    # Die Kachel ist raus: den Text ohne Formatierung senden und den Beitrag in jedem Fall als
+    # gesendet verbuchen, damit die Kachel nie doppelt erscheint.
+    try:
+        return tg_api(token, "sendMessage", {"chat_id": CHAT_ID, "text": html.unescape(re.sub(r"</?b>", "", text)),
+                                             "disable_web_page_preview": True})
+    except Exception as e:
+        print(f"[{KANAL}] Text endgueltig gescheitert, Kachel bleibt allein: {e}")
+        return foto
 
 
 def name_re() -> str:
@@ -237,10 +416,22 @@ def tg_api(token: str, method: str, payload: dict) -> dict:
 
 
 def send_item(token: str, item: dict) -> dict:
+    """Sendet einen Beitrag; bei aufgewerteten Gruppen einmal mit der neuen ID erneut."""
+    try:
+        return _send_item(token, item)
+    except RuntimeError as e:
+        if migration_pruefen(str(e)):
+            return _send_item(token, item)
+        raise
+
+
+def _send_item(token: str, item: dict) -> dict:
+    if item.get("typ") == "kurzcheck":
+        return send_kurzcheck(token, item)
     text = (item.get("text") or "").rstrip()
     if not text:
         raise ValueError("Leerer Beitragstext")
-    if not text.endswith(SIGNATUR):
+    if SIGNATUR and not text.endswith(SIGNATUR):
         text += "\n\n" + SIGNATUR
 
     # Bilder: bei einer Absage von Telegram (HTTP 4xx) geht der Beitrag als reiner Text raus.
@@ -272,11 +463,22 @@ def send_item(token: str, item: dict) -> dict:
 def pruefen(token: str) -> int:
     """Prueft Bot, Kanal, Post-Recht und Drive-Ordner. Sendet keine Nachricht."""
     ok = True
+    if GRUPPE and not CHAT_ID:
+        gruppe_finden(token)
+        if not CHAT_ID:
+            print(f"[{KANAL}] Gruppe noch unbekannt: Bot in die Gruppe aufnehmen (als Admin).")
+            ok = False
     try:
         me = tg_api(token, "getMe", {})["result"]
+        if not CHAT_ID:
+            raise RuntimeError(f"Bot @{me.get('username')} kennt die Gruppe noch nicht")
         chat = tg_api(token, "getChat", {"chat_id": CHAT_ID})["result"]
         member = tg_api(token, "getChatMember", {"chat_id": CHAT_ID, "user_id": me["id"]})["result"]
-        darf = member.get("status") == "creator" or bool(member.get("can_post_messages"))
+        if GRUPPE:
+            st = member.get("status")
+            darf = st in ("creator", "administrator", "member") or (st == "restricted" and bool(member.get("can_send_messages")))
+        else:
+            darf = member.get("status") == "creator" or bool(member.get("can_post_messages"))
         print(f"[{KANAL}] Bot @{me.get('username')} | Kanal {chat.get('title')} (@{chat.get('username')}) | "
               f"Status {member.get('status')} | darf posten: {darf}")
         ok = ok and darf
@@ -300,15 +502,30 @@ def main() -> int:
     ap.add_argument("--kanal", default="unn")
     ap.add_argument("--trocken", action="store_true", help="nur anzeigen, weder senden noch speichern")
     ap.add_argument("--pruefen", action="store_true", help="Bot, Kanal und Ordner pruefen, ohne zu senden")
+    ap.add_argument("--kurse", action="store_true", help="nur den taeglichen Kurs-Schnappschuss holen (ab 07:30 Uhr DE)")
+    ap.add_argument("--erzwingen", action="store_true", help="mit --kurse: Schnappschuss sofort holen")
+    ap.add_argument("--gruppe-suchen", action="store_true", help="nur die Gruppe ueber getUpdates suchen, sendet nichts")
     args = ap.parse_args()
     waehle_kanal(args.kanal)
+
+    if args.kurse:
+        return kurse_aktualisieren(args.erzwingen)
 
     token = os.environ.get(TOKEN_ENV, "").strip()
     if not token and not args.trocken:
         print(f"FEHLER: {TOKEN_ENV} fehlt.", file=sys.stderr)
         return 1
+    if args.gruppe_suchen:
+        if not CHAT_ID:
+            gruppe_finden(token)
+        print(f"[{KANAL}] Gruppe: {CHAT_ID or 'unbekannt'}")
+        return 0
     if args.pruefen:
         return pruefen(token)
+    if GRUPPE and not CHAT_ID and not args.trocken:
+        if not gruppe_finden(token):
+            print(f"[{KANAL}] Gruppe unbekannt – Beitraege warten, bis der Bot in der Gruppe ist.")
+            return 0
 
     now_utc = datetime.now(timezone.utc)
     sent = load_sent()
@@ -337,6 +554,13 @@ def main() -> int:
                 continue
 
             created = parse_iso_utc(item.get("created_at") or item.get("zeit") or "") or fname_ts
+            # "senden_ab": fester Sendezeitpunkt (ISO-UTC), z. B. 08:00 Uhr deutscher Zeit.
+            ab = parse_iso_utc(item.get("senden_ab") or "")
+            if ab and now_utc < ab:
+                print(f"Wartet bis {ab.strftime('%Y-%m-%dT%H:%M:%SZ')}: {item_id}")
+                continue
+            if ab and ab > created:
+                created = ab
             age_min = (now_utc - created).total_seconds() / 60.0
             if age_min > MAX_MIN:
                 print(f"Verfallen ({item_id}, {age_min:.0f} Min > {MAX_MIN} Min) – nicht gesendet.")
@@ -357,6 +581,9 @@ def main() -> int:
                 if not vorschau.endswith(SIGNATUR):
                     vorschau += "\n\n" + SIGNATUR
                 print(f"TROCKEN an {CHAT_ID} ({item_id}):\n{vorschau}\n  personen={item.get('personen')} bilder={item.get('bilder')}")
+                if item.get("typ") == "kurzcheck":
+                    kurzcheck_bild(item)
+                    print(f"Kachel: {STATE_DIR / 'kurzcheck_letzte.png'}")
                 sent_now += 1
                 continue
             try:

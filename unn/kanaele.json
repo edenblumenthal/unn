@@ -22,5 +22,15 @@
     "signatur": "@selbstschutzcourage",
     "token_env": "TELEGRAM_TOKEN_SELBSTSCHUTZCOURAGE",
     "max_min": 360
+  },
+  "kryptofuehrerschein": {
+    "chat_id": "auto",
+    "gruppe": true,
+    "titel_muster": "f(ü|ue|u)hrerschein|\\bkfa\\b",
+    "folder_id": "1hy68HmrAu4hXrhdU6AmJJl2s9pTBN4C3",
+    "prefix": "kfs",
+    "signatur": "",
+    "token_env": "TELEGRAM_TOKEN_PLANETDERINVESTOREN",
+    "max_min": 240
   }
 }
