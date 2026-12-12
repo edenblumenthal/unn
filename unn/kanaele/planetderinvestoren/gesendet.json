@@ -73,5 +73,10 @@
     "file": "pdi-20261212T190743Z-openai-apac-chef-kiran-mani-geht.json",
     "message_id": 3797,
     "sent_at": "2026-12-12T19:13:50.641758+00:00"
+  },
+  "2026-12-12-openai-telangana-rechenzentren": {
+    "file": "pdi-20261212T190750Z-openai-telangana-rechenzentren.json",
+    "message_id": 3798,
+    "sent_at": "2026-12-12T19:18:05.517457+00:00"
   }
 }
