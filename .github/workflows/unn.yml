@@ -1,7 +1,10 @@
 name: UNN senden
+# Geplante Starts kommen bei GitHub oft verspaetet oder fallen aus. Darum bleibt jeder
+# Lauf rund 5,5 Stunden aktiv und prueft alle 4 Minuten selbst. Die geplanten Starts
+# dienen nur als Anschluss: Solange ein Lauf aktiv ist, wartet der naechste in der Reihe.
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "3,18,33,48 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -14,22 +17,25 @@ concurrency:
 jobs:
   senden:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: UNN-Beitraege pruefen und senden
+      - name: UNN-Beitraege pruefen und senden (Schleife)
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
         run: |
-          python3 unn/senden.py
-      - name: Versandstatus speichern
-        run: |
           git config user.name "UNN Bot"
           git config user.email "unn@users.noreply.github.com"
-          git add unn/gesendet.json unn/letzter_versand.txt 2>/dev/null || git add unn/gesendet.json
-          if ! git diff --cached --quiet; then
-            git commit -q -m "UNN: gesendet"
-            git push -q || (git pull --rebase -q && git push -q)
-          fi
+          ende=$((SECONDS + 19800))
+          while [ "$SECONDS" -lt "$ende" ]; do
+            git pull -q --rebase origin main || echo "Pull gescheitert"
+            python3 unn/senden.py || echo "Durchlauf mit Stoerung"
+            git add unn/gesendet.json unn/letzter_versand.txt 2>/dev/null || git add unn/gesendet.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "UNN: gesendet"
+              git push -q || (git pull -q --rebase origin main && git push -q) || echo "Push gescheitert"
+            fi
+            sleep 240
+          done

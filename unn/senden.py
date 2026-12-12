@@ -13,6 +13,8 @@ FOLDER_ID = os.environ.get("UNN_DRIVE_FOLDER_ID", "1L_JVRuklII5GqEo4XGpJCcsAzbk6
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "@unabhaengig_neutral")
 MAX_MIN = int(os.environ.get("UNN_MAX_MIN", "120"))
 SCAN_WINDOW_MIN = max(MAX_MIN + 60, 180)
+# Hoechstens so viele Beitraege pro Durchlauf (nie mehrere auf einmal).
+MAX_SEND = int(os.environ.get("UNN_MAX_SEND", "1"))
 
 BASE_DIR = Path(__file__).resolve().parent
 SENT_FILE = BASE_DIR / "gesendet.json"
@@ -78,6 +80,12 @@ def load_sent() -> dict:
     try:
         data = json.loads(SENT_FILE.read_text(encoding="utf-8"))
         if isinstance(data, dict):
+            # Altes Format: Eintraege lagen unter "sent". Immer auf die oberste Ebene heben,
+            # damit jede ID nur einmal geprueft und nie doppelt gesendet wird.
+            nested = data.pop("sent", None)
+            if isinstance(nested, dict):
+                for key, val in nested.items():
+                    data.setdefault(str(key), val if isinstance(val, dict) else {"legacy": True})
             return data
         if isinstance(data, list):
             return {str(k): {"legacy": True} for k in data}
@@ -146,6 +154,7 @@ def main() -> int:
     now_utc = datetime.now(timezone.utc)
     sent = load_sent()
     changed = False
+    sent_now = 0
 
     recent = list_recent_drive_files(now_utc)
     print(f"Drive-Pruefung ({now_utc.strftime('%Y-%m-%dT%H:%M:%SZ')}): {len(recent)} Datei(en) im {SCAN_WINDOW_MIN}-Min-Fenster.")
@@ -168,7 +177,7 @@ def main() -> int:
             if item_id in sent:
                 continue
 
-            created = parse_iso_utc(item.get("created_at") or "") or fname_ts
+            created = parse_iso_utc(item.get("created_at") or item.get("zeit") or "") or fname_ts
             age_min = (now_utc - created).total_seconds() / 60.0
             if age_min > MAX_MIN:
                 print(f"Verfallen ({item_id}, {age_min:.0f} Min > {MAX_MIN} Min) – nicht gesendet.")
@@ -181,7 +190,15 @@ def main() -> int:
                 changed = True
                 continue
 
-            res = send_item(token, item)
+            if sent_now >= MAX_SEND:
+                print(f"Wartet auf den naechsten Durchlauf: {item_id}")
+                continue
+            try:
+                res = send_item(token, item)
+            except Exception as e:
+                print(f"Senden gescheitert ({item_id}): {e}", file=sys.stderr)
+                continue
+            sent_now += 1
             msg = res.get("result")
             msg_id = msg[0].get("message_id") if isinstance(msg, list) else (msg or {}).get("message_id")
             print(f"GESENDET: {item_id} -> message_id={msg_id}")
