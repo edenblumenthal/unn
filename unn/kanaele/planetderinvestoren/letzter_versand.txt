@@ -1,1 +1,1 @@
-2026-12-12T11:38:53.587618+00:00 | 2026-12-12-bitcoin-etf-abfluss-197-mio | message_id=3779
+2026-12-12T12:07:29.621769+00:00 | 2026-12-12-nasdaq-100-anthropic-rein-coreweave-raus | message_id=3780

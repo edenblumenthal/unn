@@ -8,5 +8,10 @@
     "file": "pdi-20261212T113232Z-bitcoin-etf-abfluss-197-mio.json",
     "message_id": 3779,
     "sent_at": "2026-12-12T11:38:53.587618+00:00"
+  },
+  "2026-12-12-nasdaq-100-anthropic-rein-coreweave-raus": {
+    "file": "pdi-20261212T120754Z-nasdaq-100-anthropic-rein-coreweave-raus.json",
+    "message_id": 3780,
+    "sent_at": "2026-12-12T12:07:29.621769+00:00"
   }
 }
