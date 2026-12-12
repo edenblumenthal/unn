@@ -58,5 +58,10 @@
     "file": "pdi-20261212T170816Z-bitcoin-mining-difficulty-minus-7-18.json",
     "message_id": 3793,
     "sent_at": "2026-12-12T17:12:40.856403+00:00"
+  },
+  "2026-12-12-ledger-warnung-weitere-apps-422-adressen": {
+    "file": "pdi-20261212T181259Z-ledger-warnung-weitere-apps-422-adressen.json",
+    "message_id": 3794,
+    "sent_at": "2026-12-12T18:15:21.055175+00:00"
   }
 }
