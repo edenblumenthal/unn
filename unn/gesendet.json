@@ -151,5 +151,10 @@
     "file": "unn-20261212T155302Z.json",
     "message_id": 30648,
     "sent_at": "2026-12-12T15:53:36.067498+00:00"
+  },
+  "2026-12-12-telaviv-kundgebungen-netanjahu-kaplan": {
+    "file": "unn-20261212T165437Z.json",
+    "message_id": 30650,
+    "sent_at": "2026-12-12T16:55:10.654965+00:00"
   }
 }
