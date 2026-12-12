@@ -28,5 +28,10 @@
     "file": "pdi-20261212T131108Z-daniela-amodei-exportkontrollen-nvidia.json",
     "message_id": 3785,
     "sent_at": "2026-12-12T13:18:22.320641+00:00"
+  },
+  "2026-12-12-bitcoin-wochenbilanz-minus-7-5": {
+    "file": "pdi-20261212T131115Z-bitcoin-wochenbilanz-minus-7-5.json",
+    "message_id": 3786,
+    "sent_at": "2026-12-12T13:22:37.266330+00:00"
   }
 }

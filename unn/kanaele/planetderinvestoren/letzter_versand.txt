@@ -1,1 +1,1 @@
-2026-12-12T13:18:22.320641+00:00 | 2026-12-12-daniela-amodei-exportkontrollen-nvidia | message_id=3785
+2026-12-12T13:22:37.266330+00:00 | 2026-12-12-bitcoin-wochenbilanz-minus-7-5 | message_id=3786
