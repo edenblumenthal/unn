@@ -23,5 +23,10 @@
     "file": "pdi-20261212T131101Z-amodei-claude-60-minutes.json",
     "message_id": 3784,
     "sent_at": "2026-12-12T13:14:07.257468+00:00"
+  },
+  "2026-12-12-daniela-amodei-exportkontrollen-nvidia": {
+    "file": "pdi-20261212T131108Z-daniela-amodei-exportkontrollen-nvidia.json",
+    "message_id": 3785,
+    "sent_at": "2026-12-12T13:18:22.320641+00:00"
   }
 }
