@@ -123,5 +123,10 @@
     "file": "pdi-20261213T031143Z-bitcoin-etf-wochenbilanz-plus-571-mio.json",
     "message_id": 3810,
     "sent_at": "2026-12-13T03:12:27.818125+00:00"
+  },
+  "2026-12-13-sk-hynix-hebel-etf-minus-80-prozent": {
+    "file": "pdi-20261213T031150Z-sk-hynix-hebel-etf-minus-80-prozent.json",
+    "message_id": 3811,
+    "sent_at": "2026-12-13T03:16:39.612284+00:00"
   }
 }
