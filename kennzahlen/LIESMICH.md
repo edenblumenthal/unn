@@ -9,7 +9,7 @@ Täglicher Zahlen-Check für Instagram (_chrisalcatrez_), Threads und Pinterest 
    - holt die Beiträge der letzten 30 Tage (Pinterest 60) samt Kennzahlen und die Follower,
    - legt die Antworten roh in einen Ordner und ruft `python3 tools/kennzahlen.py einlesen --roh <ordner>` auf,
    - committet die Dateien in diesem Ordner und meldet sich nur, wenn ein Kanal fehlt oder etwas scheitert.
-2. **Ab 08:26 Uhr** – die Content-Aufgaben (Instagram, Threads und Facebook, Pinterest) lesen `auswertung.json` bzw. `auswertung.md`, bevor sie Format, Hook und Thema wählen, und wenden die Regeln an.
+2. **Ab 11:07 Uhr** – die Content-Aufgaben „Instagram-Vorrat mit Zahlen“ (11:07), „Threads und Facebook-Vorrat mit Zahlen“ (11:43) und „Pinterest-Vorrat mit Zahlen“ (12:23) lesen `auswertung.json` bzw. `auswertung.md`, bevor sie Format, Hook und Thema wählen, wenden die Regeln an und vermerken in der Themenliste je Beitrag die Spalte `Zahlen: <angewendet>`.
 
 ## Dateien
 
