@@ -103,5 +103,10 @@
     "file": "pdi-20261213T001515Z-burnham-g20-ki-sicherheit-leitplanken.json",
     "message_id": 3805,
     "sent_at": "2026-12-13T00:22:39.833158+00:00"
+  },
+  "2026-12-13-trump-xi-abendessen-g20-miami": {
+    "file": "pdi-20261213T011203Z-trump-xi-abendessen-g20-miami.json",
+    "message_id": 3806,
+    "sent_at": "2026-12-13T01:12:27.493190+00:00"
   }
 }
