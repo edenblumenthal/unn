@@ -39,6 +39,10 @@ NETZ_NAME = {'instagram': 'Instagram', 'threads': 'Threads', 'pinterest': 'Pinte
 FENSTER_TAGE = {'instagram': 30, 'threads': 30, 'pinterest': 60}
 MIN_ALTER_STD = 20          # jüngere Beiträge haben unvollständige Zahlen
 MIN_DATENBASIS = 6          # ab so vielen bewerteten Beiträgen gibt es Regeln
+MIN_REICHWEITE = 300        # und ab so viel Reichweite bzw. Impressionen zusammen
+MIN_WERT = 15               # und ab so viel gewichteten Reaktionen zusammen
+GLAETTUNG = 50              # Zuschlag auf die Reichweite bei der Quote je 1.000
+INDEX_MAX = 5.0             # Obergrenze des Index
 PAUSE_TAGE = 14
 PROBE_TAGE = 7
 THEMEN_DATEI = {'instagram': 'themen.md', 'threads': 'themen-threads.md',
@@ -83,6 +87,24 @@ TEXT_KEYS = ['text', 'caption', 'content', 'message', 'description', 'note', 'bo
 TITEL_KEYS = ['pintitle', 'title', 'name']
 LINK_KEYS = ['permalink', 'url', 'link', 'pinlink', 'destinationurl', 'linkurl', 'posturl']
 TYP_KEYS = ['mediatype', 'type', 'posttype', 'contenttype', 'mediaproducttype']
+
+# Metricool Analytics liefert {"rows": [[...], ...]} ohne Spaltennamen, in der Reihenfolge der
+# angefragten Feld-IDs. Die Aufgabe speichert darum {"metrics": [IDs], "antwort": <Antwort>}.
+FELD_IDS = {
+    # Instagram Feed Posts
+    'IGPO01': 'published', 'IGPO02': 'published', 'IGPO03': 'text', 'IGPO04': 'id',
+    'IGPO06': 'url', 'IGPO07': 'type', 'IGPO08': 'comments', 'IGPO12': 'interactions',
+    'IGPO13': 'likes', 'IGPO14': 'reach', 'IGPO15': 'saved', 'IGPO27': 'shares',
+    'IGPO28': 'views', 'IGPO29': 'follows',
+    # Threads Posts
+    'THPO01': 'published', 'THPO02': 'published', 'THPO03': 'text', 'THPO04': 'id',
+    'THPO06': 'url', 'THPO07': 'type', 'THPO08': 'views', 'THPO09': 'likes',
+    'THPO10': 'replies', 'THPO11': 'reposts', 'THPO12': 'quotes', 'THPO13': 'shares',
+    # Pinterest Pins
+    'PIPO01': 'published', 'PIPO02': 'published', 'PIPO03': 'title', 'PIPO04': 'text',
+    'PIPO05': 'id', 'PIPO07': 'url', 'PIPO08': 'impressions', 'PIPO09': 'saves',
+    'PIPO10': 'pinClicks', 'PIPO11': 'outboundClicks',
+}
 
 THEMENFELDER = {
     'Betrug': ['betrug', 'betrüger', 'fake', 'gebühr', 'support', 'phishing', 'masche',
@@ -173,6 +195,11 @@ def _datum(v, tz=BERLIN):
         return datetime.fromtimestamp(sek, timezone.utc).astimezone(BERLIN)
     if isinstance(v, str):
         s = v.strip()
+        if re.fullmatch(r'\d{14}', s):   # Metricool Analytics: JJJJMMTTHHMMSS in UTC
+            return datetime.strptime(s, '%Y%m%d%H%M%S').replace(
+                tzinfo=timezone.utc).astimezone(BERLIN)
+        if re.fullmatch(r'\d{8}', s):
+            return datetime.strptime(s, '%Y%m%d').replace(tzinfo=tz)
         if re.fullmatch(r'\d{10,13}', s):
             return _datum(int(s), tz)
         s = s.replace('Z', '+00:00')
@@ -350,14 +377,6 @@ def beitrag_normalisieren(roh, netz):
         z = _zahl(v)
         if z is not None:
             werte[feld] = z
-    # „engagement“ als Anzahl, wenn ganzzahlig und ohne Interaktionen
-    if 'interaktionen' not in werte:
-        for k, v in paare:
-            if k == 'engagement':
-                z = _zahl(v)
-                if z is not None and z >= 1 and float(z).is_integer():
-                    werte['interaktionen'] = z
-                break
     if 'interaktionen' not in werte:
         teile = [werte.get(k) for k in ('likes', 'kommentare', 'speichern', 'teilen',
                                          'reposts', 'zitate')]
@@ -410,6 +429,34 @@ def beitrag_normalisieren(roh, netz):
     }
 
 
+def _zeilen_zu_beitraegen(daten):
+    """{"metrics": [IDs], "antwort": {"rows": [...]}} -> Liste von Beitrags-Objekten."""
+    if not isinstance(daten, dict) or 'metrics' not in daten:
+        return None
+    ids = daten.get('metrics') or []
+    antwort = daten.get('antwort', daten)
+    if isinstance(antwort, str):
+        try:
+            antwort = json.loads(antwort)
+        except ValueError:
+            return None
+    zeilen = antwort.get('rows') if isinstance(antwort, dict) else antwort
+    if not isinstance(zeilen, list):
+        return None
+    beitraege = []
+    for zeile in zeilen:
+        if not isinstance(zeile, list):
+            continue
+        b = {}
+        for fid, wert in zip(ids, zeile):
+            name = FELD_IDS.get(fid)
+            if name and wert is not None and name not in b:
+                b[name] = wert
+        if b:
+            beitraege.append(b)
+    return beitraege
+
+
 def rohdaten_lesen(rohdir):
     beitraege = {n: {} for n in NETZE}
     for pfad in sorted(glob.glob(os.path.join(rohdir, '*.json'))):
@@ -422,7 +469,11 @@ def rohdaten_lesen(rohdir):
         except Exception as exc:
             print(f'WARNUNG {name}: kein gültiges JSON ({exc})')
             continue
-        for roh in _kandidaten(daten):
+        zeilen = _zeilen_zu_beitraegen(daten)
+        if zeilen is None and isinstance(daten, dict) and 'rows' in daten:
+            print(f'WARNUNG {name}: Zeilen ohne Feld-IDs, Datei bitte als '
+                  '{"metrics": [...], "antwort": ...} speichern')
+        for roh in (zeilen if zeilen is not None else _kandidaten(daten)):
             b = beitrag_normalisieren(roh, netz)
             alt = beitraege[netz].get(b['id'])
             if alt:   # dieselbe ID aus zwei Quellen: Kennzahlen zusammenführen
@@ -471,22 +522,23 @@ def bewerten(liste, jetzt, netz):
         xs = [x for x in xs if x is not None]
         return statistics.median(xs) if xs else None
 
-    m_rate = med(b['wert_je_1000'] for b in feld)
+    # Geglättete Quote: wenige Aufrufe ergeben sonst Zufallswerte (6 Antworten bei 2 Aufrufen)
+    for b in feld:
+        b['quote_geglaettet'] = round(b['wert'] * 1000 / ((b['basis'] or 0) + GLAETTUNG), 2)
+    quoten = [b['quote_geglaettet'] for b in feld]
+    mittel = statistics.mean(quoten)
+    m_rate = max(med(quoten), 0.5 * mittel)   # Bezug, auch wenn der Median 0 ist
+    c_rate = max(1.0, 0.1 * mittel)
     m_basis = med(b['basis'] for b in feld)
-    m_wert = med(b['wert'] for b in feld)
     m_ext = med(b['anteil_extern'] for b in feld)
     for b in feld:
-        teile = []
-        if b['wert_je_1000'] is not None and m_rate is not None:
-            teile.append((0.6, (b['wert_je_1000'] + 0.5) / (m_rate + 0.5)))
-        elif m_wert is not None:
-            teile.append((0.6, (b['wert'] + 1) / (m_wert + 1)))
+        teile = [(0.6, (b['quote_geglaettet'] + c_rate) / (m_rate + c_rate))]
         if b['basis'] is not None and m_basis is not None:
-            teile.append((0.25, (b['basis'] + 10) / (m_basis + 10)))
+            teile.append((0.25, (b['basis'] + 20) / (m_basis + 20)))
         if b['anteil_extern'] is not None and m_ext is not None:
             teile.append((0.15, (b['anteil_extern'] + 0.05) / (m_ext + 0.05)))
         summe = sum(g for g, _ in teile)
-        b['index'] = round(sum(g * x for g, x in teile) / summe, 2) if summe else None
+        b['index'] = round(min(INDEX_MAX, sum(g * x for g, x in teile) / summe), 2)
 
 
 def gruppen(feld, dimension):
@@ -527,7 +579,12 @@ DIM_NAME = {'format': 'Format', 'hook_typ': 'Hook-Mechanik', 'themenfeld': 'Them
 
 def regeln(netz, liste, heute, alt_pausen):
     feld = [b for b in liste if b.get('bewertet') and b.get('index') is not None]
-    erg = {'datenbasis': len(feld), 'genug_daten': len(feld) >= MIN_DATENBASIS,
+    summe_basis = sum(b['basis'] or 0 for b in feld)
+    summe_wert = sum(b['wert'] or 0 for b in feld)
+    erg = {'datenbasis': len(feld), 'reichweite_summe': round(summe_basis),
+           'wert_summe': round(summe_wert, 1),
+           'genug_daten': (len(feld) >= MIN_DATENBASIS and summe_basis >= MIN_REICHWEITE
+                           and summe_wert >= MIN_WERT),
            'verstaerken': [], 'aussetzen': [], 'probe': [], 'top_hooks': [],
            'schwache_hooks': [], 'gruppen': {}}
     pausen = {}
@@ -729,10 +786,16 @@ def markdown(aus):
             teile.append(f'außerhalb der Follower {de(s7["anteil_extern"] * 100)} %')
         m.append('Letzte 7 Tage: ' + ' · '.join(teile))
         m.append(f'Bewertete Beiträge: {n["datenbasis"]}')
+        if netz == 'threads':
+            m.append('Hinweis: Bei Threads mit Antwortkette zählt Metricool die eigenen '
+                     'Folgebeiträge als Antworten mit.')
         if not n['genug_daten']:
-            m.append(f'Unter {MIN_DATENBASIS} bewerteten Beiträgen gelten keine Regeln zum '
-                     'Verstärken oder Aussetzen; die Rotation läuft wie gewohnt, die Top-Hooks '
-                     'dienen als Vorlage für neue Varianten.')
+            m.append(f'Zu wenig Signal für Regeln (nötig: mindestens {MIN_DATENBASIS} bewertete '
+                     f'Beiträge, zusammen {MIN_REICHWEITE} Reichweite und {MIN_WERT} gewichtete '
+                     f'Reaktionen; aktuell {n["datenbasis"]} Beiträge, Reichweite '
+                     f'{de(n["reichweite_summe"])}, Reaktionen {de(n["wert_summe"], 1)}). '
+                     'Verstärken und Aussetzen ruhen, die Rotation läuft wie gewohnt, die '
+                     'Top-Hooks dienen als Vorlage für neue Varianten.')
         m += ['', '### Verstärken (öfter einsetzen, Mechanik variieren)']
         if n['verstaerken']:
             for g in n['verstaerken']:
@@ -872,14 +935,12 @@ def _beispiel_rohdaten(rohdir, jetzt):
             '%Y-%m-%dT%H:%M:%S'), 'timezone': 'Europe/Berlin'}, 'text': hooks[i % 5],
             'views': 1000 + i * 50, 'likes': 5, 'replies': 8 if i % 2 else 1,
             'reposts': 2, 'quotes': 1, 'shares': 1})
-    for i in range(8):
-        t = jetzt - timedelta(days=i + 2)
-        pi.append({'pinId': f'pi{i}', 'created': int(t.timestamp() * 1000),
-                   'pinTitle': hooks[i % 5], 'link':
-                   f'https://chrisalcatrez.de/?utm_source=pinterest&utm_medium=pin&utm_content=p-{131 + i}',
-                   'metrics': [{'name': 'impressions', 'value': 400 + 30 * i},
-                               {'name': 'saves', 'value': i}, {'name': 'outboundClicks', 'value': 2},
-                               {'name': 'pinClicks', 'value': 9}]})
+    pi_ids = ['PIPO02', 'PIPO03', 'PIPO05', 'PIPO07', 'PIPO08', 'PIPO09', 'PIPO10', 'PIPO11']
+    for i in range(8):   # Pinterest im Zeilenformat von Metricool Analytics (UTC-Zeitstempel)
+        t = (jetzt - timedelta(days=i + 2)).astimezone(timezone.utc)
+        pi.append([t.strftime('%Y%m%d%H%M%S'), hooks[i % 5], f'pi{i}',
+                   f'https://www.pinterest.com/pin/pi{i}', str(400 + 30 * i), str(i), '9.0', '2'])
+    pi = {'metrics': pi_ids, 'antwort': {'rows': pi}}
     repo = os.path.join(os.path.dirname(rohdir), 'repo')
     os.makedirs(repo, exist_ok=True)
     open(os.path.join(repo, 'themen.md'), 'w', encoding='utf-8').write('\n'.join(themen) + '\n')
