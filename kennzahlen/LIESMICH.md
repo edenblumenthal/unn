@@ -21,7 +21,8 @@ Täglicher Zahlen-Check für Instagram (_chrisalcatrez_), Threads und Pinterest 
 | Pinterest-Vorrat mit Zahlen (täglich) | 12:23 | aktiv |
 | X-Vorrat neu (täglich) | 12:47 | aktiv; plant erst, wenn X in Metricool verbunden ist, und erinnert montags und donnerstags an die Verbindung |
 | Instagram-Vorrat (Code) | wie bisher | aktiv, unverändert |
-| Threads und Facebook-Vorrat (täglich), Pinterest-Vorrat (täglich), X-Vorrat (täglich) | – | ausgeschaltet am 13.12.2026 (brachen beim Start ab) |
+| Arbeitsplan neu (täglich) | 06:48 Uhr Caracas-Zeit (12:48 Uhr deutscher Zeit) | aktiv; ohne Reels, Videos und Kamera-Auftritte, Meta-Anzeigen nur nach Chris' Ja; prüft morgens den Metricool-Vorrat |
+| Threads und Facebook-Vorrat (täglich), Pinterest-Vorrat (täglich), X-Vorrat (täglich), Arbeitsplan (täglich) | – | ausgeschaltet am 13.12.2026 (brachen beim Start ab) |
 
 ## Dateien
 
