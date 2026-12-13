@@ -93,5 +93,10 @@
     "file": "pdi-20261212T231132Z-miner-kassiert-23-btc-adressfehler.json",
     "message_id": 3803,
     "sent_at": "2026-12-12T23:12:20.201159+00:00"
+  },
+  "2026-12-13-vance-ki-gewinne-teilen-revolution": {
+    "file": "pdi-20261213T001508Z-vance-ki-gewinne-teilen-revolution.json",
+    "message_id": 3804,
+    "sent_at": "2026-12-13T00:18:28.474933+00:00"
   }
 }
