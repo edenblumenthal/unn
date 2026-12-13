@@ -241,7 +241,7 @@ def hook_typ(hook):
     h = hook.strip()
     if not h:
         return 'ohne Text'
-    if re.match(r'^\d+[\s.)]', h) or re.match(r'^(Die|Diese|Meine)\s+\d+\b', h):
+    if re.match(r'^\d{1,2}[.)]?\s+[^\d\s€$]', h) or re.match(r'^(Die|Diese|Meine)\s+\d+\b', h):
         return 'Liste mit Zahl'
     zahl = re.search(r'\d', h)
     geld = re.search(r'[$€]|\bEuro\b|\bDollar\b|\bUSD\b', h, re.I)
