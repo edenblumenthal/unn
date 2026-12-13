@@ -163,5 +163,10 @@
     "file": "pdi-20261213T200523Z-casascius-muenzen-634-btc.json",
     "message_id": 3819,
     "sent_at": "2026-12-13T20:06:25.687302+00:00"
+  },
+  "2026-12-13-buterin-verkauft-kein-eth-ki-angriffe": {
+    "file": "pdi-20261213T210547Z-buterin-verkauft-kein-eth-ki-angriffe.json",
+    "message_id": 3820,
+    "sent_at": "2026-12-13T21:08:39.405822+00:00"
   }
 }
