@@ -143,5 +143,10 @@
     "file": "pdi-20261213T140610Z-hylo-hacker-1428-eth-sky.json",
     "message_id": 3814,
     "sent_at": "2026-12-13T14:08:06.229426+00:00"
+  },
+  "2026-12-13-baidu-ernie-verbotene-nvidia-b300": {
+    "file": "pdi-20261213T150541Z-baidu-ernie-verbotene-nvidia-b300.json",
+    "message_id": 3815,
+    "sent_at": "2026-12-13T15:09:20.451605+00:00"
   }
 }
