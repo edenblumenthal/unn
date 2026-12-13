@@ -118,5 +118,10 @@
     "file": "pdi-20261213T020658Z-bamboo-krypto-app-insolvenzverwaltung.json",
     "message_id": 3809,
     "sent_at": "2026-12-13T02:14:36.359169+00:00"
+  },
+  "2026-12-13-bitcoin-etf-wochenbilanz-plus-571-mio": {
+    "file": "pdi-20261213T031143Z-bitcoin-etf-wochenbilanz-plus-571-mio.json",
+    "message_id": 3810,
+    "sent_at": "2026-12-13T03:12:27.818125+00:00"
   }
 }
