@@ -33,6 +33,7 @@
     "token_env": "TELEGRAM_TOKEN_KRYPTO_KURZCHECK",
     "max_min": 240,
     "chat_id_env": "TELEGRAM_CHAT_ID_KRYPTO_KURZCHECK",
-    "auto_suchen": false
+    "auto_suchen": false,
+    "ein_beitrag": true
   }
 }

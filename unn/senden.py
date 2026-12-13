@@ -38,11 +38,13 @@ STATE_DIR = BASE_DIR
 # Gruppe automatisch per getUpdates suchen, solange die ID fehlt. Fuer Bots, die noch fuer anderes
 # laufen, auf false setzen: dann sucht nur --pruefen bzw. --gruppe-suchen (einmalig von Hand).
 AUTO_SUCHEN = True
+# Bild und Text immer in EINEM Telegram-Beitrag (Bildunterschrift hoechstens 1024 Zeichen), nie aufteilen.
+EIN_BEITRAG = False
 
 
 def waehle_kanal(name: str):
     global KANAL, PREFIX, SIGNATUR, TOKEN_ENV, FOLDER_ID, CHAT_ID, MAX_MIN, SCAN_WINDOW_MIN, SENT_FILE, LAST_FILE
-    global GRUPPE, TITEL_MUSTER, STATE_DIR, AUTO_SUCHEN
+    global GRUPPE, TITEL_MUSTER, STATE_DIR, AUTO_SUCHEN, EIN_BEITRAG
     if name == "unn":
         return
     cfg = json.loads(KANAELE_FILE.read_text(encoding="utf-8"))[name]
@@ -57,6 +59,7 @@ def waehle_kanal(name: str):
     GRUPPE = bool(cfg.get("gruppe"))
     TITEL_MUSTER = cfg.get("titel_muster") or ""
     AUTO_SUCHEN = bool(cfg.get("auto_suchen", True))
+    EIN_BEITRAG = bool(cfg.get("ein_beitrag", False))
     state = BASE_DIR / "kanaele" / name
     state.mkdir(parents=True, exist_ok=True)
     STATE_DIR = state
@@ -272,6 +275,52 @@ def teile_text(text: str, limit: int = TEIL_LIMIT, trenner=("\n\n", "\n", ". ", 
     return [_tags_ausgleichen(t.strip()) for t in out if t.strip()]
 
 
+def tg_laenge(text: str) -> int:
+    """Laenge so, wie Telegram sie zaehlt: ohne HTML-Tags, Entities aufgeloest, in UTF-16-Einheiten."""
+    sichtbar = html.unescape(re.sub(r"<[^>]+>", "", text))
+    return len(sichtbar.encode("utf-16-le")) // 2
+
+
+def kuerze_auf_caption(text: str, limit: int = TG_CAPTION) -> str:
+    """Notbremse fuer EINEN Beitrag: Passt der Text nicht in die Bildunterschrift, fallen von hinten
+    ganze Saetze weg (Schlussgedanke zuerst). Die Schlusszeilen ab „Euer Chris“ bleiben immer stehen."""
+    text = text.strip()
+    if tg_laenge(text) <= limit:
+        return text
+    treffer = list(re.finditer(r"\n\s*\nEuer Chris\b", text))
+    m = treffer[-1] if treffer else None
+    body, schluss = (text[:m.start()].rstrip(), text[m.start():].strip()) if m else (text, "")
+    absaetze = [a for a in body.split("\n\n") if a.strip()]
+
+    def zusammen() -> str:
+        return "\n\n".join(absaetze) + ("\n\n" + schluss if schluss else "")
+
+    while absaetze and tg_laenge(zusammen()) > limit:
+        zeilen = [z for z in absaetze[-1].split("\n") if z.strip()]
+        kopf = 1 if zeilen and re.fullmatch(r"\s*<b>[^<]*</b>\s*", zeilen[0]) else 0
+        if len(zeilen) <= kopf:
+            absaetze.pop()
+            continue
+        saetze = re.split(r"(?<=[.!?…])\s+", zeilen[-1].strip())
+        if len(saetze) > 1:
+            zeilen[-1] = " ".join(saetze[:-1])
+        else:
+            zeilen.pop()
+        if len(zeilen) <= kopf:
+            absaetze.pop()
+        else:
+            absaetze[-1] = "\n".join(zeilen)
+    ergebnis = zusammen()
+    if tg_laenge(ergebnis) > limit or tg_laenge(ergebnis) < limit // 2:
+        # Ohne brauchbare Satzgrenzen: harter Schnitt am Ende des Inhalts, Schlusszeilen bleiben.
+        roh = html.unescape(re.sub(r"<[^>]+>", "", body))
+        platz = max(limit - tg_laenge(schluss) - 3, 0) if schluss else limit - 1
+        ergebnis = html.escape(roh[:platz].rstrip(), quote=False) + "…" + ("\n\n" + html.escape(
+            html.unescape(re.sub(r"<[^>]+>", "", schluss)), quote=False) if schluss else "")
+    print(f"[{KANAL}] WARNUNG: Text fuer EINEN Beitrag gekuerzt ({tg_laenge(text)} -> {tg_laenge(ergebnis)} Zeichen).")
+    return ergebnis
+
+
 def kurze_ueberschrift(item: dict, text: str) -> str:
     titel = (item.get("bild_titel") or "").strip()
     if titel:
@@ -310,15 +359,21 @@ def sende_text(token: str, text: str) -> dict:
     return letzte
 
 
-def sende_bild_und_text(token: str, bilder: list, text: str, titel: str, bild_pflicht: bool = False) -> dict:
-    """Bis 1024 Zeichen: Bild(er) mit dem ganzen Text als Unterschrift.
-    Laenger: erst Bild(er) mit kurzer Ueberschrift, gleich danach der komplette Text
-    (ueber 4096 Zeichen an Absatzgrenzen geteilt). Nichts wird abgeschnitten.
+def sende_bild_und_text(token: str, bilder: list, text: str, titel: str, bild_pflicht: bool = False,
+                        ein_beitrag: bool = False) -> dict:
+    """ein_beitrag=True: Bild und Text kommen IMMER zusammen in einem Beitrag; der Text steht als
+    Bildunterschrift (hoechstens 1024 Zeichen, sonst Notbremse kuerze_auf_caption).
+    Sonst: bis 1024 Zeichen Bild mit Text als Unterschrift; laenger erst Bild mit kurzer Ueberschrift,
+    gleich danach der komplette Text (ueber 4096 Zeichen an Absatzgrenzen geteilt).
     Ist das Bild einmal raus, gilt der Beitrag als gesendet, damit es nie doppelt erscheint."""
     text = text.rstrip()
+    if ein_beitrag:
+        if not bilder:
+            return _sende_teil(token, kuerze_auf_caption(text, TEIL_LIMIT))
+        text = kuerze_auf_caption(text, TG_CAPTION)
     if not bilder:
         return sende_text(token, text)
-    unterschrift = text if len(text) <= TG_CAPTION else titel
+    unterschrift = text if tg_laenge(text) <= TG_CAPTION else titel
     try:
         if len(bilder) == 1:
             foto = tg_upload(token, "sendPhoto", {"chat_id": CHAT_ID, "caption": unterschrift, "parse_mode": "HTML"},
@@ -334,7 +389,7 @@ def sende_bild_und_text(token: str, bilder: list, text: str, titel: str, bild_pf
             raise
         print(f"[{KANAL}] Foto abgelehnt, sende nur Text: {e}")
         return sende_text(token, text)
-    if len(text) <= TG_CAPTION:
+    if tg_laenge(text) <= TG_CAPTION:
         return foto
     try:
         return sende_text(token, text)
@@ -344,7 +399,7 @@ def sende_bild_und_text(token: str, bilder: list, text: str, titel: str, bild_pf
 
 
 def send_kurzcheck(token: str, item: dict) -> dict:
-    """Kurzcheck-Kachel als Foto, danach der Text."""
+    """Kurzcheck: Kachel und Text in EINEM Beitrag (Text als Bildunterschrift)."""
     text = (item.get("text") or "").rstrip()
     try:
         daten = kurzcheck_daten(item)
@@ -358,7 +413,7 @@ def send_kurzcheck(token: str, item: dict) -> dict:
         print(f"[{KANAL}] Kachel gescheitert, sende nur Text: {e}")
         bilder, titel = [], ""
     return sende_bild_und_text(token, bilder, text, kurze_ueberschrift(item, text) if item.get("bild_titel") else titel,
-                               bild_pflicht=True)
+                               bild_pflicht=True, ein_beitrag=True)
 
 
 def makro_daten(item: dict) -> dict:
@@ -394,7 +449,7 @@ def makro_daten(item: dict) -> dict:
 
 
 def send_makro(token: str, item: dict) -> dict:
-    """Woechentliche Makroanalyse: Makro-Kachel mit kurzer Ueberschrift, danach der komplette Text."""
+    """Woechentliche Makroanalyse: Makro-Kachel und Text in EINEM Beitrag (Text als Bildunterschrift)."""
     text = (item.get("text") or "").rstrip()
     try:
         daten = makro_daten(item)
@@ -409,7 +464,7 @@ def send_makro(token: str, item: dict) -> dict:
         print(f"[{KANAL}] Makro-Kachel gescheitert, sende nur Text: {e}")
         bilder, titel = [], ""
     return sende_bild_und_text(token, bilder, text, kurze_ueberschrift(item, text) if item.get("bild_titel") else titel,
-                               bild_pflicht=True)
+                               bild_pflicht=True, ein_beitrag=True)
 
 
 def name_re() -> str:
@@ -619,8 +674,9 @@ def _send_item(token: str, item: dict) -> dict:
     if SIGNATUR and not text.endswith(SIGNATUR):
         text += "\n\n" + SIGNATUR
     # Ueber 1024 Zeichen mit Bild: Bild mit kurzer Ueberschrift, danach der komplette Text.
-    if len(text) > TG_CAPTION:
-        return sende_bild_und_text(token, collect_images(item), text, kurze_ueberschrift(item, text))
+    if EIN_BEITRAG or tg_laenge(text) > TG_CAPTION:
+        return sende_bild_und_text(token, collect_images(item), text, kurze_ueberschrift(item, text),
+                                   ein_beitrag=EIN_BEITRAG)
 
     # Bilder: bei einer Absage von Telegram (HTTP 4xx) geht der Beitrag als reiner Text raus.
     # Andere Stoerungen (Zeitueberschreitung) brechen ab, damit nie Bild und Text doppelt erscheinen.
