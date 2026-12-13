@@ -138,5 +138,10 @@
     "file": "pdi-20261213T120547Z-bitcoin-erste-gewinnwoche-seit-oktober.json",
     "message_id": 3813,
     "sent_at": "2026-12-13T12:10:11.320045+00:00"
+  },
+  "2026-12-13-hylo-hacker-1428-eth-sky": {
+    "file": "pdi-20261213T140610Z-hylo-hacker-1428-eth-sky.json",
+    "message_id": 3814,
+    "sent_at": "2026-12-13T14:08:06.229426+00:00"
   }
 }
