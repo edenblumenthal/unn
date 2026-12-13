@@ -128,5 +128,10 @@
     "file": "pdi-20261213T031150Z-sk-hynix-hebel-etf-minus-80-prozent.json",
     "message_id": 3811,
     "sent_at": "2026-12-13T03:16:39.612284+00:00"
+  },
+  "2026-12-13-ruffing-bitcoin-weg-von-secp256k1": {
+    "file": "pdi-20261213T040730Z-ruffing-bitcoin-weg-von-secp256k1.json",
+    "message_id": 3812,
+    "sent_at": "2026-12-13T04:10:11.333705+00:00"
   }
 }
