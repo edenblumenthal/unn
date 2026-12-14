@@ -248,5 +248,10 @@
     "file": "pdi-20261214T120515Z-g20-miami-gipfel-beginnt.json",
     "message_id": 3839,
     "sent_at": "2026-12-14T12:05:29.913304+00:00"
+  },
+  "2026-12-14-pichai-modi-vizag-ki-hub": {
+    "file": "pdi-20261214T130452Z-pichai-modi-vizag-ki-hub.json",
+    "message_id": 3840,
+    "sent_at": "2026-12-14T13:07:43.313677+00:00"
   }
 }
