@@ -1,1 +1,1 @@
-2026-12-14T05:11:14.318744+00:00 | 2026-12-14-azure-storage-ausfall-weltweit | message_id=3829
+2026-12-14T06:08:57.557310+00:00 | 2026-12-14-bitcoin-wieder-unter-48000 | message_id=3830

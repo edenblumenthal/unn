@@ -208,5 +208,10 @@
     "file": "pdi-20261214T050604Z-azure-storage-ausfall-weltweit.json",
     "message_id": 3829,
     "sent_at": "2026-12-14T05:11:14.318744+00:00"
+  },
+  "2026-12-14-bitcoin-wieder-unter-48000": {
+    "file": "pdi-20261214T060627Z-bitcoin-wieder-unter-48000.json",
+    "message_id": 3830,
+    "sent_at": "2026-12-14T06:08:57.557310+00:00"
   }
 }
