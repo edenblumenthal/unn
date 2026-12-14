@@ -8,5 +8,10 @@
     "file": "kfs-20261214T042530Z-makro-kw51.json",
     "message_id": 573,
     "sent_at": "2026-12-14T06:00:45.833232+00:00"
+  },
+  "2026-12-14-kurzcheck": {
+    "file": "kfs-20261214T064306Z-kurzcheck.json",
+    "message_id": 574,
+    "sent_at": "2026-12-14T07:02:53.034648+00:00"
   }
 }
