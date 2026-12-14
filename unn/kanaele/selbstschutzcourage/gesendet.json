@@ -28,5 +28,10 @@
     "file": "ssc-20261213T191105Z-danach-nach-dem-vorfall.json",
     "message_id": 32,
     "sent_at": "2026-12-13T19:12:41.208262+00:00"
+  },
+  "2026-12-14-lage-lesen-parkhaus-abends": {
+    "file": "ssc-20261214T071054Z-lage-lesen-parkhaus-abends.json",
+    "message_id": 33,
+    "sent_at": "2026-12-14T07:11:15.752158+00:00"
   }
 }
