@@ -198,5 +198,10 @@
     "file": "pdi-20261214T040609Z-altman-keine-belege-cyberangriffe-au.json",
     "message_id": 3826,
     "sent_at": "2026-12-14T04:09:39.959809+00:00"
+  },
+  "2026-12-14-amodei-60-minutes-ki-unvorhersehbar": {
+    "file": "pdi-20261214T050557Z-amodei-60-minutes-ki-unvorhersehbar.json",
+    "message_id": 3827,
+    "sent_at": "2026-12-14T05:07:03.655730+00:00"
   }
 }
