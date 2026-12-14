@@ -188,5 +188,10 @@
     "file": "pdi-20261214T020603Z-bp-verkauft-nordsee-an-serica.json",
     "message_id": 3824,
     "sent_at": "2026-12-14T02:06:09.630795+00:00"
+  },
+  "2026-12-14-nikkei-softbank-plus-10-prozent": {
+    "file": "pdi-20261214T030534Z-nikkei-softbank-plus-10-prozent.json",
+    "message_id": 3825,
+    "sent_at": "2026-12-14T03:07:57.908662+00:00"
   }
 }
