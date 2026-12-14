@@ -228,5 +228,10 @@
     "file": "pdi-20261214T090640Z-baker-hughes-verkauft-ssps-an-expro.json",
     "message_id": 3834,
     "sent_at": "2026-12-14T09:07:46.011190+00:00"
+  },
+  "2026-12-14-bitcoin-unter-47000": {
+    "file": "pdi-20261214T100525Z-bitcoin-unter-47000.json",
+    "message_id": 3835,
+    "sent_at": "2026-12-14T10:09:37.849029+00:00"
   }
 }
