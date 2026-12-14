@@ -183,5 +183,10 @@
     "file": "pdi-20261214T010539Z-kospi-erholt-sich-1-95-prozent.json",
     "message_id": 3823,
     "sent_at": "2026-12-14T01:08:24.784937+00:00"
+  },
+  "2026-12-14-bp-verkauft-nordsee-an-serica": {
+    "file": "pdi-20261214T020603Z-bp-verkauft-nordsee-an-serica.json",
+    "message_id": 3824,
+    "sent_at": "2026-12-14T02:06:09.630795+00:00"
   }
 }
