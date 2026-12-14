@@ -218,5 +218,10 @@
     "file": "pdi-20261214T070555Z-notenbank-woche-ezb-boj-boe-erhoehung.json",
     "message_id": 3831,
     "sent_at": "2026-12-14T07:06:58.685244+00:00"
+  },
+  "2026-12-14-puma-aktie-bricht-ein": {
+    "file": "pdi-20261214T080640Z-puma-aktie-bricht-ein.json",
+    "message_id": 3832,
+    "sent_at": "2026-12-14T08:09:35.646841+00:00"
   }
 }
