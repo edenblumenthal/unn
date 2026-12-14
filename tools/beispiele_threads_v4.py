@@ -28,7 +28,24 @@ MUSTER = [
              'An welcher Stelle hättest du aufgelegt?']),
 ]
 
-RESERVE = []
+RESERVE = [
+    dict(thema='Köder-Wallet mit öffentlicher Seed-Phrase', feld='Betrug', var='These', frei_ab='2027-01-02', verwendet=None,
+         text='Wer eine Seed-Phrase verschenkt, verschenkt kein Geld.\n\nIn zwei fremden Wallets lag fünfstellig USDT. Ich zahlte jeweils rund 10 $ in TRX ein. Nach Minuten weg, mehrmals.\n\nGeschenktes Guthaben ist der Köder, die Gebühr die Beute.\n\nWürdest du in eine fremde Wallet einzahlen?'),
+    dict(thema='Köder-Wallet mit öffentlicher Seed-Phrase', feld='Betrug', var='Story', frei_ab='2027-01-02', verwendet=None,
+         text='Ein Kommentar unter meinem Video: „Hier die Seed-Phrase.“ Ich hab sie eingegeben.\n\nFünfstellig USDT, nur das TRX zum Abheben fehlte. Rund 10 $ rein. Minuten später leer.\n\nFremdes Guthaben hat immer einen fremden Besitzer.\n\nHast du so einen Kommentar schon mal gesehen?'),
+    dict(thema='Rückhol-Betrug nach Verlust (Thomas)', feld='Betrug', var='These', frei_ab='2027-01-02', verwendet=None,
+         text='Nach dem ersten Betrug kommt der zweite, als Hilfe verkleidet.\n\nThomas (Name geändert) verlor rund 40.000 $. Danach schrieben ihm eine Kanzlei, ein „BaFin Team“ und ein „Blockchain Support“.\n\nWer Geld zurückverspricht, will zuerst neues.\n\nKennst du jemanden, dem das passiert ist?'),
+    dict(thema='Rückhol-Betrug nach Verlust (Thomas)', feld='Betrug', var='Story', frei_ab='2027-01-02', verwendet=None,
+         text='2,08 BTC, angeblich ausgesetzt. Gefordert: Ausweis und Stromrechnung.\n\nDiese Mail bekam Thomas (Name geändert) nach rund 40.000 $ Verlust. Er schickte sie mir mit einem Wort: echt?\n\nWer dir unbekanntes Geld meldet, will dein bekanntes.\n\nWas hättest du ihm geantwortet?'),
+    dict(thema='Geldentwertung in Venezuela', feld='Geldentwertung', var='These', frei_ab='2027-01-03', verwendet=None,
+         text='Sparen in einer schwachen Währung ist langsames Verlieren.\n\nIn Venezuela lag die Inflation 2025 bei 475 % (Quelle: ORF). Die Preise stehen hier in Dollar.\n\nEine Währung, der keiner traut, verschwindet von den Preisschildern.\n\nIn welcher Währung würdest du sparen, wenn du hier lebtest?'),
+    dict(thema='Geldentwertung in Venezuela', feld='Geldentwertung', var='Story', frei_ab='2027-01-03', verwendet=None,
+         text='Preisschild in Dollar, Zahlung per Krypto übers Internet. Mein Alltag in Venezuela.\n\n475 % Inflation im Jahr 2025 (Quelle: ORF). Wer hier in Bolívar spart, sieht es schrumpfen.\n\nGeldentwertung merkt man zuerst beim Einkaufen.\n\nWie viel kostet bei dir heute ein Brot?'),
+    dict(thema='Fake-Admin mit meinem Namen in Telegram', feld='Betrug', var='These', frei_ab='2027-01-03', verwendet=None,
+         text='In jeder Krypto-Gruppe gibt es zwei Admins. Einer davon ist falsch.\n\nIn meiner Gruppe schrieb ein Fake-Account mit meinem Namen Mitglieder an. Geschätzt 4.000 bis 5.000 € weg.\n\nEchte Admins schreiben in die Gruppe, falsche ins Private.\n\nPrüfst du den Namen oder das Profil dahinter?'),
+    dict(thema='Fake-Admin mit meinem Namen in Telegram', feld='Betrug', var='Story', frei_ab='2027-01-03', verwendet=None,
+         text='Mein Name, mein Bild, ein anderer Account. Wallets leer.\n\nIch war Admin der Telegram-Gruppe eines Coin-Projekts. Ein Doppelgänger schrieb Mitglieder privat an. Auf meine Fragen nach dem Entwicklerteam: keine Antwort.\n\nEin bekannter Name im Chat beweist null.\n\nWas hättest du dem Doppelgänger geantwortet?'),
+]
 
 if __name__ == '__main__':
     for m in MUSTER:
