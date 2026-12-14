@@ -263,5 +263,10 @@
     "file": "pdi-20261214T150522Z-bms-milvexian-studie-gescheitert.json",
     "message_id": 3844,
     "sent_at": "2026-12-14T15:07:29.902902+00:00"
+  },
+  "2026-12-14-etherscan-server-gehackt": {
+    "file": "pdi-20261214T150523Z-etherscan-server-gehackt.json",
+    "message_id": 3845,
+    "sent_at": "2026-12-14T15:11:39.323501+00:00"
   }
 }
