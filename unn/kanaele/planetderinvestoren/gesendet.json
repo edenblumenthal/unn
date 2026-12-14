@@ -243,5 +243,10 @@
     "file": "pdi-20261214T110539Z-astrazeneca-rhythm-10-5-mrd.json",
     "message_id": 3838,
     "sent_at": "2026-12-14T11:07:31.518673+00:00"
+  },
+  "2026-12-14-g20-miami-gipfel-beginnt": {
+    "file": "pdi-20261214T120515Z-g20-miami-gipfel-beginnt.json",
+    "message_id": 3839,
+    "sent_at": "2026-12-14T12:05:29.913304+00:00"
   }
 }
