@@ -238,5 +238,10 @@
     "file": "pdi-20261214T100526Z-ki-chip-kredite-232-mrd.json",
     "message_id": 3837,
     "sent_at": "2026-12-14T10:13:47.735694+00:00"
+  },
+  "2026-12-14-astrazeneca-rhythm-10-5-mrd": {
+    "file": "pdi-20261214T110539Z-astrazeneca-rhythm-10-5-mrd.json",
+    "message_id": 3838,
+    "sent_at": "2026-12-14T11:07:31.518673+00:00"
   }
 }
