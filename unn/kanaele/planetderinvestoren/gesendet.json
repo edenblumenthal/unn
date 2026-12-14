@@ -258,5 +258,10 @@
     "file": "pdi-20261214T140554Z-meta-stoerung-instagram-whatsapp.json",
     "message_id": 3843,
     "sent_at": "2026-12-14T14:09:46.787183+00:00"
+  },
+  "2026-12-14-bms-milvexian-studie-gescheitert": {
+    "file": "pdi-20261214T150522Z-bms-milvexian-studie-gescheitert.json",
+    "message_id": 3844,
+    "sent_at": "2026-12-14T15:07:29.902902+00:00"
   }
 }
