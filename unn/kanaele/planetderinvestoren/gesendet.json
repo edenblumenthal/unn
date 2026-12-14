@@ -193,5 +193,10 @@
     "file": "pdi-20261214T030534Z-nikkei-softbank-plus-10-prozent.json",
     "message_id": 3825,
     "sent_at": "2026-12-14T03:07:57.908662+00:00"
+  },
+  "2026-12-14-altman-keine-belege-cyberangriffe-au": {
+    "file": "pdi-20261214T040609Z-altman-keine-belege-cyberangriffe-au.json",
+    "message_id": 3826,
+    "sent_at": "2026-12-14T04:09:39.959809+00:00"
   }
 }
