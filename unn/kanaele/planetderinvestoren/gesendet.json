@@ -168,5 +168,10 @@
     "file": "pdi-20261213T210547Z-buterin-verkauft-kein-eth-ki-angriffe.json",
     "message_id": 3820,
     "sent_at": "2026-12-13T21:08:39.405822+00:00"
+  },
+  "2026-12-14-japan-tankan-industrie-steigt-auf-27": {
+    "file": "pdi-20261214T000615Z-japan-tankan-industrie-steigt-auf-27.json",
+    "message_id": 3821,
+    "sent_at": "2026-12-14T00:06:33.165146+00:00"
   }
 }
