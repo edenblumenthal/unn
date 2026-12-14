@@ -213,5 +213,10 @@
     "file": "pdi-20261214T060627Z-bitcoin-wieder-unter-48000.json",
     "message_id": 3830,
     "sent_at": "2026-12-14T06:08:57.557310+00:00"
+  },
+  "2026-12-14-notenbank-woche-ezb-boj-boe-erhoehung": {
+    "file": "pdi-20261214T070555Z-notenbank-woche-ezb-boj-boe-erhoehung.json",
+    "message_id": 3831,
+    "sent_at": "2026-12-14T07:06:58.685244+00:00"
   }
 }
