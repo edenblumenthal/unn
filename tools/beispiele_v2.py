@@ -42,6 +42,12 @@ POSTS = {
 }
 
 
+# Beiträge 1 bis 3 nach dem Neustart (Lauf vom 14.12.2026), Texte in beitraege_ig_dez.py
+from beitraege_ig_dez import P as _P
+POSTS.update({_n: dict(format=_p['format'], thema=_p['thema'], slides=(lambda _p=_p: _p['slides']), caption=_p['caption'])
+              for _n, _p in _P.items()})
+
+
 def render(n):
     p = POSTS[n]
     for k in ('thema', 'caption'):
