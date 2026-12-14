@@ -178,5 +178,10 @@
     "file": "pdi-20261214T000617Z-us-futures-steigen-nach-verlustwoche.json",
     "message_id": 3822,
     "sent_at": "2026-12-14T00:10:43.327845+00:00"
+  },
+  "2026-12-14-kospi-erholt-sich-1-95-prozent": {
+    "file": "pdi-20261214T010539Z-kospi-erholt-sich-1-95-prozent.json",
+    "message_id": 3823,
+    "sent_at": "2026-12-14T01:08:24.784937+00:00"
   }
 }
