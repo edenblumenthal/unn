@@ -120,7 +120,7 @@ P[3] = dict(format='Gegenüberstellung', thema='Früher ich – Heute ich: Best�
        'Heute ich', ['Ich frage: Wer verdient daran, wenn ich kaufe?', 'Ich frage mich selbst: Kann ich es in zwei Sätzen erklären?', 'Ich prüfe, wer die App gebaut hat, bevor ich lade.', 'Ohne zwei Sätze bleibt mein Geld liegen.'],
        title='Ein Gesicht kostete mich <em>5.000\u00a0$</em>. Das frage ich heute stattdessen.', cta=cta3)],
  alt=['Gegenüberstellung: Ein Gesicht kostete mich 5.000 Dollar. Das frage ich heute stattdessen. Früher ich: Ein bekanntes Gesicht war mein Ja, 5.000 Dollar weg; ich fragte andere, ob mein Kauf passt; die App sah echt aus, also lud ich sie, 70.000 Dollar weg; ich kaufte, ohne es erklären zu können. Heute ich: Ich frage, wer daran verdient, wenn ich kaufe; ich frage mich selbst, ob ich es in zwei Sätzen erklären kann; ich prüfe, wer die App gebaut hat, bevor ich lade; ohne zwei Sätze bleibt mein Geld liegen. ' + cta3],
- caption='''Lange hab ich bei anderen nach einem Ja gesucht. Teuer wurde jedes einzelne.
+ caption='''Lange hab ich bei anderen nach einem Ja gesucht. Heute frage ich zuerst mich selbst.
 
 Ich weiß, wie es dir geht. Du willst mit Krypto anfangen und fragst erst mal rum. In der Gruppe, im Chat, bei dem, der so sicher klingt.
 
