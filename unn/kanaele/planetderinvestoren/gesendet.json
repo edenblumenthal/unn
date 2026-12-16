@@ -288,5 +288,10 @@
     "file": "pdi-20261216T130525Z-first-majestic-endeavour.json",
     "message_id": 3853,
     "sent_at": "2026-12-16T13:08:11.249518+00:00"
+  },
+  "2026-12-16-us-einzelhandel-november": {
+    "file": "pdi-20261216T140519Z-us-einzelhandel-november.json",
+    "message_id": 3854,
+    "sent_at": "2026-12-16T14:06:05.323096+00:00"
   }
 }
