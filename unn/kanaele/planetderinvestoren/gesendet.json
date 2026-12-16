@@ -313,5 +313,10 @@
     "file": "pdi-20261216T170621Z-nvidia-chips-gestohlen-200-mio.json",
     "message_id": 3859,
     "sent_at": "2026-12-16T17:12:29.250703+00:00"
+  },
+  "2026-12-16-bitcoin-unter-43000": {
+    "file": "pdi-20261216T180507Z-bitcoin-unter-43000.json",
+    "message_id": 3860,
+    "sent_at": "2026-12-16T18:06:22.859933+00:00"
   }
 }
