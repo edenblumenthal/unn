@@ -273,5 +273,10 @@
     "file": "pdi-20261216T110510Z-uk-inflation-november.json",
     "message_id": 3849,
     "sent_at": "2026-12-16T11:05:14.546901+00:00"
+  },
+  "2026-12-16-bitcoin-unter-44000": {
+    "file": "pdi-20261216T120610Z-bitcoin-unter-44000.json",
+    "message_id": 3850,
+    "sent_at": "2026-12-16T12:06:20.762123+00:00"
   }
 }
