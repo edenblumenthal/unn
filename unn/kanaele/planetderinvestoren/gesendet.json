@@ -278,5 +278,10 @@
     "file": "pdi-20261216T120610Z-bitcoin-unter-44000.json",
     "message_id": 3850,
     "sent_at": "2026-12-16T12:06:20.762123+00:00"
+  },
+  "2026-12-16-us-versicherer-cyberangriffe": {
+    "file": "pdi-20261216T120611Z-us-versicherer-cyberangriffe.json",
+    "message_id": 3851,
+    "sent_at": "2026-12-16T12:10:29.288440+00:00"
   }
 }
