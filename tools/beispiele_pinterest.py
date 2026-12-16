@@ -126,7 +126,7 @@ PINS = {
     '136': dict(nr=136, datum='20.12.2026', pinnwand='Krypto für Anfänger', uhrzeit='20:31', format='Kurve', farbe='hell',
       titel='Bitcoin für Anfänger: Kurs halbiert in 4 Monaten? 3 Regeln, bevor du in Panik verkaufst',
       beschreibung='Bitcoin für Anfänger heißt auch: Der Kurs kann sich halbieren. Anfang Februar 2026 war ein Bitcoin nur halb so viel wert wie vier Monate davor (Quelle: RNZ, 06.02.2026). Ende 2024 hab ich alle meine Bitcoin in Panik verkauft. Eine Regel für rote Tage hatte ich keine. Heute steht sie fest, bevor ich kaufe. Keine Kursprognose. Kostenloses Training über den Link.',
-      alt='Bitcoin für Anfänger: fallende Kurve mit Kreuzen, darunter drei Regeln gegen den Panikverkauf.',
+      alt='Bitcoin für Anfänger: Kurve mit Kreuz am Tag des Panikverkaufs, darunter drei Regeln für rote Tage.',
       bau=lambda: pin2('light', 'Kurs <em>halbiert</em>? 3 Regeln vor dem Verkauf',
          vz_curve('Ende 2024 hab ich in Panik verkauft', marks='x'),
          ['Regel steht vor dem Kauf', 'Nur Geld, das liegen darf', 'Rote Tage ändern keinen Plan'],
