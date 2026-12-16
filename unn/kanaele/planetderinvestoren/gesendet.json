@@ -283,5 +283,10 @@
     "file": "pdi-20261216T120611Z-us-versicherer-cyberangriffe.json",
     "message_id": 3851,
     "sent_at": "2026-12-16T12:10:29.288440+00:00"
+  },
+  "2026-12-16-first-majestic-endeavour": {
+    "file": "pdi-20261216T130525Z-first-majestic-endeavour.json",
+    "message_id": 3853,
+    "sent_at": "2026-12-16T13:08:11.249518+00:00"
   }
 }
