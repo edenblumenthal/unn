@@ -308,5 +308,10 @@
     "file": "pdi-20261216T170619Z-databricks-236-mrd.json",
     "message_id": 3857,
     "sent_at": "2026-12-16T17:08:17.255085+00:00"
+  },
+  "2026-12-16-nvidia-chips-gestohlen-200-mio": {
+    "file": "pdi-20261216T170621Z-nvidia-chips-gestohlen-200-mio.json",
+    "message_id": 3859,
+    "sent_at": "2026-12-16T17:12:29.250703+00:00"
   }
 }
