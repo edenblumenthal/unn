@@ -73,5 +73,10 @@
     "file": "gs-20261216T152407Z-klima-november-2026-kaelter.json",
     "message_id": 8598,
     "sent_at": "2026-12-16T15:24:45.689945+00:00"
+  },
+  "2026-12-16-studie-darmmolekuele-hirnalterung": {
+    "file": "gs-20261216T182410Z-studie-darmmolekuele-hirnalterung.json",
+    "message_id": 8601,
+    "sent_at": "2026-12-16T18:27:09.092587+00:00"
   }
 }
