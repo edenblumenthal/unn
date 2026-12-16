@@ -298,5 +298,10 @@
     "file": "pdi-20261216T150454Z-bitcoin-etf-abfluesse.json",
     "message_id": 3855,
     "sent_at": "2026-12-16T15:08:06.661208+00:00"
+  },
+  "2026-12-16-oracle-erstattung-13-mrd": {
+    "file": "pdi-20261216T160557Z-oracle-erstattung-13-mrd.json",
+    "message_id": 3856,
+    "sent_at": "2026-12-16T16:06:07.480916+00:00"
   }
 }
