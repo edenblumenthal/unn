@@ -68,5 +68,10 @@
     "file": "gs-20261216T122357Z-alltag-ernaehrung-entzuendungsbakterien.json",
     "message_id": 8596,
     "sent_at": "2026-12-16T12:27:00.574230+00:00"
+  },
+  "2026-12-16-klima-november-2026-kaelter": {
+    "file": "gs-20261216T152407Z-klima-november-2026-kaelter.json",
+    "message_id": 8598,
+    "sent_at": "2026-12-16T15:24:45.689945+00:00"
   }
 }
