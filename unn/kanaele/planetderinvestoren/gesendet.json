@@ -333,5 +333,10 @@
     "file": "pdi-20261216T200529Z-nordkorea-krypto-7-4-mrd.json",
     "message_id": 3864,
     "sent_at": "2026-12-16T20:10:07.904154+00:00"
+  },
+  "2026-12-16-google-gemini-live-duplex": {
+    "file": "pdi-20261216T230536Z-google-gemini-live-duplex.json",
+    "message_id": 3865,
+    "sent_at": "2026-12-16T23:05:55.209837+00:00"
   }
 }
