@@ -268,5 +268,10 @@
     "file": "pdi-20261214T150523Z-etherscan-server-gehackt.json",
     "message_id": 3845,
     "sent_at": "2026-12-14T15:11:39.323501+00:00"
+  },
+  "2026-12-16-uk-inflation-november": {
+    "file": "pdi-20261216T110510Z-uk-inflation-november.json",
+    "message_id": 3849,
+    "sent_at": "2026-12-16T11:05:14.546901+00:00"
   }
 }
