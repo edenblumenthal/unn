@@ -328,5 +328,10 @@
     "file": "pdi-20261216T200528Z-chips-rally-sox-5-prozent.json",
     "message_id": 3863,
     "sent_at": "2026-12-16T20:06:00.971793+00:00"
+  },
+  "2026-12-16-nordkorea-krypto-7-4-mrd": {
+    "file": "pdi-20261216T200529Z-nordkorea-krypto-7-4-mrd.json",
+    "message_id": 3864,
+    "sent_at": "2026-12-16T20:10:07.904154+00:00"
   }
 }
