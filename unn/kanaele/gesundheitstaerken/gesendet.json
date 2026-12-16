@@ -78,5 +78,10 @@
     "file": "gs-20261216T182410Z-studie-darmmolekuele-hirnalterung.json",
     "message_id": 8601,
     "sent_at": "2026-12-16T18:27:09.092587+00:00"
+  },
+  "2026-12-16-alltag-schlafrhythmus-sterberisiko": {
+    "file": "gs-20261216T202415Z-alltag-schlafrhythmus-sterberisiko.json",
+    "message_id": 8603,
+    "sent_at": "2026-12-16T20:26:28.667165+00:00"
   }
 }
