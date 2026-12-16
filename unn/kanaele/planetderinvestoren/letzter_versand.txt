@@ -1,1 +1,1 @@
-2026-12-16T14:06:05.323096+00:00 | 2026-12-16-us-einzelhandel-november | message_id=3854
+2026-12-16T15:08:06.661208+00:00 | 2026-12-16-bitcoin-etf-abfluesse | message_id=3855

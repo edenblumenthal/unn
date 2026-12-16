@@ -293,5 +293,10 @@
     "file": "pdi-20261216T140519Z-us-einzelhandel-november.json",
     "message_id": 3854,
     "sent_at": "2026-12-16T14:06:05.323096+00:00"
+  },
+  "2026-12-16-bitcoin-etf-abfluesse": {
+    "file": "pdi-20261216T150454Z-bitcoin-etf-abfluesse.json",
+    "message_id": 3855,
+    "sent_at": "2026-12-16T15:08:06.661208+00:00"
   }
 }
