@@ -38,5 +38,10 @@
     "file": "ssc-20261214T111036Z-gedankenspiel-sbahn-bedraengen.json",
     "message_id": 34,
     "sent_at": "2026-12-14T11:11:46.817581+00:00"
+  },
+  "2026-12-16-gedankenspiel-gruppe-versperrt-weg": {
+    "file": "ssc-20261216T111100Z-gedankenspiel-gruppe-versperrt-weg.json",
+    "message_id": 35,
+    "sent_at": "2026-12-16T11:13:26.872831+00:00"
   }
 }
