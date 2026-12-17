@@ -373,5 +373,10 @@
     "file": "pdi-20261217T040512Z-sec-onchain-lending-keine-wertpapiere.json",
     "message_id": 3874,
     "sent_at": "2026-12-17T04:11:43.309459+00:00"
+  },
+  "2026-12-17-australien-arbeitslosigkeit-4-8": {
+    "file": "pdi-20261217T050605Z-australien-arbeitslosigkeit-4-8.json",
+    "message_id": 3875,
+    "sent_at": "2026-12-17T05:08:45.708207+00:00"
   }
 }
