@@ -463,5 +463,10 @@
     "file": "pdi-20261217T170526Z-lutnick-alice-huang-anklage.json",
     "message_id": 3894,
     "sent_at": "2026-12-17T17:07:43.089634+00:00"
+  },
+  "2026-12-17-wolfspeed-micron-600-mio": {
+    "file": "pdi-20261217T180514Z-wolfspeed-micron-600-mio.json",
+    "message_id": 3895,
+    "sent_at": "2026-12-17T18:09:16.571166+00:00"
   }
 }
