@@ -423,5 +423,10 @@
     "file": "pdi-20261217T110514Z-bitcoin-ueber-45500.json",
     "message_id": 3885,
     "sent_at": "2026-12-17T11:08:46.289726+00:00"
+  },
+  "2026-12-17-boe-leitzins-haelt-4": {
+    "file": "pdi-20261217T120523Z-boe-leitzins-haelt-4.json",
+    "message_id": 3886,
+    "sent_at": "2026-12-17T12:06:13.022132+00:00"
   }
 }
