@@ -408,5 +408,10 @@
     "file": "pdi-20261217T090510Z-microsoft-amazon-trump-ki-pakt.json",
     "message_id": 3882,
     "sent_at": "2026-12-17T09:09:52.179059+00:00"
+  },
+  "2026-12-17-ifo-dezember-90-7": {
+    "file": "pdi-20261217T100526Z-ifo-dezember-90-7.json",
+    "message_id": 3883,
+    "sent_at": "2026-12-17T10:07:15.272244+00:00"
   }
 }
