@@ -363,5 +363,10 @@
     "file": "pdi-20261217T030512Z-asien-chip-rally.json",
     "message_id": 3872,
     "sent_at": "2026-12-17T03:06:16.538774+00:00"
+  },
+  "2026-12-17-hormuz-vier-tanker-explodiert": {
+    "file": "pdi-20261217T040510Z-hormuz-vier-tanker-explodiert.json",
+    "message_id": 3873,
+    "sent_at": "2026-12-17T04:07:36.185125+00:00"
   }
 }
