@@ -448,5 +448,10 @@
     "file": "pdi-20261217T160519Z-nvidia-plus-8-8-chip-rally.json",
     "message_id": 3891,
     "sent_at": "2026-12-17T16:06:01.405856+00:00"
+  },
+  "2026-12-17-bitcoin-ueber-46000": {
+    "file": "pdi-20261217T160520Z-bitcoin-ueber-46000.json",
+    "message_id": 3892,
+    "sent_at": "2026-12-17T16:10:10.562880+00:00"
   }
 }
