@@ -378,5 +378,10 @@
     "file": "pdi-20261217T050605Z-australien-arbeitslosigkeit-4-8.json",
     "message_id": 3875,
     "sent_at": "2026-12-17T05:08:45.708207+00:00"
+  },
+  "2026-12-17-samsung-texas-133-mrd": {
+    "file": "pdi-20261217T060522Z-samsung-texas-133-mrd.json",
+    "message_id": 3876,
+    "sent_at": "2026-12-17T06:05:45.966583+00:00"
   }
 }
