@@ -428,5 +428,10 @@
     "file": "pdi-20261217T120523Z-boe-leitzins-haelt-4.json",
     "message_id": 3886,
     "sent_at": "2026-12-17T12:06:13.022132+00:00"
+  },
+  "2026-12-17-us-rendite-10j-4-96": {
+    "file": "pdi-20261217T130526Z-us-rendite-10j-4-96.json",
+    "message_id": 3887,
+    "sent_at": "2026-12-17T13:07:41.263166+00:00"
   }
 }
