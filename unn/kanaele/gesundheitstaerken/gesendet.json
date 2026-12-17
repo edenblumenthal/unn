@@ -83,5 +83,10 @@
     "file": "gs-20261216T202415Z-alltag-schlafrhythmus-sterberisiko.json",
     "message_id": 8603,
     "sent_at": "2026-12-16T20:26:28.667165+00:00"
+  },
+  "2026-12-17-studie-eierstock-alterungsuhr": {
+    "file": "gs-20261217T063504Z-studie-eierstock-alterungsuhr.json",
+    "message_id": 8607,
+    "sent_at": "2026-12-17T06:38:26.799236+00:00"
   }
 }
