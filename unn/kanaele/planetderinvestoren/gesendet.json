@@ -348,5 +348,10 @@
     "file": "pdi-20261217T010619Z-nvidia-ny-generalstaatsanwalt.json",
     "message_id": 3867,
     "sent_at": "2026-12-17T01:08:00.889768+00:00"
+  },
+  "2026-12-17-anthropic-17-mrd-nvidia-chips": {
+    "file": "pdi-20261217T020545Z-anthropic-17-mrd-nvidia-chips.json",
+    "message_id": 3869,
+    "sent_at": "2026-12-17T02:09:09.645193+00:00"
   }
 }
