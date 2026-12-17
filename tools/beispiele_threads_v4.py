@@ -45,6 +45,22 @@ RESERVE = [
          text='In jeder Krypto-Gruppe gibt es zwei Admins. Einer davon ist falsch.\n\nIn meiner Gruppe schrieb ein Fake-Account mit meinem Namen Mitglieder an. Geschätzt 4.000 bis 5.000 € weg.\n\nEchte Admins schreiben in die Gruppe, falsche ins Private.\n\nPrüfst du den Namen oder das Profil dahinter?'),
     dict(thema='Fake-Admin mit meinem Namen in Telegram', feld='Betrug', var='Story', frei_ab='2027-01-03', verwendet=None,
          text='Mein Name, mein Bild, ein anderer Account. Wallets leer.\n\nIch war Admin der Telegram-Gruppe eines Coin-Projekts. Ein Doppelgänger schrieb Mitglieder privat an. Auf meine Fragen nach dem Entwicklerteam: keine Antwort.\n\nEin bekannter Name im Chat beweist null.\n\nWas hättest du dem Doppelgänger geantwortet?'),
+    dict(thema='AML-Verifizierung mit Seed-Phrase (Elena, Markus, Leon, Sabine)', feld='Betrug', var='These', frei_ab='2027-01-04', verwendet=None,
+         text='Geldwäscheregeln verlangen nie deine 12 Wörter. Betrüger schon.\n\nEin „AML-Supporter“ wollte von vier Leuten aus meiner Community die Seed-Phrase. Alle vier gaben sie heraus. Danach war das Geld weg.\n\nWer verifizieren will, sollte nie Zugriff bekommen.\n\nWürdest du bei „neue Regeln“ zuerst nachfragen oder zuerst gehorchen?'),
+    dict(thema='AML-Verifizierung mit Seed-Phrase (Elena, Markus, Leon, Sabine)', feld='Betrug', var='Story', frei_ab='2027-01-04', verwendet=None,
+         text='Vier Nachrichten, ein Wortlaut. Vier Wallets leer.\n\nElena, Markus, Leon und Sabine (Namen geändert) sollten ihre Wallet wegen Geldwäsche verifizieren. Der „AML-Supporter“ wollte die Seed-Phrase. Sie gaben sie heraus.\n\nAmtliche Wörter machen aus einer Bitte einen Befehl.\n\nHättest du die Nachricht für echt gehalten?'),
+    dict(thema='Memecoin-Verlust, heute langweiliges System', feld='Psychologie', var='Fall', frei_ab='2027-01-04', verwendet=None,
+         text='Ein Memecoin, null Verständnis. Das Geld war weg.\n\nGekauft hab ich, ohne zu wissen, was ich kaufe. Heute kaufe ich nur nach vier festen Schritten. Jedes Jahr fünfstellig. Meine Zahl, kein Versprechen für dich.\n\nAufregung kostet, Wiederholung zahlt.\n\nWas hast du schon mal gekauft, ohne zu wissen, was es ist?'),
+    dict(thema='Memecoin-Verlust, heute langweiliges System', feld='Psychologie', var='These', frei_ab='2027-01-04', verwendet=None,
+         text='Wer beim Kaufen Herzklopfen hat, kauft zu teuer.\n\nMein Memecoin war aufregend. Das Geld war danach weg. Mein System heute ist langweilig: vier Schritte, immer gleich. Jedes Jahr fünfstellig, meine Zahl, kein Versprechen für dich.\n\nLangeweile ist beim Ersparten ein gutes Zeichen.\n\nKaufst du lieber aufregend oder langweilig?'),
+    dict(thema='Influencer-Coins mit Rug Pull', feld='Betrug', var='Fall', frei_ab='2027-01-05', verwendet=None,
+         text='5.000 $ für einen Coin aus dem Feed. Kurs danach: senkrecht runter.\n\nEin Influencer zeigte ihn, ich kaufte. Die Macher verkauften ihre Coins auf einmal. Zwei bis drei solcher Coins hab ich gekauft. Keiner überlebte.\n\nFollower sind keine Prüfung.\n\nWie viele Follower bräuchte jemand, damit du kaufst?'),
+    dict(thema='Influencer-Coins mit Rug Pull', feld='Betrug', var='Story', frei_ab='2027-01-05', verwendet=None,
+         text='Ich hab einem Gesicht vertraut. Kosten: 5.000 $.\n\nEs war ein Influencer-Coin. Eines Tages verkauften die Macher alles auf einmal. Der Kurs fiel senkrecht. Ich hielt den Rest.\n\nBekannte Gesichter senken die Vorsicht, nie das Risiko.\n\nWem aus deinem Feed würdest du Geld anvertrauen?'),
+    dict(thema='Panikverkauf Ende 2024', feld='Psychologie', var='These', frei_ab='2027-01-05', verwendet=None,
+         text='Der gefährlichste Verkäufer im Depot bist du selbst.\n\nEnde 2024 hab ich alle meine Bitcoin verkauft. In Panik. Kein Betrüger war daran beteiligt.\n\nEin Plan für rote Tage entsteht an grünen.\n\nHast du eine Regel für den Tag, an dem alles fällt?'),
+    dict(thema='Panikverkauf Ende 2024', feld='Psychologie', var='Story', frei_ab='2027-01-05', verwendet=None,
+         text='Ein Klick, alle Bitcoin weg. Gedrückt hab ich selbst.\n\nEnde 2024, Panik, Verkaufen. Heute kaufe ich nach festen Schritten und schaue seltener auf den Kurs.\n\nWer täglich auf den Kurs schaut, verkauft öfter.\n\nWie oft am Tag schaust du auf den Kurs?'),
 ]
 
 if __name__ == '__main__':
