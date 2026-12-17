@@ -433,5 +433,10 @@
     "file": "pdi-20261217T130526Z-us-rendite-10j-4-96.json",
     "message_id": 3887,
     "sent_at": "2026-12-17T13:07:41.263166+00:00"
+  },
+  "2026-12-17-ezb-leitzins-2-75": {
+    "file": "pdi-20261217T140452Z-ezb-leitzins-2-75.json",
+    "message_id": 3889,
+    "sent_at": "2026-12-17T14:04:57.873158+00:00"
   }
 }
