@@ -343,5 +343,10 @@
     "file": "pdi-20261217T000548Z-lennar-q4-verfehlt.json",
     "message_id": 3866,
     "sent_at": "2026-12-17T00:06:55.559775+00:00"
+  },
+  "2026-12-17-nvidia-ny-generalstaatsanwalt": {
+    "file": "pdi-20261217T010619Z-nvidia-ny-generalstaatsanwalt.json",
+    "message_id": 3867,
+    "sent_at": "2026-12-17T01:08:00.889768+00:00"
   }
 }
