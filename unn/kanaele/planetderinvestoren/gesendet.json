@@ -413,5 +413,10 @@
     "file": "pdi-20261217T100526Z-ifo-dezember-90-7.json",
     "message_id": 3883,
     "sent_at": "2026-12-17T10:07:15.272244+00:00"
+  },
+  "2026-12-17-norwegen-leitzins-4-5": {
+    "file": "pdi-20261217T100528Z-norwegen-leitzins-4-5.json",
+    "message_id": 3884,
+    "sent_at": "2026-12-17T10:11:24.308304+00:00"
   }
 }
