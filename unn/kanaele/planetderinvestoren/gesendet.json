@@ -398,5 +398,10 @@
     "file": "pdi-20261217T080548Z-brent-88-dollar.json",
     "message_id": 3879,
     "sent_at": "2026-12-17T08:08:22.432887+00:00"
+  },
+  "2026-12-17-spacex-broadcom-ki-chip": {
+    "file": "pdi-20261217T090508Z-spacex-broadcom-ki-chip.json",
+    "message_id": 3880,
+    "sent_at": "2026-12-17T09:05:43.877599+00:00"
   }
 }
