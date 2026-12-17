@@ -468,5 +468,10 @@
     "file": "pdi-20261217T180514Z-wolfspeed-micron-600-mio.json",
     "message_id": 3895,
     "sent_at": "2026-12-17T18:09:16.571166+00:00"
+  },
+  "2026-12-17-moderna-blasenkrebs-impfstoff": {
+    "file": "pdi-20261217T180515Z-moderna-blasenkrebs-impfstoff.json",
+    "message_id": 3897,
+    "sent_at": "2026-12-17T18:13:26.498009+00:00"
   }
 }
