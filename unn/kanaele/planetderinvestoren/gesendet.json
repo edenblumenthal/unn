@@ -458,5 +458,10 @@
     "file": "pdi-20261217T160521Z-cleanspark-verkauft-7442-btc.json",
     "message_id": 3893,
     "sent_at": "2026-12-17T16:14:19.394344+00:00"
+  },
+  "2026-12-17-lutnick-alice-huang-anklage": {
+    "file": "pdi-20261217T170526Z-lutnick-alice-huang-anklage.json",
+    "message_id": 3894,
+    "sent_at": "2026-12-17T17:07:43.089634+00:00"
   }
 }
