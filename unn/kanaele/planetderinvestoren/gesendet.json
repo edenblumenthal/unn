@@ -388,5 +388,10 @@
     "file": "pdi-20261217T070519Z-tsmc-texas-22-6-mrd.json",
     "message_id": 3877,
     "sent_at": "2026-12-17T07:07:04.805866+00:00"
+  },
+  "2026-12-17-physical-intelligence-1-5-mrd": {
+    "file": "pdi-20261217T070522Z-physical-intelligence-1-5-mrd.json",
+    "message_id": 3878,
+    "sent_at": "2026-12-17T07:11:11.576654+00:00"
   }
 }
