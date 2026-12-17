@@ -368,5 +368,10 @@
     "file": "pdi-20261217T040510Z-hormuz-vier-tanker-explodiert.json",
     "message_id": 3873,
     "sent_at": "2026-12-17T04:07:36.185125+00:00"
+  },
+  "2026-12-17-sec-onchain-lending-keine-wertpapiere": {
+    "file": "pdi-20261217T040512Z-sec-onchain-lending-keine-wertpapiere.json",
+    "message_id": 3874,
+    "sent_at": "2026-12-17T04:11:43.309459+00:00"
   }
 }
