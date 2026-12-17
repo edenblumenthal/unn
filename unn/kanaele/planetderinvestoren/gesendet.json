@@ -353,5 +353,10 @@
     "file": "pdi-20261217T020545Z-anthropic-17-mrd-nvidia-chips.json",
     "message_id": 3869,
     "sent_at": "2026-12-17T02:09:09.645193+00:00"
+  },
+  "2026-12-17-openai-ipo-februar": {
+    "file": "pdi-20261217T020547Z-openai-ipo-februar.json",
+    "message_id": 3871,
+    "sent_at": "2026-12-17T02:13:17.478552+00:00"
   }
 }
