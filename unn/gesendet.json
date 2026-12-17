@@ -466,5 +466,10 @@
     "file": "unn-20261217T095411Z.json",
     "message_id": 30765,
     "sent_at": "2026-12-17T09:56:39.291548+00:00"
+  },
+  "2026-12-17-ifo-geschaeftsklima-dezember-verhalten": {
+    "file": "unn-20261217T105350Z.json",
+    "message_id": 30766,
+    "sent_at": "2026-12-17T10:57:43.870870+00:00"
   }
 }
