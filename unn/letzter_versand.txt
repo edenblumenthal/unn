@@ -1,1 +1,1 @@
-2026-12-17T08:55:34.550531+00:00 | 2026-12-17-scheuer-falschaussage-bewaehrung | message_id=30764
+2026-12-17T09:56:39.291548+00:00 | 2026-12-17-bundestag-mietrechtsreform-beschlossen | message_id=30765
