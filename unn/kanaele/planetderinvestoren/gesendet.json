@@ -443,5 +443,10 @@
     "file": "pdi-20261217T150516Z-us-erstantraege-181000.json",
     "message_id": 3890,
     "sent_at": "2026-12-17T15:06:30.151600+00:00"
+  },
+  "2026-12-17-nvidia-plus-8-8-chip-rally": {
+    "file": "pdi-20261217T160519Z-nvidia-plus-8-8-chip-rally.json",
+    "message_id": 3891,
+    "sent_at": "2026-12-17T16:06:01.405856+00:00"
   }
 }
