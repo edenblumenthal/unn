@@ -143,6 +143,129 @@ Hast du schon mal in einer Gruppe gefragt, ob dein Kauf passt? Schreib Ja oder N
 
 ''' + cta3 + '\n\n' + HT)
 
+# ---------------- Beitrag 4: Nischenmythos entlarven (Lauf vom 17.12.2026)
+cta4 = 'Speichere dir das für den nächsten roten Tag.'
+src4 = 'Börse Express, Oktober 2025'
+P[4] = dict(format='Nischenmythos entlarven', thema='Mythos: Fällt der Kurs, schützt Verkaufen dein Geld (Panikverkauf Ende 2024)',
+ slides=[
+  s_hook('„Kurs fällt? Verkaufen schützt dein Geld.“ Mit diesem Satz hab ich <em>alle meine Bitcoin</em> verkauft.', label='MYTHOS', sub='Ende 2024, in Panik. Die Zahl danach steht auf der nächsten Folie.', cue='Was danach passierte'),
+  s_proof(big='126.000 $', big_sub='Über diesem Wert stand ein Bitcoin im Oktober 2025. Meine hatte ich Ende 2024 alle verkauft.', source=src4, cue='Was mein Verkauf wirklich war'),
+  s_point(1, 'Panik ist kein Plan.', 'Der Kurs fiel. Für so einen Tag hatte ich keine Regel. Also hat das Gefühl entschieden. Geschützt hat der Verkauf nur meine Nerven, für einen Abend.', cue='Dein Test in 5 Sekunden'),
+  s_point(2, 'Der 5-Sekunden-Test', 'Sag den Grund für deinen Verkauf in einem Satz. Ohne das Wort „Kurs“. Schaffst du das nie, verkauft gerade die Angst.', cue='Wann Schutz wirklich entsteht'),
+  s_point(3, 'Die Regel steht vor dem Kauf.', 'Wie viel Schwankung halte ich aus? Wie lange darf das Geld liegen? Das beantworte ich heute, bevor ich kaufe. Am roten Tag ist es dafür zu spät.', cue='Und wann Verkaufen richtig ist'),
+  s_point(4, 'Verkaufen darf richtig sein.', 'Wenn deine Regel es sagt. Ein rotes Chartbild allein ist kein Grund. Keine Kursprognose, nur meine Regel.', cue='Dein Merkzettel'),
+  s_memo(['Panik ist kein Plan', 'Test: der Grund in einem Satz, ohne das Wort „Kurs“', 'Die Regel steht vor dem Kauf', 'Nur Geld, das Jahre liegen kann']),
+  s_cta(cta4)],
+ alt=['Mythos: Kurs fällt, Verkaufen schützt dein Geld. Mit diesem Satz hab ich alle meine Bitcoin verkauft, Ende 2024, in Panik',
+      'Beleg: 126.000 Dollar. Über diesem Wert stand ein Bitcoin im Oktober 2025. Meine hatte ich Ende 2024 alle verkauft. Quelle: Börse Express, Oktober 2025',
+      'Punkt 1: Panik ist kein Plan. Der Kurs fiel, für so einen Tag hatte ich keine Regel, also hat das Gefühl entschieden',
+      'Punkt 2, der 5-Sekunden-Test: Sag den Grund für deinen Verkauf in einem Satz, ohne das Wort Kurs. Schaffst du das nie, verkauft gerade die Angst',
+      'Punkt 3: Die Regel steht vor dem Kauf. Wie viel Schwankung halte ich aus, wie lange darf das Geld liegen? Am roten Tag ist es dafür zu spät',
+      'Punkt 4: Verkaufen darf richtig sein, wenn deine Regel es sagt. Ein rotes Chartbild allein ist kein Grund. Keine Kursprognose',
+      'Merkzettel: Panik ist kein Plan; Test, der Grund in einem Satz ohne das Wort Kurs; die Regel steht vor dem Kauf; nur Geld, das Jahre liegen kann',
+      cta4],
+ caption='''Ich dachte, ich schütze mein Geld. Geschützt hab ich nur meine Nerven, für einen Abend.
+
+Der Mythos: Fällt der Kurs, schützt Verkaufen dein Geld.
+
+Was bei mir passierte:
+– Ende 2024 fiel der Kurs. Ich hatte für so einen Tag keine Regel.
+– Also hab ich alle meine Bitcoin verkauft. In Panik.
+– Im Oktober 2025 stand ein Bitcoin über 126.000 $ (Quelle: Börse Express, Oktober 2025).
+
+Die Auflösung:
+1. Panik ist kein Plan. Am roten Tag entscheidet das Gefühl, wenn vorher nichts feststeht.
+2. Der 5-Sekunden-Test: Sag den Grund für deinen Verkauf in einem Satz, ohne das Wort „Kurs“. Schaffst du das nie, verkauft gerade die Angst.
+3. Die Regel steht vor dem Kauf. Wie viel Schwankung halte ich aus? Wie lange darf das Geld liegen? Das beantworte ich heute, bevor ich Bitcoin kaufe.
+4. Verkaufen darf richtig sein, wenn deine Regel es sagt. Ein rotes Chartbild allein ist kein Grund.
+
+Dein Merkzettel:
+– Panik ist kein Plan
+– Test: der Grund in einem Satz, ohne das Wort „Kurs“
+– Die Regel steht vor dem Kauf
+– Nur Geld, das Jahre liegen kann
+
+Keine Kursprognose, keine Coin-Empfehlung. Für jeden Krypto-Anfänger, der Bitcoin an einer Börse kauft und an roten Tagen ruhig bleiben will.
+
+Hast du schon mal in Panik verkauft? Schreib Ja oder Nein in die Kommentare.
+
+''' + cta4 + '\n\n' + HT)
+
+# ---------------- Beitrag 5: Erfolgsgeschichte
+cta5 = 'Das kostenlose Training findest du im Link in meiner Bio.'
+P[5] = dict(format='Erfolgsgeschichte', thema='Damals – Heute: fast 80.000 $ Verlust, heute ein einfaches System (Wendepunkt selbst verstehen)',
+ slides=[
+  s_hook('Fast <em>80.000 $</em> verloren. Heute steht bei mir jedes Jahr ein fünfstelliger Gewinn.', sub='Meine Zahl, kein Versprechen für dich. Dazwischen lag eine Entscheidung.', cue='Erst die Rechnung'),
+  s_proof(head='Meine Rechnung', shot=['70.000 $ · gefälschte Wallet-App', '5.000 $ · Influencer-Coin', '4.000 bis 5.000 $ · Cloud-Mining mit festen Renditen'], cue='Was alle drei gemeinsam hatten'),
+  s_point('Damals', 'Ich kaufte, was andere gut fanden.', 'Ein bekanntes Gesicht. Eine App, die echt aussah. Eine feste Zahl pro Monat. Verstanden hatte ich keins davon.', cue='Der Wendepunkt'),
+  s_point('Wendepunkt', 'Ich hab angefangen, selbst zu verstehen.', 'Schritt für Schritt. Was kaufe ich da? Wer verdient daran? Wo liegt der Schlüssel? Daraus wurde ein einfaches, langfristiges System.', cue='Was daraus wurde'),
+  s_point('Heute', 'Jedes Jahr ein fünfstelliger Gewinn.', 'Meine Zahl, kein Versprechen für dich. Dazu über 250 Kunden. Ich bin kein Genie. Wenn ich das nach 70.000 $ Verlust geschafft habe, schaffst du den sicheren Einstieg auch.', cue='Dein Merkzettel'),
+  s_memo(['Ein bekanntes Gesicht ist kein Kaufgrund', 'Echt aussehen beweist nichts', 'Feste Rendite ist ein Warnsignal', 'Kaufen erst, wenn du es erklären kannst'], cta='Speichere dir das für deinen ersten Kauf.'),
+  s_cta(cta5)],
+ alt=['Erfolgsgeschichte: Fast 80.000 Dollar verloren. Heute steht bei mir jedes Jahr ein fünfstelliger Gewinn. Meine Zahl, kein Versprechen für dich',
+      'Meine Rechnung: 70.000 Dollar an eine gefälschte Wallet-App, 5.000 Dollar in einen Influencer-Coin, 4.000 bis 5.000 Dollar in ein Cloud-Mining mit festen Renditen',
+      'Damals: Ich kaufte, was andere gut fanden. Ein bekanntes Gesicht, eine App, die echt aussah, eine feste Zahl pro Monat. Verstanden hatte ich keins davon',
+      'Wendepunkt: Ich hab angefangen, selbst zu verstehen. Was kaufe ich, wer verdient daran, wo liegt der Schlüssel. Daraus wurde ein einfaches, langfristiges System',
+      'Heute: jedes Jahr ein fünfstelliger Gewinn, meine Zahl, kein Versprechen für dich. Dazu über 250 Kunden. Ich bin kein Genie, wenn ich das nach 70.000 Dollar Verlust geschafft habe, schaffst du den sicheren Einstieg auch',
+      'Merkzettel: ein bekanntes Gesicht ist kein Kaufgrund; echt aussehen beweist nichts; feste Rendite ist ein Warnsignal; kaufen erst, wenn du es erklären kannst. Speichere dir das für deinen ersten Kauf',
+      cta5],
+ caption='''Mein Wendepunkt war kein Geheimtipp. Er war eine Frage: Was kaufe ich da eigentlich?
+
+Ich weiß, wie es dir geht. Du willst mit Krypto anfangen, siehst überall Gewinne und hast Angst, an den Falschen zu geraten.
+
+Mir ging es genauso. Meine Rechnung:
+– 70.000 $ an eine gefälschte Wallet-App. Geladen hab ich sie, weil sie echt aussah.
+– 5.000 $ in einen Influencer-Coin.
+– 4.000 bis 5.000 $ in ein Cloud-Mining mit festen Renditen.
+
+Damals hab ich gekauft, was andere gut fanden. Verstanden hatte ich keins davon.
+
+Das habe ich herausgefunden: Schritt für Schritt selbst verstehen, was ich kaufe. Wer daran verdient. Wo der Schlüssel liegt. Daraus wurde ein einfaches, langfristiges System.
+
+Heute steht bei mir jedes Jahr ein fünfstelliger Krypto-Gewinn. Meine Zahl, kein Versprechen für dich. Dazu über 250 Kunden.
+
+Dein Merkzettel:
+– Ein bekanntes Gesicht ist kein Kaufgrund
+– Echt aussehen beweist nichts
+– Feste Rendite ist ein Warnsignal
+– Kaufen erst, wenn du es erklären kannst
+
+Ich bin kein Genie. Wenn ich das nach 70.000 $ Verlust geschafft habe, schaffst du den sicheren Einstieg auch.
+
+Keine Coin-Empfehlung, keine Anbieter-Empfehlung, keine Kursprognose. Für jeden Krypto-Anfänger, der Bitcoin kaufen und sich vor Betrug schützen will.
+
+''' + cta5 + '\n\n' + HT)
+
+# ---------------- Beitrag 6: Visueller Post (Bingo)
+cta6 = 'Speichere dir das, bevor du ein Feld selbst ankreuzt.'
+cells6 = ['Coin vom Influencer gekauft', 'Gebühr vor der Auszahlung gezahlt', 'App geladen, weil sie echt aussah',
+          'Alles verkauft, als es rot wurde', 'Feste Rendite pro Monat geglaubt', 'Memecoin gekauft',
+          'In der Gruppe nach einem Ja gefragt', 'Anrufer wollte die 12 Wörter', 'Fake-Account mit meinem Namen']
+P[6] = dict(format='Visueller Post', thema='Krypto-Bingo: 9 Felder, die ich alle erlebt hab (fast 80.000 $)',
+ slides=[s_bingo('Krypto-Bingo. Ich hatte alle 9 Felder. Preis: fast <em>80.000 $</em>.', cells6, cta=cta6)],
+ alt=['Krypto-Bingo: Ich hatte alle 9 Felder, Preis fast 80.000 Dollar. Felder: ' + '; '.join(cells6) + '. ' + cta6],
+ caption='''Neun Felder. Ich hab jedes einzelne erlebt.
+
+Das Bingo der Krypto-Anfänger, aus meinen eigenen Jahren:
+– Coin vom Influencer gekauft: 5.000 $ weg.
+– Gebühr vor der Auszahlung gezahlt: Die Auszahlung kam nie.
+– Wallet-App geladen, weil sie echt aussah: 70.000 $ weg.
+– Alles verkauft, als es rot wurde: Ende 2024, in Panik.
+– Feste Rendite pro Monat geglaubt: 4.000 bis 5.000 $ in ein Cloud-Mining.
+– Memecoin gekauft: Geld weg.
+– In der Gruppe nach einem Ja gefragt: lange Zeit mein Standard.
+– Anrufer wollte die 12 Wörter: Er bekam zwölf ausgedachte.
+– Fake-Account mit meinem Namen: In der Telegram-Gruppe eines Coin-Projekts schrieb er Mitglieder an.
+
+Zusammen fast 80.000 $. Heute kreuze ich keins davon mehr an, weil ich vor jedem Schritt selbst verstehe, was ich tue.
+
+Keine Coin-Empfehlung, keine Anbieter-Empfehlung. Für jeden Krypto-Anfänger, der Bitcoin kaufen will und sich vor Betrug schützen möchte.
+
+Wie viele Felder hattest du schon? Schreib die Zahl in die Kommentare.
+
+''' + cta6 + '\n\n' + HT)
+
+
 if __name__ == '__main__':
     ns = [int(a) for a in sys.argv[1:]] or sorted(P)
     for n in ns:

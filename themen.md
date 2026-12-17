@@ -6,3 +6,6 @@ Format der Zeilen: `- N | TT.MM.JJJJ | <Format> | <Thema>`. Rotation: 1 Statemen
 - 1 | 19.12.2026 | Aufzählung | 5 Sätze, nach denen das Geld weg war (Warnsignale aus eigenen Fällen und der Community) | Zahlen: Rotation
 - 2 | 20.12.2026 | Statement-Karussell | Feste Rendite ist gefährlicher als jeder Kurssturz (Cloud-Mining, Schneeballsystem) | Zahlen: Rotation
 - 3 | 21.12.2026 | Gegenüberstellung | Früher ich – Heute ich: Bestätigung bei anderen suchen statt selbst verstehen | Zahlen: Rotation
+- 4 | 22.12.2026 | Nischenmythos entlarven | Mythos: Fällt der Kurs, schützt Verkaufen dein Geld (Panikverkauf Ende 2024) | Zahlen: Rotation
+- 5 | 23.12.2026 | Erfolgsgeschichte | Damals – Heute: fast 80.000 $ Verlust, heute ein einfaches System (Wendepunkt selbst verstehen) | Zahlen: Rotation
+- 6 | 24.12.2026 | Visueller Post | Krypto-Bingo: 9 Felder, die ich alle erlebt hab (fast 80.000 $) | Zahlen: Rotation
