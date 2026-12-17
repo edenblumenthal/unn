@@ -393,5 +393,10 @@
     "file": "pdi-20261217T070522Z-physical-intelligence-1-5-mrd.json",
     "message_id": 3878,
     "sent_at": "2026-12-17T07:11:11.576654+00:00"
+  },
+  "2026-12-17-brent-88-dollar": {
+    "file": "pdi-20261217T080548Z-brent-88-dollar.json",
+    "message_id": 3879,
+    "sent_at": "2026-12-17T08:08:22.432887+00:00"
   }
 }
