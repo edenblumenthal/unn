@@ -503,5 +503,10 @@
     "file": "pdi-20261217T220511Z-nike-q2-umsatz-minus-11.json",
     "message_id": 3903,
     "sent_at": "2026-12-17T22:11:59.410149+00:00"
+  },
+  "2026-12-17-us-boersen-schluss-nasdaq-4-1": {
+    "file": "pdi-20261217T230520Z-us-boersen-schluss-nasdaq-4-1.json",
+    "message_id": 3904,
+    "sent_at": "2026-12-17T23:09:18.430411+00:00"
   }
 }
