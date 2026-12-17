@@ -358,5 +358,10 @@
     "file": "pdi-20261217T020547Z-openai-ipo-februar.json",
     "message_id": 3871,
     "sent_at": "2026-12-17T02:13:17.478552+00:00"
+  },
+  "2026-12-17-asien-chip-rally": {
+    "file": "pdi-20261217T030512Z-asien-chip-rally.json",
+    "message_id": 3872,
+    "sent_at": "2026-12-17T03:06:16.538774+00:00"
   }
 }
