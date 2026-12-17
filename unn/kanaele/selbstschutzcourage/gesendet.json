@@ -63,5 +63,10 @@
     "file": "ssc-20261217T111038Z-gedankenspiel-streit-ampel.json",
     "message_id": 39,
     "sent_at": "2026-12-17T11:12:58.181806+00:00"
+  },
+  "2026-12-17-mythos-gewinnen-statt-entkommen": {
+    "file": "ssc-20261217T161039Z-mythos-gewinnen-statt-entkommen.json",
+    "message_id": 40,
+    "sent_at": "2026-12-17T16:14:24.378593+00:00"
   }
 }

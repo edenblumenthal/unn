@@ -453,5 +453,10 @@
     "file": "pdi-20261217T160520Z-bitcoin-ueber-46000.json",
     "message_id": 3892,
     "sent_at": "2026-12-17T16:10:10.562880+00:00"
+  },
+  "2026-12-17-cleanspark-verkauft-7442-btc": {
+    "file": "pdi-20261217T160521Z-cleanspark-verkauft-7442-btc.json",
+    "message_id": 3893,
+    "sent_at": "2026-12-17T16:14:19.394344+00:00"
   }
 }
