@@ -518,5 +518,10 @@
     "file": "pdi-20261218T010530Z-micron-nachboerslich-minus-6.json",
     "message_id": 3906,
     "sent_at": "2026-12-18T01:07:49.514014+00:00"
+  },
+  "2026-12-18-anthropic-claude-conjectures-100-mio": {
+    "file": "pdi-20261218T020514Z-anthropic-claude-conjectures-100-mio.json",
+    "message_id": 3907,
+    "sent_at": "2026-12-18T02:09:18.094035+00:00"
   }
 }
