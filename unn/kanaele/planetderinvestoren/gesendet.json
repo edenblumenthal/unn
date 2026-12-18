@@ -623,5 +623,10 @@
     "file": "pdi-20261218T200708Z-coinbase-au10tix-datenleck.json",
     "message_id": 3929,
     "sent_at": "2026-12-18T20:09:32.857024+00:00"
+  },
+  "2026-12-18-nvidia-cloud-exportkontrolle": {
+    "file": "pdi-20261218T210600Z-nvidia-cloud-exportkontrolle.json",
+    "message_id": 3930,
+    "sent_at": "2026-12-18T21:06:55.494669+00:00"
   }
 }
