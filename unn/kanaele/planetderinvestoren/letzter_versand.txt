@@ -1,1 +1,1 @@
-2026-12-18T07:07:16.736689+00:00 | 2026-12-18-bitcoin-etf-sechs-tage-abfluss | message_id=3913
+2026-12-18T08:08:36.646479+00:00 | 2026-12-18-nikkei-schluss-60482 | message_id=3914

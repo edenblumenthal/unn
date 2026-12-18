@@ -548,5 +548,10 @@
     "file": "pdi-20261218T070600Z-bitcoin-etf-sechs-tage-abfluss.json",
     "message_id": 3913,
     "sent_at": "2026-12-18T07:07:16.736689+00:00"
+  },
+  "2026-12-18-nikkei-schluss-60482": {
+    "file": "pdi-20261218T080524Z-nikkei-schluss-60482.json",
+    "message_id": 3914,
+    "sent_at": "2026-12-18T08:08:36.646479+00:00"
   }
 }
