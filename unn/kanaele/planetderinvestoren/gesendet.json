@@ -608,5 +608,10 @@
     "file": "pdi-20261218T180538Z-dax-schluss-25464-wochenplus.json",
     "message_id": 3926,
     "sent_at": "2026-12-18T18:06:42.299600+00:00"
+  },
+  "2026-12-18-us-boersen-dow-plus-1-6": {
+    "file": "pdi-20261218T180539Z-us-boersen-dow-plus-1-6.json",
+    "message_id": 3927,
+    "sent_at": "2026-12-18T18:10:51.210524+00:00"
   }
 }
