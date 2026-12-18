@@ -561,5 +561,10 @@
     "file": "unn-20261217T235320Z.json",
     "message_id": 30793,
     "sent_at": "2026-12-18T00:01:33.001477+00:00"
+  },
+  "2026-12-18-australien-bondi-bericht-kein-geheimdienstversagen": {
+    "file": "unn-20261218T005317Z.json",
+    "message_id": 30794,
+    "sent_at": "2026-12-18T00:54:26.867883+00:00"
   }
 }
