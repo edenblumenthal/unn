@@ -578,5 +578,10 @@
     "file": "pdi-20261218T120548Z-gold-unter-3700.json",
     "message_id": 3920,
     "sent_at": "2026-12-18T12:05:52.916471+00:00"
+  },
+  "2026-12-18-us-futures-chipwerte-minus": {
+    "file": "pdi-20261218T130516Z-us-futures-chipwerte-minus.json",
+    "message_id": 3921,
+    "sent_at": "2026-12-18T13:07:32.160133+00:00"
   }
 }
