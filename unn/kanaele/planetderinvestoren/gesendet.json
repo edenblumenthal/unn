@@ -588,5 +588,10 @@
     "file": "pdi-20261218T140619Z-progressive-fetch-1-2-mrd.json",
     "message_id": 3922,
     "sent_at": "2026-12-18T14:17:11.483147+00:00"
+  },
+  "2026-12-18-micron-minus-10-prozent": {
+    "file": "pdi-20261218T151047Z-micron-minus-10-prozent.json",
+    "message_id": 3923,
+    "sent_at": "2026-12-18T15:14:17.962419+00:00"
   }
 }
