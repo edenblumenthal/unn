@@ -533,5 +533,10 @@
     "file": "pdi-20261218T040515Z-bitcoin-unter-45000.json",
     "message_id": 3909,
     "sent_at": "2026-12-18T04:07:23.397476+00:00"
+  },
+  "2026-12-18-nova-scotia-ransomware-17007-dateien": {
+    "file": "pdi-20261218T050523Z-nova-scotia-ransomware-17007-dateien.json",
+    "message_id": 3910,
+    "sent_at": "2026-12-18T05:08:46.786151+00:00"
   }
 }
