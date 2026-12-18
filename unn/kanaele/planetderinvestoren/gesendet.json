@@ -633,5 +633,10 @@
     "file": "pdi-20261218T220534Z-anthropic-plus-12-8-vor-nasdaq-100.json",
     "message_id": 3931,
     "sent_at": "2026-12-18T22:08:17.746633+00:00"
+  },
+  "2026-12-18-us-boersen-wochenschluss-nasdaq-5-5": {
+    "file": "pdi-20261218T220535Z-us-boersen-wochenschluss-nasdaq-5-5.json",
+    "message_id": 3932,
+    "sent_at": "2026-12-18T22:12:25.828878+00:00"
   }
 }
