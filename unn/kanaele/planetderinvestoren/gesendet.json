@@ -553,5 +553,10 @@
     "file": "pdi-20261218T080524Z-nikkei-schluss-60482.json",
     "message_id": 3914,
     "sent_at": "2026-12-18T08:08:36.646479+00:00"
+  },
+  "2026-12-18-orlen-cyberangriff-tankstellen": {
+    "file": "pdi-20261218T090655Z-orlen-cyberangriff-tankstellen.json",
+    "message_id": 3915,
+    "sent_at": "2026-12-18T09:13:59.592289+00:00"
   }
 }
