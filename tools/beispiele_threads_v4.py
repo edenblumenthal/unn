@@ -61,6 +61,22 @@ RESERVE = [
          text='Der gefährlichste Verkäufer im Depot bist du selbst.\n\nEnde 2024 hab ich alle meine Bitcoin verkauft. In Panik. Kein Betrüger war daran beteiligt.\n\nEin Plan für rote Tage entsteht an grünen.\n\nHast du eine Regel für den Tag, an dem alles fällt?'),
     dict(thema='Panikverkauf Ende 2024', feld='Psychologie', var='Story', frei_ab='2027-01-05', verwendet=None,
          text='Ein Klick, alle Bitcoin weg. Gedrückt hab ich selbst.\n\nEnde 2024, Panik, Verkaufen. Heute kaufe ich nach festen Schritten und schaue seltener auf den Kurs.\n\nWer täglich auf den Kurs schaut, verkauft öfter.\n\nWie oft am Tag schaust du auf den Kurs?'),
+    dict(thema='Selbstgebaute Token USDTS und USDCF', feld='Betrug', var='These', frei_ab='2027-01-06', verwendet=None,
+         text='Der Kontostand in deiner Wallet ist eine Behauptung.\n\nEin Teilnehmer wollte an seine Coins. In der Wallet lagen USDTS und USDCF. Gelistet auf keiner Börse, Marktwert null.\n\nWas keiner kaufen kann, zählt in keiner Rechnung.\n\nPrüfst du, ob deine Coins irgendwo handelbar sind?'),
+    dict(thema='Selbstgebaute Token USDTS und USDCF', feld='Betrug', var='Story', frei_ab='2027-01-06', verwendet=None,
+         text='Zwei Dollar-Coins in der Wallet. Verkaufbar: keiner.\n\nIch hab einem Teilnehmer geholfen, der an seine Coins wollte. Ich hab gesucht und gesucht. USDTS und USDCF gab es auf keiner Börse.\n\nEin bekannter Name mit einem Buchstaben extra ist ein fremder Coin.\n\nHättest du das S am Ende bemerkt?'),
+    dict(thema='Anrufer will Seed-Phrase zum Synchronisieren', feld='Sicherheit', var='Fall', frei_ab='2027-01-06', verwendet=None,
+         text='Ein Anruf, eine Bitte, 12 Wörter. Alle 12 von mir erfunden.\n\nCommunity eines Mining-Anbieters. Der Anrufer wollte meine Seed-Phrase, um die Wallet zu „synchronisieren“. Ich las ihm ausgedachte Wörter vor. Er rastete aus.\n\nKeine Wallet der Welt synchronisiert sich per Telefon.\n\nWürdest du am Telefon auflegen oder mitspielen?'),
+    dict(thema='Anrufer will Seed-Phrase zum Synchronisieren', feld='Sicherheit', var='These', frei_ab='2027-01-06', verwendet=None,
+         text='Jeder, der deine Seed-Phrase hören will, ist ein Dieb.\n\nMich rief einer an, angeblich zum „Synchronisieren“. Er bekam zwölf ausgedachte Wörter und rastete aus.\n\nDie 12 Wörter gehören in keinen Anruf.\n\nGibt es für dich eine Ausnahme?'),
+    dict(thema='Bestätigungssuche vor dem Kauf', feld='Psychologie', var='These', frei_ab='2027-01-07', verwendet=None,
+         text='Ein Ja aus dem Internet kostet den Absender null Euro.\n\nLange hab ich vor Käufen andere gefragt. Ihr Ja hat sich sicher angefühlt. Das Risiko trug ich allein.\n\nZustimmung von Fremden ist gratis, weil sie nichts riskiert.\n\nWessen Meinung zählt bei dir vor einem Kauf?'),
+    dict(thema='Bestätigungssuche vor dem Kauf', feld='Psychologie', var='Fall', frei_ab='2027-01-07', verwendet=None,
+         text='Viele fremde Meinungen, null eigene. Heute: vier Schritte.\n\nLange hab ich Bestätigung gesucht. Erst als ich selbst verstand, was ich kaufe, kam Ruhe rein. Heute jedes Jahr fünfstellig. Meine Zahl, kein Versprechen für dich.\n\nEigene Gründe halten länger als fremde Zustimmung.\n\nKaufst du nach eigenen Gründen oder nach fremden?'),
+    dict(thema='Mit Krypto bezahlen in Venezuela', feld='Einstieg', var='Fall', frei_ab='2027-01-07', verwendet=None,
+         text='Preise in Dollar, Krypto im Alltag. Die Ladenkasse sieht davon null.\n\nIn Venezuela bezahle ich digital mit Krypto, übers Internet. Im Geschäft zahle ich damit nie sichtbar.\n\nWas unsichtbar läuft, hält man schnell für ungenutzt.\n\nWo würdest du als Erstes mit Krypto bezahlen?'),
+    dict(thema='Mit Krypto bezahlen in Venezuela', feld='Einstieg', var='Story', frei_ab='2027-01-07', verwendet=None,
+         text='Venezuela, Preise in Dollar. Mein Krypto geht online raus.\n\nHier ist Krypto Alltag. Ich bezahle damit digital, übers Internet. An der Kasse im Laden sieht man davon bei mir nie etwas.\n\nAlltag ist meistens leise.\n\nKennst du jemanden, der mit Krypto bezahlt?'),
 ]
 
 if __name__ == '__main__':

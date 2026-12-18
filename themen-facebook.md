@@ -10,3 +10,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 4 | 22.12.2026 19:37 | Aufzählung | Vier Betrügersätze aus eigener Erfahrung |  | ja
 - 5 | 23.12.2026 19:24 | Chat-Bild plus Damals–Heute | Netzwerkgebühr vor der Auszahlung (Fake-Trader auf Instagram) | facebook/f-5.png | nein
 - 6 | 24.12.2026 19:46 | Nischenmythos | „Bitcoin ist zu teuer“, Satoshi als kleinste Einheit |  | ja
+- 7 | 25.12.2026 19:31 | FAQ | „Ich versteh fast nichts, bin ich richtig?“ (Cloud-Mining-Episode) |  | ja

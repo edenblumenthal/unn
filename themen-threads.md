@@ -12,3 +12,7 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 6 | 21.12.2026 18:58 | Erfolgsgeschichte | Memecoin-Verlust, heute langweiliges System |  | Psychologie | Story | Zahlen: Rotation
 - 7 | 22.12.2026 08:34 | Statement | Influencer-Coins mit Rug Pull |  | Betrug | These | Zahlen: Rotation
 - 8 | 22.12.2026 19:14 | Frage an die Zielgruppe | Panikverkauf Ende 2024 |  | Psychologie | Frage | Zahlen: Rotation
+- 9 | 23.12.2026 09:06 | Thread | Selbstgebaute Token USDTS und USDCF |  | Betrug | Fall | Zahlen: Stellschraube merkmal=Frage im Text · eigene Antworten 5
+- 10 | 23.12.2026 18:46 | Meme | Anrufer will Seed-Phrase zum Synchronisieren | threads/t-10.png | Sicherheit | Story | Zahlen: Rotation
+- 11 | 24.12.2026 08:29 | Geschichte | Bestätigungssuche vor dem Kauf |  | Psychologie | Story | Zahlen: Rotation
+- 12 | 24.12.2026 19:03 | Nischenmythos | Mit Krypto bezahlen in Venezuela |  | Einstieg | These | Zahlen: Rotation
