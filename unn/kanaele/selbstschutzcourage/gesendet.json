@@ -73,5 +73,10 @@
     "file": "ssc-20261217T191049Z-recht-pfefferspray-tierabwehr.json",
     "message_id": 41,
     "sent_at": "2026-12-17T19:11:14.418529+00:00"
+  },
+  "2026-12-18-lage-lesen-haustuer-ankommen": {
+    "file": "ssc-20261218T071035Z-lage-lesen-haustuer-ankommen.json",
+    "message_id": 42,
+    "sent_at": "2026-12-18T07:11:29.473959+00:00"
   }
 }
