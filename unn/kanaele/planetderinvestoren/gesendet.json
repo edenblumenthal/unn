@@ -543,5 +543,10 @@
     "file": "pdi-20261218T060533Z-japan-kerninflation-2-6.json",
     "message_id": 3912,
     "sent_at": "2026-12-18T06:09:40.836642+00:00"
+  },
+  "2026-12-18-bitcoin-etf-sechs-tage-abfluss": {
+    "file": "pdi-20261218T070600Z-bitcoin-etf-sechs-tage-abfluss.json",
+    "message_id": 3913,
+    "sent_at": "2026-12-18T07:07:16.736689+00:00"
   }
 }
