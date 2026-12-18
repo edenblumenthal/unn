@@ -603,5 +603,10 @@
     "file": "pdi-20261218T170619Z-oel-wochenplus-5-prozent.json",
     "message_id": 3925,
     "sent_at": "2026-12-18T17:08:58.373834+00:00"
+  },
+  "2026-12-18-dax-schluss-25464-wochenplus": {
+    "file": "pdi-20261218T180538Z-dax-schluss-25464-wochenplus.json",
+    "message_id": 3926,
+    "sent_at": "2026-12-18T18:06:42.299600+00:00"
   }
 }
