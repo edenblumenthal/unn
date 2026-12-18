@@ -18,5 +18,10 @@
     "file": "kfs-20261217T064252Z-kurzcheck.json",
     "message_id": 582,
     "sent_at": "2026-12-17T07:02:59.769636+00:00"
+  },
+  "2026-12-18-kurzcheck": {
+    "file": "kfs-20261218T064248Z-kurzcheck.json",
+    "message_id": 583,
+    "sent_at": "2026-12-18T07:03:12.443395+00:00"
   }
 }
