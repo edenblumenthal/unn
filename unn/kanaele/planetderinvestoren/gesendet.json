@@ -618,5 +618,10 @@
     "file": "pdi-20261218T190642Z-blackberry-qnx-rekord-plus-14.json",
     "message_id": 3928,
     "sent_at": "2026-12-18T19:08:05.014997+00:00"
+  },
+  "2026-12-18-coinbase-au10tix-datenleck": {
+    "file": "pdi-20261218T200708Z-coinbase-au10tix-datenleck.json",
+    "message_id": 3929,
+    "sent_at": "2026-12-18T20:09:32.857024+00:00"
   }
 }
