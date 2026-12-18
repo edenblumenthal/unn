@@ -593,5 +593,10 @@
     "file": "pdi-20261218T151047Z-micron-minus-10-prozent.json",
     "message_id": 3923,
     "sent_at": "2026-12-18T15:14:17.962419+00:00"
+  },
+  "2026-12-18-rekord-optionsverfall-7-6-billionen": {
+    "file": "pdi-20261218T151048Z-rekord-optionsverfall-7-6-billionen.json",
+    "message_id": 3924,
+    "sent_at": "2026-12-18T15:22:32.885673+00:00"
   }
 }
