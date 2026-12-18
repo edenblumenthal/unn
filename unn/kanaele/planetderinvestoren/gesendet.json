@@ -598,5 +598,10 @@
     "file": "pdi-20261218T151048Z-rekord-optionsverfall-7-6-billionen.json",
     "message_id": 3924,
     "sent_at": "2026-12-18T15:22:32.885673+00:00"
+  },
+  "2026-12-18-oel-wochenplus-5-prozent": {
+    "file": "pdi-20261218T170619Z-oel-wochenplus-5-prozent.json",
+    "message_id": 3925,
+    "sent_at": "2026-12-18T17:08:58.373834+00:00"
   }
 }
