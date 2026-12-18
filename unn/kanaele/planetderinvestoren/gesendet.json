@@ -573,5 +573,10 @@
     "file": "pdi-20261218T110634Z-huawei-2-mio-ki-chips-2027.json",
     "message_id": 3919,
     "sent_at": "2026-12-18T11:08:31.720882+00:00"
+  },
+  "2026-12-18-gold-unter-3700": {
+    "file": "pdi-20261218T120548Z-gold-unter-3700.json",
+    "message_id": 3920,
+    "sent_at": "2026-12-18T12:05:52.916471+00:00"
   }
 }
