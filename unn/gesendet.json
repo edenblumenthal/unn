@@ -601,5 +601,10 @@
     "file": "unn-20261218T115345Z.json",
     "message_id": 30804,
     "sent_at": "2026-12-18T12:00:40.488782+00:00"
+  },
+  "2026-12-18-bundestag-ip-speicherpflicht-drei-monate": {
+    "file": "unn-20261218T125402Z.json",
+    "message_id": 30805,
+    "sent_at": "2026-12-18T12:57:29.927499+00:00"
   }
 }
