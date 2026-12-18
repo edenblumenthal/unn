@@ -133,5 +133,10 @@
     "file": "gs-20261218T152952Z-studie-bewegungs-newsletter-herz.json",
     "message_id": 8640,
     "sent_at": "2026-12-18T15:34:54.812588+00:00"
+  },
+  "2026-12-18-studie-antibiotika-kindheit-reizdarm": {
+    "file": "gs-20261218T183017Z-studie-antibiotika-kindheit-reizdarm.json",
+    "message_id": 8644,
+    "sent_at": "2026-12-18T18:31:18.892578+00:00"
   }
 }
