@@ -513,5 +513,10 @@
     "file": "pdi-20261218T000520Z-mistral-5-nano-flash.json",
     "message_id": 3905,
     "sent_at": "2026-12-18T00:06:32.427334+00:00"
+  },
+  "2026-12-18-micron-nachboerslich-minus-6": {
+    "file": "pdi-20261218T010530Z-micron-nachboerslich-minus-6.json",
+    "message_id": 3906,
+    "sent_at": "2026-12-18T01:07:49.514014+00:00"
   }
 }
