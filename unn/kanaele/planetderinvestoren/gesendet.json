@@ -628,5 +628,10 @@
     "file": "pdi-20261218T210600Z-nvidia-cloud-exportkontrolle.json",
     "message_id": 3930,
     "sent_at": "2026-12-18T21:06:55.494669+00:00"
+  },
+  "2026-12-18-anthropic-plus-12-8-vor-nasdaq-100": {
+    "file": "pdi-20261218T220534Z-anthropic-plus-12-8-vor-nasdaq-100.json",
+    "message_id": 3931,
+    "sent_at": "2026-12-18T22:08:17.746633+00:00"
   }
 }
