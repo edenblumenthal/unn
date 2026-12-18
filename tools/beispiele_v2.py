@@ -48,6 +48,45 @@ POSTS.update({_n: dict(format=_p['format'], thema=_p['thema'], slides=(lambda _p
               for _n, _p in _P.items()})
 
 
+# Beitrag 7 (Lauf vom 18.12.2026): Frage an die Zielgruppe, Geldentwertung in Deutschland
+from gen import s_question as _s_question, esc as _esc
+
+
+def _frage_mit_quelle(question, cta, source, label=''):
+    s = _s_question(question, cta=cta, label=label)
+    s['inner'] = s['inner'][:-len('</div>')] + '<div class="src chk">Quelle: %s</div></div>' % _esc(source)
+    return s
+
+
+_HT7 = ('#krypto #kryptowährung #kryptowährungen #bitcoindeutschland #bitcoinkaufen '
+        '#bitcoinfüranfänger #kryptofüranfänger #kryptobetrug #anlagebetrug #onlinebetrug '
+        '#betrugsmasche #kryptosicherheit #kryptowallet #finanzbildung #geldanlage #vermögensaufbau')
+
+POSTS[7] = dict(
+    format='Frage an die Zielgruppe',
+    thema='Hand aufs Herz: 18 € Kaufkraft je 100 € weg seit 2020 (Destatis), spürst du es beim Ersparten?',
+    slides=lambda: [_frage_mit_quelle(
+        'Von jedem 100-€-Schein sind seit 2020 rund 18 € Kaufkraft weg. Spürst du das bei deinem Ersparten?',
+        'Schreib Ja oder Nein in die Kommentare.',
+        'Destatis, Verbraucherpreisindex 2025 (2020 = 100: 121,9)',
+        label='GELDENTWERTUNG')],
+    alt=['Frage an die Zielgruppe, Hand aufs Herz: Von jedem 100-Euro-Schein sind seit 2020 rund 18 Euro Kaufkraft weg. '
+         'Spürst du das bei deinem Ersparten? Schreib Ja oder Nein in die Kommentare. Quelle: Destatis, Verbraucherpreisindex 2025.'],
+    caption=('Auf dem Konto steht dieselbe Zahl. Im Einkaufswagen liegt weniger.\n\n'
+             'Hier in Venezuela sehe ich Geldentwertung jeden Tag. Darum ist Krypto hier Alltag. In Deutschland passiert sie leiser:\n\n'
+             '– 2020 stand der Verbraucherpreisindex bei 100.\n'
+             '– 2025 lag er bei 121,9.\n'
+             '– Was 2020 100 € gekostet hat, kostete 2025 rund 122 €.\n'
+             '– Dein 100-€-Schein kauft damit rund 18 € weniger als 2020.\n'
+             '– Nahrungsmittel lagen 2025 rund 36 % über 2020.\n'
+             '(Quelle: Destatis, Pressemitteilung Nr. 019 vom 16.01.2026)\n\n'
+             'Viele Krypto-Anfänger fragen mich zuerst nach Bitcoin. Die Frage dahinter ist oft eine andere: '
+             'Wie schütze ich mein Erspartes vor genau diesem Schwund?\n\n'
+             'Wer aus Angst handelt, landet schneller bei Betrug als bei Bitcoin. Darum frage ich zuerst dich.\n\n'
+             'Hand aufs Herz: Spürst du das bei deinem Ersparten? Und wenn Ja, wo am meisten: beim Einkauf, bei der Miete oder beim Tanken?\n\n'
+             'Schreib Ja oder Nein in die Kommentare.\n\n' + _HT7))
+
+
 def render(n):
     p = POSTS[n]
     for k in ('thema', 'caption'):

@@ -9,3 +9,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ | <Format> | <Thema>`. Rotation: 1 Statemen
 - 4 | 22.12.2026 | Nischenmythos entlarven | Mythos: Fällt der Kurs, schützt Verkaufen dein Geld (Panikverkauf Ende 2024) | Zahlen: Rotation
 - 5 | 23.12.2026 | Erfolgsgeschichte | Damals – Heute: fast 80.000 $ Verlust, heute ein einfaches System (Wendepunkt selbst verstehen) | Zahlen: Rotation
 - 6 | 24.12.2026 | Visueller Post | Krypto-Bingo: 9 Felder, die ich alle erlebt hab (fast 80.000 $) | Zahlen: Rotation
+- 7 | 25.12.2026 | Frage an die Zielgruppe | Hand aufs Herz: 18 € Kaufkraft je 100 € weg seit 2020 (Destatis), spürst du es beim Ersparten? (Geldentwertung) | Zahlen: Rotation
