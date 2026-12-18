@@ -638,5 +638,10 @@
     "file": "pdi-20261218T220535Z-us-boersen-wochenschluss-nasdaq-5-5.json",
     "message_id": 3932,
     "sent_at": "2026-12-18T22:12:25.828878+00:00"
+  },
+  "2026-12-18-bitcoin-wochenminus-7-prozent": {
+    "file": "pdi-20261218T230613Z-bitcoin-wochenminus-7-prozent.json",
+    "message_id": 3933,
+    "sent_at": "2026-12-18T23:09:42.358012+00:00"
   }
 }

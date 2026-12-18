@@ -1,1 +1,1 @@
-2026-12-18T22:12:25.828878+00:00 | 2026-12-18-us-boersen-wochenschluss-nasdaq-5-5 | message_id=3932
+2026-12-18T23:09:42.358012+00:00 | 2026-12-18-bitcoin-wochenminus-7-prozent | message_id=3933
