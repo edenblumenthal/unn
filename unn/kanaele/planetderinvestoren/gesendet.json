@@ -528,5 +528,10 @@
     "file": "pdi-20261218T030457Z-boj-leitzins-1-5.json",
     "message_id": 3908,
     "sent_at": "2026-12-18T03:06:20.884168+00:00"
+  },
+  "2026-12-18-bitcoin-unter-45000": {
+    "file": "pdi-20261218T040515Z-bitcoin-unter-45000.json",
+    "message_id": 3909,
+    "sent_at": "2026-12-18T04:07:23.397476+00:00"
   }
 }
