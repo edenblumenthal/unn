@@ -558,5 +558,10 @@
     "file": "pdi-20261218T090655Z-orlen-cyberangriff-tankstellen.json",
     "message_id": 3915,
     "sent_at": "2026-12-18T09:13:59.592289+00:00"
+  },
+  "2026-12-18-uk-einzelhandel-november-plus-0-3": {
+    "file": "pdi-20261218T100513Z-uk-einzelhandel-november-plus-0-3.json",
+    "message_id": 3916,
+    "sent_at": "2026-12-18T10:07:07.955160+00:00"
   }
 }
