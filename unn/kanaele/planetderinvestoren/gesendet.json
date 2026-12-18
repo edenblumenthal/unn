@@ -583,5 +583,10 @@
     "file": "pdi-20261218T130516Z-us-futures-chipwerte-minus.json",
     "message_id": 3921,
     "sent_at": "2026-12-18T13:07:32.160133+00:00"
+  },
+  "2026-12-18-progressive-fetch-1-2-mrd": {
+    "file": "pdi-20261218T140619Z-progressive-fetch-1-2-mrd.json",
+    "message_id": 3922,
+    "sent_at": "2026-12-18T14:17:11.483147+00:00"
   }
 }
