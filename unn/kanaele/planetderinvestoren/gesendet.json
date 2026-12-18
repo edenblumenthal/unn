@@ -508,5 +508,10 @@
     "file": "pdi-20261217T230520Z-us-boersen-schluss-nasdaq-4-1.json",
     "message_id": 3904,
     "sent_at": "2026-12-17T23:09:18.430411+00:00"
+  },
+  "2026-12-18-mistral-5-nano-flash": {
+    "file": "pdi-20261218T000520Z-mistral-5-nano-flash.json",
+    "message_id": 3905,
+    "sent_at": "2026-12-18T00:06:32.427334+00:00"
   }
 }
