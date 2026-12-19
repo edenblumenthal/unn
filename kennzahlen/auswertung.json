@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-18T07:14+01:00",
- "gueltig_bis": "2026-12-21",
- "gueltig_bis_de": "21.12.2026",
+ "stand": "2026-12-19T07:14+01:00",
+ "gueltig_bis": "2026-12-22",
+ "gueltig_bis_de": "22.12.2026",
  "grundregeln": [
   "1 % pro Tag: je Plattform und Tag genau eine kleine Stellschraube, umgesetzt in genau einem neuen Beitrag. Kein Format- oder Stilwechsel auf einen Schlag; Qualität vor Optimierung.",
   "Hauptfenster 28 Tage: allein hier fallen Entscheidungen zu Themen, Formaten und Grundrichtung, höchstens eine Stufe (ein Einsatz mehr oder weniger in 7 Tagen), höchstens eine solche Änderung je Plattform und Woche; ein Format fällt nie ganz raus.",
@@ -17,13 +17,13 @@
  ],
  "netze": {
   "instagram": {
-   "datenbasis": 61,
+   "datenbasis": 62,
    "genug_daten": false,
-   "reichweite_summe": 4,
+   "reichweite_summe": 3,
    "wert_summe": 0,
    "stellschraube": {
     "art": "keine",
-    "datum": "2026-12-18",
+    "datum": "2026-12-19",
     "dimension": "",
     "wert": "",
     "schluessel": "",
@@ -38,7 +38,7 @@
    "fenster_28": {
     "signal": {
      "beitraege": 9,
-     "reichweite_summe": 4,
+     "reichweite_summe": 3,
      "wert_summe": 0,
      "mindestens": {
       "n": 6,
@@ -52,14 +52,14 @@
      "themenfeld": [
       {
        "dimension": "themenfeld",
-       "wert": "Betrug",
-       "n": 4,
-       "index": 0.9,
-       "faktor": 1.01,
+       "wert": "Geldentwertung",
+       "n": 1,
+       "index": 0.91,
+       "faktor": 1.02,
        "speichern_je_1000": 0.0,
        "teilen_je_1000": 0.0,
        "klicks_je_1000": null,
-       "neuester": "2026-12-16T18:07+01:00"
+       "neuester": "2026-12-01T18:08+01:00"
       },
       {
        "dimension": "themenfeld",
@@ -74,14 +74,14 @@
       },
       {
        "dimension": "themenfeld",
-       "wert": "Geldentwertung",
-       "n": 1,
-       "index": 0.9,
-       "faktor": 1.01,
+       "wert": "Betrug",
+       "n": 3,
+       "index": 0.89,
+       "faktor": 1.0,
        "speichern_je_1000": 0.0,
        "teilen_je_1000": 0.0,
        "klicks_je_1000": null,
-       "neuester": "2026-12-01T18:08+01:00"
+       "neuester": "2026-12-16T18:07+01:00"
       },
       {
        "dimension": "themenfeld",
@@ -93,6 +93,17 @@
        "teilen_je_1000": null,
        "klicks_je_1000": null,
        "neuester": "2026-12-12T18:08+01:00"
+      },
+      {
+       "dimension": "themenfeld",
+       "wert": "Einstieg",
+       "n": 1,
+       "index": 0.89,
+       "faktor": 1.0,
+       "speichern_je_1000": null,
+       "teilen_je_1000": null,
+       "klicks_je_1000": null,
+       "neuester": "2026-12-17T18:12+01:00"
       }
      ],
      "art": [
@@ -105,7 +116,7 @@
        "speichern_je_1000": 0.0,
        "teilen_je_1000": 0.0,
        "klicks_je_1000": null,
-       "neuester": "2026-12-14T18:04+01:00"
+       "neuester": "2026-12-17T18:12+01:00"
       },
       {
        "dimension": "art",
@@ -148,6 +159,17 @@
       },
       {
        "dimension": "hook_typ",
+       "wert": "Geständnis",
+       "n": 1,
+       "index": 0.89,
+       "faktor": 1.0,
+       "speichern_je_1000": null,
+       "teilen_je_1000": null,
+       "klicks_je_1000": null,
+       "neuester": "2026-12-17T18:12+01:00"
+      },
+      {
+       "dimension": "hook_typ",
        "wert": "Warnung",
        "n": 1,
        "index": 0.89,
@@ -156,46 +178,48 @@
        "teilen_je_1000": null,
        "klicks_je_1000": null,
        "neuester": "2026-12-16T18:07+01:00"
-      },
-      {
-       "dimension": "hook_typ",
-       "wert": "Aussage",
-       "n": 1,
-       "index": 0.89,
-       "faktor": 1.0,
-       "speichern_je_1000": null,
-       "teilen_je_1000": null,
-       "klicks_je_1000": null,
-       "neuester": "2026-12-11T18:11+01:00"
       }
      ],
      "hook_laenge": [
       {
        "dimension": "hook_laenge",
-       "wert": "über 12 Wörter",
+       "wert": "8 bis 12 Wörter",
        "n": 3,
        "index": 0.89,
        "faktor": 1.0,
        "speichern_je_1000": null,
        "teilen_je_1000": null,
        "klicks_je_1000": null,
-       "neuester": "2026-12-14T18:04+01:00"
+       "neuester": "2026-12-17T18:12+01:00"
       },
       {
        "dimension": "hook_laenge",
-       "wert": "8 bis 12 Wörter",
+       "wert": "über 12 Wörter",
        "n": 2,
        "index": 0.89,
        "faktor": 1.0,
        "speichern_je_1000": null,
        "teilen_je_1000": null,
        "klicks_je_1000": null,
-       "neuester": "2026-12-16T18:07+01:00"
+       "neuester": "2026-12-14T18:04+01:00"
       }
      ]
     },
     "quelle_hooks": "7 Tage",
     "top_hooks": [
+     {
+      "hook": "Mein schlechtester Moment war ein Verkauf. Seitdem suche ich keinen guten mehr.",
+      "hook_typ": "Geständnis",
+      "format": "",
+      "themenfeld": "Einstieg",
+      "index": 0.89,
+      "veroeffentlicht": "2026-12-17T18:12+01:00",
+      "link": "https://www.instagram.com/p/DhDr0vBDRs2/",
+      "speichern": 0.0,
+      "teilen": 0.0,
+      "klicks": null,
+      "reichweite": 0.0
+     },
      {
       "hook": "Ein Chat auf Instagram. Eine Gebühr. Keine Auszahlung.",
       "hook_typ": "Warnung",
@@ -247,35 +271,9 @@
       "teilen": 0.0,
       "klicks": null,
       "reichweite": 0.0
-     },
-     {
-      "hook": "Alle jagen den Coin, der sich verhundertfachen soll. Ich lasse ihn mit Absicht vorbeiziehen.",
-      "hook_typ": "Aussage",
-      "format": "",
-      "themenfeld": "sonstiges",
-      "index": 0.89,
-      "veroeffentlicht": "2026-12-11T18:11+01:00",
-      "link": "https://www.instagram.com/p/Dg0O-bFjel6/",
-      "speichern": 0.0,
-      "teilen": 0.0,
-      "klicks": null,
-      "reichweite": 0.0
      }
     ],
     "schwache_hooks": [
-     {
-      "hook": "Alle jagen den Coin, der sich verhundertfachen soll. Ich lasse ihn mit Absicht vorbeiziehen.",
-      "hook_typ": "Aussage",
-      "format": "",
-      "themenfeld": "sonstiges",
-      "index": 0.89,
-      "veroeffentlicht": "2026-12-11T18:11+01:00",
-      "link": "https://www.instagram.com/p/Dg0O-bFjel6/",
-      "speichern": 0.0,
-      "teilen": 0.0,
-      "klicks": null,
-      "reichweite": 0.0
-     },
      {
       "hook": "Eine „Abteilungsleiterin“ rief ihn mehrmals am Tag an. Am Ende fehlten rund 62.000 €.",
       "hook_typ": "Zahl und Schaden",
@@ -297,6 +295,19 @@
       "index": 0.89,
       "veroeffentlicht": "2026-12-14T18:04+01:00",
       "link": "https://www.instagram.com/p/Dg78mf4EdRt/",
+      "speichern": 0.0,
+      "teilen": 0.0,
+      "klicks": null,
+      "reichweite": 0.0
+     },
+     {
+      "hook": "Kopieren, einfügen, senden. So gingen fast 50 Mio. $ an einen Fremden.",
+      "hook_typ": "Zahl und Schaden",
+      "format": "",
+      "themenfeld": "Betrug",
+      "index": 0.89,
+      "veroeffentlicht": "2026-12-15T18:08+01:00",
+      "link": "https://www.instagram.com/p/Dg-hwrWjdH3/",
       "speichern": 0.0,
       "teilen": 0.0,
       "klicks": null,
@@ -335,9 +346,9 @@
    "videos_im_fenster": 0
   },
   "threads": {
-   "datenbasis": 117,
+   "datenbasis": 119,
    "genug_daten": false,
-   "reichweite_summe": 204,
+   "reichweite_summe": 192,
    "wert_summe": 3.8,
    "stellschraube": {
     "art": "Vorbild-Element",
@@ -347,7 +358,7 @@
     "anweisung": "Eine Frage an die Leser in den Text nehmen. Alles andere bleibt wie in Rotation und Bauplan.",
     "beleg": "Vorbild 1 „Ich wollte beim Verkaufen helfen. Käufer auf der Welt: null.“ (Index 5,00)",
     "fenster": "Vorbilder",
-    "datum": "2026-12-18",
+    "datum": "2026-12-19",
     "umfang": "genau ein neuer Beitrag dieses Laufs (der früheste); alles andere folgt unverändert Rotation, Bauplan, Stimme und Design"
    },
    "grundrichtung_aktiv": null,
@@ -454,7 +465,7 @@
      "merkmal": "Themenfeld „Sicherheit“",
      "vorbilder": 2,
      "anteil_alle": 0.3,
-     "abstand": 0.37
+     "abstand": 0.36
     },
     {
      "merkmal": "Frage im Text",
@@ -466,7 +477,7 @@
    "fenster_28": {
     "signal": {
      "beitraege": 21,
-     "reichweite_summe": 204,
+     "reichweite_summe": 192,
      "wert_summe": 3.8,
      "mindestens": {
       "n": 6,
@@ -509,7 +520,7 @@
        "speichern_je_1000": null,
        "teilen_je_1000": null,
        "klicks_je_1000": null,
-       "neuester": "2026-12-17T09:14+01:00"
+       "neuester": "2026-12-18T09:27+01:00"
       },
       {
        "dimension": "themenfeld",
@@ -520,7 +531,7 @@
        "speichern_je_1000": null,
        "teilen_je_1000": null,
        "klicks_je_1000": null,
-       "neuester": "2026-12-16T18:38+01:00"
+       "neuester": "2026-12-17T18:43+01:00"
       }
      ],
      "variante": []
@@ -528,8 +539,8 @@
    },
    "fenster_7": {
     "signal": {
-     "beitraege": 12,
-     "reichweite_summe": 116,
+     "beitraege": 13,
+     "reichweite_summe": 122,
      "wert_summe": 1.0,
      "mindestens": {
       "n": 3,
@@ -543,59 +554,48 @@
       {
        "dimension": "hook_typ",
        "wert": "Zahl und Schaden",
-       "n": 5,
-       "index": 0.62,
-       "faktor": 1.1,
+       "n": 6,
+       "index": 0.58,
+       "faktor": 1.02,
        "speichern_je_1000": null,
        "teilen_je_1000": null,
        "klicks_je_1000": null,
-       "neuester": "2026-12-17T09:14+01:00"
+       "neuester": "2026-12-17T18:43+01:00"
       },
       {
        "dimension": "hook_typ",
        "wert": "Zahl",
-       "n": 5,
+       "n": 6,
        "index": 0.57,
-       "faktor": 1.01,
+       "faktor": 1.0,
        "speichern_je_1000": null,
        "teilen_je_1000": null,
        "klicks_je_1000": null,
-       "neuester": "2026-12-16T18:38+01:00"
+       "neuester": "2026-12-18T09:27+01:00"
       },
       {
        "dimension": "hook_typ",
        "wert": "Warnung",
        "n": 1,
        "index": 0.56,
-       "faktor": 0.99,
+       "faktor": 0.98,
        "speichern_je_1000": null,
        "teilen_je_1000": null,
        "klicks_je_1000": null,
        "neuester": "2026-12-12T09:46+01:00"
-      },
-      {
-       "dimension": "hook_typ",
-       "wert": "Aussage",
-       "n": 1,
-       "index": 0.53,
-       "faktor": 0.94,
-       "speichern_je_1000": null,
-       "teilen_je_1000": null,
-       "klicks_je_1000": null,
-       "neuester": "2026-12-11T19:10+01:00"
       }
      ],
      "hook_laenge": [
       {
        "dimension": "hook_laenge",
        "wert": "8 bis 12 Wörter",
-       "n": 12,
-       "index": 0.56,
-       "faktor": 0.99,
+       "n": 13,
+       "index": 0.57,
+       "faktor": 1.0,
        "speichern_je_1000": null,
        "teilen_je_1000": null,
        "klicks_je_1000": null,
-       "neuester": "2026-12-17T09:14+01:00"
+       "neuester": "2026-12-18T09:27+01:00"
       }
      ]
     },
@@ -632,13 +632,26 @@
       "hook_typ": "Zahl und Schaden",
       "format": "",
       "themenfeld": "Sicherheit",
-      "index": 0.7,
+      "index": 0.71,
       "veroeffentlicht": "2026-12-17T09:14+01:00",
       "link": "https://www.threads.com/@_chrisalcatrez_/post/DhCuXCfDY2I",
       "speichern": null,
       "teilen": null,
       "klicks": null,
-      "reichweite": 23.0
+      "reichweite": 24.0
+     },
+     {
+      "hook": "577 Mio. $ für Rechner, die es meist nie gab.",
+      "hook_typ": "Zahl und Schaden",
+      "format": "",
+      "themenfeld": "Betrug",
+      "index": 0.63,
+      "veroeffentlicht": "2026-12-12T18:56+01:00",
+      "link": "https://www.threads.com/@_chrisalcatrez_/post/Dg24_Zml9ts",
+      "speichern": null,
+      "teilen": null,
+      "klicks": null,
+      "reichweite": 13.0
      },
      {
       "hook": "Nach 40.000 $ Verlust kam die Hilfe. Viermal.",
@@ -652,41 +665,28 @@
       "teilen": null,
       "klicks": null,
       "reichweite": 12.0
-     },
-     {
-      "hook": "577 Mio. $ für Rechner, die es meist nie gab.",
-      "hook_typ": "Zahl und Schaden",
-      "format": "",
-      "themenfeld": "Betrug",
-      "index": 0.62,
-      "veroeffentlicht": "2026-12-12T18:56+01:00",
-      "link": "https://www.threads.com/@_chrisalcatrez_/post/Dg24_Zml9ts",
-      "speichern": null,
-      "teilen": null,
-      "klicks": null,
-      "reichweite": 13.0
      }
     ],
     "schwache_hooks": [
      {
-      "hook": "Wer dein Geld „in Sicherheit bringen“ will, bringt es zu sich.",
-      "hook_typ": "Aussage",
+      "hook": "Fast 50 Mio. $ weg. Der Testbetrag vorher stimmte.",
+      "hook_typ": "Zahl und Schaden",
       "format": "",
-      "themenfeld": "Sicherheit",
+      "themenfeld": "Betrug",
       "index": 0.53,
-      "veroeffentlicht": "2026-12-11T19:10+01:00",
-      "link": "https://www.threads.com/@_chrisalcatrez_/post/Dg0VxGRDWLG",
+      "veroeffentlicht": "2026-12-17T18:43+01:00",
+      "link": "https://www.threads.com/@_chrisalcatrez_/post/DhDvev5lzDS",
       "speichern": null,
       "teilen": null,
       "klicks": null,
-      "reichweite": 1.0
+      "reichweite": null
      },
      {
       "hook": "Über 100 Server, sieben Festnahmen, ein Lieferant für alle.",
       "hook_typ": "Zahl",
       "format": "",
       "themenfeld": "Betrug",
-      "index": 0.53,
+      "index": 0.54,
       "veroeffentlicht": "2026-12-15T09:21+01:00",
       "link": "https://www.threads.com/@_chrisalcatrez_/post/Dg9lkhujYy5",
       "speichern": null,
@@ -695,17 +695,17 @@
       "reichweite": 1.0
      },
      {
-      "hook": "70.000 $ für eine App, die nur echt aussah.",
+      "hook": "Über 400 Mio. $ weg, ohne eine Frage nach den 12 Wörtern.",
       "hook_typ": "Zahl und Schaden",
       "format": "",
-      "themenfeld": "Betrug",
-      "index": 0.53,
-      "veroeffentlicht": "2026-12-16T08:41+01:00",
-      "link": "https://www.threads.com/@_chrisalcatrez_/post/DhAFyXDl6M4",
+      "themenfeld": "Sicherheit",
+      "index": 0.54,
+      "veroeffentlicht": "2026-12-15T19:12+01:00",
+      "link": "https://www.threads.com/@_chrisalcatrez_/post/Dg-pNmnjbVZ",
       "speichern": null,
       "teilen": null,
       "klicks": null,
-      "reichweite": 1.0
+      "reichweite": 2.0
      }
     ]
    },
@@ -722,31 +722,31 @@
     "in_7_tagen": null
    },
    "kennzahlen_7_tage": {
-    "beitraege": 13,
+    "beitraege": 14,
     "reichweite": null,
-    "impressionen": 116,
+    "impressionen": 127,
     "reichweite_extern": null,
     "speichern": null,
     "teilen": null,
     "klicks": null,
     "pin_klicks": null,
-    "kommentare": 1,
+    "kommentare": 2,
     "reposts": null,
     "zitate": null,
     "likes": null,
-    "interaktionen": 1,
+    "interaktionen": 2,
     "anteil_extern": null
    },
    "videos_im_fenster": 0
   },
   "pinterest": {
-   "datenbasis": 102,
+   "datenbasis": 104,
    "genug_daten": false,
    "reichweite_summe": 0,
    "wert_summe": 0,
    "stellschraube": {
     "art": "keine",
-    "datum": "2026-12-18",
+    "datum": "2026-12-19",
     "dimension": "",
     "wert": "",
     "schluessel": "",
@@ -773,7 +773,7 @@
      "treiber": [
       {
        "kennzahl": "Pin-Klicks",
-       "faktor": 17.6,
+       "faktor": 17.8,
        "bedeutung": "Neugier auf mehr"
       },
       {
@@ -810,7 +810,7 @@
      "treiber": [
       {
        "kennzahl": "Pin-Klicks",
-       "faktor": 9.4,
+       "faktor": 9.6,
        "bedeutung": "Neugier auf mehr"
       },
       {
@@ -840,7 +840,7 @@
    ],
    "fenster_28": {
     "signal": {
-     "beitraege": 20,
+     "beitraege": 21,
      "reichweite_summe": 0,
      "wert_summe": 0,
      "mindestens": {
@@ -851,9 +851,78 @@
      "genug": false
     },
     "gruppen": {
-     "format": [],
-     "farbe": [],
-     "pinnwand": [],
+     "format": [
+      {
+       "dimension": "format",
+       "wert": "Entscheidungsbaum",
+       "n": 1,
+       "index": 0.85,
+       "faktor": 1.0,
+       "speichern_je_1000": null,
+       "teilen_je_1000": null,
+       "klicks_je_1000": null,
+       "neuester": "2026-12-18T10:46+01:00"
+      },
+      {
+       "dimension": "format",
+       "wert": "Foto",
+       "n": 1,
+       "index": 0.85,
+       "faktor": 1.0,
+       "speichern_je_1000": null,
+       "teilen_je_1000": null,
+       "klicks_je_1000": null,
+       "neuester": "2026-12-17T20:51+01:00"
+      }
+     ],
+     "farbe": [
+      {
+       "dimension": "farbe",
+       "wert": "hell",
+       "n": 1,
+       "index": 0.85,
+       "faktor": 1.0,
+       "speichern_je_1000": null,
+       "teilen_je_1000": null,
+       "klicks_je_1000": null,
+       "neuester": "2026-12-18T10:46+01:00"
+      },
+      {
+       "dimension": "farbe",
+       "wert": "schwarz",
+       "n": 1,
+       "index": 0.85,
+       "faktor": 1.0,
+       "speichern_je_1000": null,
+       "teilen_je_1000": null,
+       "klicks_je_1000": null,
+       "neuester": "2026-12-17T20:51+01:00"
+      }
+     ],
+     "pinnwand": [
+      {
+       "dimension": "pinnwand",
+       "wert": "Krypto-Betrug erkennen",
+       "n": 1,
+       "index": 0.85,
+       "faktor": 1.0,
+       "speichern_je_1000": null,
+       "teilen_je_1000": null,
+       "klicks_je_1000": null,
+       "neuester": "2026-12-18T10:46+01:00"
+      },
+      {
+       "dimension": "pinnwand",
+       "wert": "Pinnwand unbekannt",
+       "n": 1,
+       "index": 0.85,
+       "faktor": 1.0,
+       "speichern_je_1000": null,
+       "teilen_je_1000": null,
+       "klicks_je_1000": null,
+       "neuester": "2026-12-17T20:51+01:00"
+      }
+     ],
      "themenfeld": [
       {
        "dimension": "themenfeld",
@@ -864,7 +933,7 @@
        "speichern_je_1000": null,
        "teilen_je_1000": null,
        "klicks_je_1000": null,
-       "neuester": "2026-12-16T20:42+01:00"
+       "neuester": "2026-12-18T10:46+01:00"
       },
       {
        "dimension": "themenfeld",
@@ -880,13 +949,13 @@
       {
        "dimension": "themenfeld",
        "wert": "Sicherheit",
-       "n": 2,
+       "n": 3,
        "index": 0.85,
        "faktor": 1.0,
        "speichern_je_1000": null,
        "teilen_je_1000": null,
        "klicks_je_1000": null,
-       "neuester": "2026-12-17T10:37+01:00"
+       "neuester": "2026-12-17T20:51+01:00"
       },
       {
        "dimension": "themenfeld",
@@ -904,7 +973,7 @@
    },
    "fenster_7": {
     "signal": {
-     "beitraege": 12,
+     "beitraege": 13,
      "reichweite_summe": 0,
      "wert_summe": 0,
      "mindestens": {
@@ -925,7 +994,18 @@
        "speichern_je_1000": null,
        "teilen_je_1000": null,
        "klicks_je_1000": null,
-       "neuester": "2026-12-16T11:19+01:00"
+       "neuester": "2026-12-17T20:51+01:00"
+      },
+      {
+       "dimension": "hook_typ",
+       "wert": "Zahl und Schaden",
+       "n": 3,
+       "index": 0.85,
+       "faktor": 1.0,
+       "speichern_je_1000": null,
+       "teilen_je_1000": null,
+       "klicks_je_1000": null,
+       "neuester": "2026-12-18T10:46+01:00"
       },
       {
        "dimension": "hook_typ",
@@ -937,22 +1017,37 @@
        "teilen_je_1000": null,
        "klicks_je_1000": null,
        "neuester": "2026-12-17T10:37+01:00"
-      },
-      {
-       "dimension": "hook_typ",
-       "wert": "Zahl und Schaden",
-       "n": 2,
-       "index": 0.85,
-       "faktor": 1.0,
-       "speichern_je_1000": null,
-       "teilen_je_1000": null,
-       "klicks_je_1000": null,
-       "neuester": "2026-12-16T20:42+01:00"
       }
      ]
     },
     "quelle_hooks": "7 Tage",
     "top_hooks": [
+     {
+      "hook": "Cloud-Mining Betrug erkennen: 3 Fragen vor der Einzahlung (4.000 bis 5.000 $ verloren)",
+      "hook_typ": "Zahl und Schaden",
+      "format": "Entscheidungsbaum",
+      "themenfeld": "Betrug",
+      "index": 0.85,
+      "veroeffentlicht": "2026-12-18T10:46+01:00",
+      "link": "https://www.pinterest.com/pin/1101693127637525332",
+      "speichern": 0.0,
+      "teilen": null,
+      "klicks": 0.0,
+      "reichweite": 0.0
+     },
+     {
+      "hook": "Krypto Sicherheit: Börsen-Konto schützen vor der ersten Einzahlung, 4 Regeln (Code per App, nie SMS)",
+      "hook_typ": "Zahl",
+      "format": "Foto",
+      "themenfeld": "Sicherheit",
+      "index": 0.85,
+      "veroeffentlicht": "2026-12-17T20:51+01:00",
+      "link": "https://www.pinterest.com/pin/1101693127637485428",
+      "speichern": 0.0,
+      "teilen": null,
+      "klicks": 0.0,
+      "reichweite": 0.0
+     },
      {
       "hook": "Hardware-Wallet: Brauchst du eine? Das BSI rät dazu, 4 Regeln vor dem Kauf (meine App war gefälscht)",
       "hook_typ": "Warnung",
@@ -991,48 +1086,9 @@
       "teilen": null,
       "klicks": 0.0,
       "reichweite": 0.0
-     },
-     {
-      "hook": "Bitcoin zu spät? Nur 8 % in Deutschland haben Krypto gekauft (Bitkom), 3 Regeln für den Einstieg",
-      "hook_typ": "Zahl",
-      "format": "",
-      "themenfeld": "Einstieg",
-      "index": 0.85,
-      "veroeffentlicht": "2026-12-15T20:16+01:00",
-      "link": "https://www.pinterest.com/pin/1101693127637341532",
-      "speichern": 0.0,
-      "teilen": null,
-      "klicks": 0.0,
-      "reichweite": 0.0
-     },
-     {
-      "hook": "Falscher Support Krypto: „Wallet wegen Geldwäscheregeln verifizieren“? 3 Warnsignale, 4 Wallets leer",
-      "hook_typ": "Warnung",
-      "format": "",
-      "themenfeld": "Betrug",
-      "index": 0.85,
-      "veroeffentlicht": "2026-12-15T10:49+01:00",
-      "link": "https://www.pinterest.com/pin/1101693127637305398",
-      "speichern": 0.0,
-      "teilen": null,
-      "klicks": 0.0,
-      "reichweite": 0.0
      }
     ],
     "schwache_hooks": [
-     {
-      "hook": "Krypto für Anfänger: Zu alt? 26 % der 50- bis 64-Jährigen sind offen für Krypto (Bitkom), 3 Regeln",
-      "hook_typ": "Zahl",
-      "format": "",
-      "themenfeld": "Einstieg",
-      "index": 0.85,
-      "veroeffentlicht": "2026-12-11T20:36+01:00",
-      "link": "https://www.pinterest.com/pin/1101693127637036203",
-      "speichern": 0.0,
-      "teilen": null,
-      "klicks": 0.0,
-      "reichweite": 0.0
-     },
      {
       "hook": "Bitcoin Sparplan: Kurs steigt, nachkaufen? 3 Regeln gegen die Gier (Memecoin gekauft, weil er stieg)",
       "hook_typ": "Zahl",
@@ -1058,6 +1114,19 @@
       "teilen": null,
       "klicks": 0.0,
       "reichweite": 0.0
+     },
+     {
+      "hook": "Krypto Betrug erkennen: „Das bleibt unter uns“? 3 Warnsignale, wenn jemand dein Schweigen verlangt",
+      "hook_typ": "Warnung",
+      "format": "",
+      "themenfeld": "Betrug",
+      "index": 0.85,
+      "veroeffentlicht": "2026-12-13T11:04+01:00",
+      "link": "https://www.pinterest.com/pin/1101693127637155289",
+      "speichern": 0.0,
+      "teilen": null,
+      "klicks": 0.0,
+      "reichweite": 0.0
      }
     ]
    },
@@ -1074,7 +1143,7 @@
     "in_7_tagen": null
    },
    "kennzahlen_7_tage": {
-    "beitraege": 13,
+    "beitraege": 14,
     "reichweite": null,
     "impressionen": 0,
     "reichweite_extern": null,
@@ -1138,6 +1207,17 @@
      "beleg": "",
      "fenster": "",
      "umfang": ""
+    },
+    {
+     "art": "keine",
+     "datum": "2026-12-19",
+     "dimension": "",
+     "wert": "",
+     "schluessel": "",
+     "anweisung": "Heute keine Stellschraube: zu wenig belastbare Zahlen. Rotation, Bauplan und Stil bleiben unverändert.",
+     "beleg": "",
+     "fenster": "",
+     "umfang": ""
     }
    ],
    "threads": [
@@ -1184,6 +1264,17 @@
      "fenster": "Vorbilder",
      "datum": "2026-12-18",
      "umfang": "genau ein neuer Beitrag dieses Laufs (der früheste); alles andere folgt unverändert Rotation, Bauplan, Stimme und Design"
+    },
+    {
+     "art": "Vorbild-Element",
+     "dimension": "merkmal",
+     "wert": "Frage im Text",
+     "schluessel": "merkmal=Frage im Text",
+     "anweisung": "Eine Frage an die Leser in den Text nehmen. Alles andere bleibt wie in Rotation und Bauplan.",
+     "beleg": "Vorbild 1 „Ich wollte beim Verkaufen helfen. Käufer auf der Welt: null.“ (Index 5,00)",
+     "fenster": "Vorbilder",
+     "datum": "2026-12-19",
+     "umfang": "genau ein neuer Beitrag dieses Laufs (der früheste); alles andere folgt unverändert Rotation, Bauplan, Stimme und Design"
     }
    ],
    "pinterest": [
@@ -1223,6 +1314,17 @@
     {
      "art": "keine",
      "datum": "2026-12-18",
+     "dimension": "",
+     "wert": "",
+     "schluessel": "",
+     "anweisung": "Heute keine Stellschraube: zu wenig belastbare Zahlen. Rotation, Bauplan und Stil bleiben unverändert.",
+     "beleg": "",
+     "fenster": "",
+     "umfang": ""
+    },
+    {
+     "art": "keine",
+     "datum": "2026-12-19",
      "dimension": "",
      "wert": "",
      "schluessel": "",
