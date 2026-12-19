@@ -728,5 +728,10 @@
     "file": "pdi-20261219T160635Z-krypto-angstindex-rekordserie-endet.json",
     "message_id": 3953,
     "sent_at": "2026-12-19T16:07:50.416154+00:00"
+  },
+  "2026-12-19-github-fake-fixes-codex-claude-malware": {
+    "file": "pdi-20261219T190522Z-github-fake-fixes-codex-claude-malware.json",
+    "message_id": 3954,
+    "sent_at": "2026-12-19T19:07:24.933411+00:00"
   }
 }

@@ -1,1 +1,1 @@
-2026-12-19T16:07:50.416154+00:00 | 2026-12-19-krypto-angstindex-rekordserie-endet | message_id=3953
+2026-12-19T19:07:24.933411+00:00 | 2026-12-19-github-fake-fixes-codex-claude-malware | message_id=3954
