@@ -643,5 +643,10 @@
     "file": "pdi-20261218T230613Z-bitcoin-wochenminus-7-prozent.json",
     "message_id": 3933,
     "sent_at": "2026-12-18T23:09:42.358012+00:00"
+  },
+  "2026-12-19-openai-gpt-live-1-2": {
+    "file": "pdi-20261219T000620Z-openai-gpt-live-1-2.json",
+    "message_id": 3934,
+    "sent_at": "2026-12-19T00:07:25.555905+00:00"
   }
 }
