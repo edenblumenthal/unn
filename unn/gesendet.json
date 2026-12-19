@@ -651,5 +651,10 @@
     "file": "unn-20261219T095613Z.json",
     "message_id": 30820,
     "sent_at": "2026-12-19T09:57:54.611975+00:00"
+  },
+  "2026-12-19-idf-verstaerkt-westjordanland-anschlagswarnung": {
+    "file": "unn-20261219T105526Z.json",
+    "message_id": 30821,
+    "sent_at": "2026-12-19T10:58:35.836476+00:00"
   }
 }
