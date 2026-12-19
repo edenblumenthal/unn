@@ -648,5 +648,10 @@
     "file": "pdi-20261219T000620Z-openai-gpt-live-1-2.json",
     "message_id": 3934,
     "sent_at": "2026-12-19T00:07:25.555905+00:00"
+  },
+  "2026-12-19-gala-bridge-exploit": {
+    "file": "pdi-20261219T000621Z-gala-bridge-exploit.json",
+    "message_id": 3935,
+    "sent_at": "2026-12-19T00:11:37.953144+00:00"
   }
 }
