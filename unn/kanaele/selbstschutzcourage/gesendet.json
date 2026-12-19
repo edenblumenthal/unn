@@ -103,5 +103,10 @@
     "file": "ssc-20261219T111044Z-gedankenspiel-haltestelle-betrunkener.json",
     "message_id": 47,
     "sent_at": "2026-12-19T11:12:09.086916+00:00"
+  },
+  "2026-12-19-so-funktioniert-es-abstand-halten": {
+    "file": "ssc-20261219T161045Z-so-funktioniert-es-abstand-halten.json",
+    "message_id": 48,
+    "sent_at": "2026-12-19T16:12:01.393705+00:00"
   }
 }
