@@ -708,5 +708,10 @@
     "file": "pdi-20261219T110534Z-aldi-australien-sicherheitsvorfall.json",
     "message_id": 3948,
     "sent_at": "2026-12-19T11:08:02.794829+00:00"
+  },
+  "2026-12-19-anthropic-claude-schutzregeln-ki-forschung": {
+    "file": "pdi-20261219T120602Z-anthropic-claude-schutzregeln-ki-forschung.json",
+    "message_id": 3949,
+    "sent_at": "2026-12-19T12:08:51.712449+00:00"
   }
 }

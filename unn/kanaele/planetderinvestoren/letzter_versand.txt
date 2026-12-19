@@ -1,1 +1,1 @@
-2026-12-19T11:08:02.794829+00:00 | 2026-12-19-aldi-australien-sicherheitsvorfall | message_id=3948
+2026-12-19T12:08:51.712449+00:00 | 2026-12-19-anthropic-claude-schutzregeln-ki-forschung | message_id=3949
