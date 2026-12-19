@@ -703,5 +703,10 @@
     "file": "pdi-20261219T100504Z-ether-plus-10-prozent-1574.json",
     "message_id": 3947,
     "sent_at": "2026-12-19T10:06:55.350803+00:00"
+  },
+  "2026-12-19-aldi-australien-sicherheitsvorfall": {
+    "file": "pdi-20261219T110534Z-aldi-australien-sicherheitsvorfall.json",
+    "message_id": 3948,
+    "sent_at": "2026-12-19T11:08:02.794829+00:00"
   }
 }
