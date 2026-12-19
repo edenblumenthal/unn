@@ -678,5 +678,10 @@
     "file": "pdi-20261219T050520Z-nvidia-brief-booker-bessent.json",
     "message_id": 3940,
     "sent_at": "2026-12-19T05:09:13.613888+00:00"
+  },
+  "2026-12-19-bitcoin-ueber-47000": {
+    "file": "pdi-20261219T060459Z-bitcoin-ueber-47000.json",
+    "message_id": 3942,
+    "sent_at": "2026-12-19T06:06:06.094397+00:00"
   }
 }
