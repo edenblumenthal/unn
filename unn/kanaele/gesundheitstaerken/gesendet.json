@@ -163,5 +163,10 @@
     "file": "gs-20261219T152350Z-datencheck-rsv-impfstoffe-cochrane.json",
     "message_id": 8663,
     "sent_at": "2026-12-19T15:27:05.215486+00:00"
+  },
+  "2026-12-19-naturmedizin-mate-muedigkeit": {
+    "file": "gs-20261219T182422Z-naturmedizin-mate-muedigkeit.json",
+    "message_id": 8664,
+    "sent_at": "2026-12-19T18:26:40.620138+00:00"
   }
 }
