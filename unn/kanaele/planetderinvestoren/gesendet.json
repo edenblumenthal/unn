@@ -653,5 +653,10 @@
     "file": "pdi-20261219T000621Z-gala-bridge-exploit.json",
     "message_id": 3935,
     "sent_at": "2026-12-19T00:11:37.953144+00:00"
+  },
+  "2026-12-19-amazon-n0n-102-mio-datensaetze": {
+    "file": "pdi-20261219T010524Z-amazon-n0n-102-mio-datensaetze.json",
+    "message_id": 3936,
+    "sent_at": "2026-12-19T01:08:51.405711+00:00"
   }
 }
