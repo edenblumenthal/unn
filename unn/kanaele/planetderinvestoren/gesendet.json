@@ -723,5 +723,10 @@
     "file": "pdi-20261219T151158Z-evaa-ton-exploit-1-2-mio.json",
     "message_id": 3952,
     "sent_at": "2026-12-19T15:14:55.692609+00:00"
+  },
+  "2026-12-19-krypto-angstindex-rekordserie-endet": {
+    "file": "pdi-20261219T160635Z-krypto-angstindex-rekordserie-endet.json",
+    "message_id": 3953,
+    "sent_at": "2026-12-19T16:07:50.416154+00:00"
   }
 }
