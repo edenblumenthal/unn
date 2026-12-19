@@ -673,5 +673,10 @@
     "file": "pdi-20261219T040526Z-neel-nanda-verlaesst-deepmind.json",
     "message_id": 3939,
     "sent_at": "2026-12-19T04:07:58.344740+00:00"
+  },
+  "2026-12-19-nvidia-brief-booker-bessent": {
+    "file": "pdi-20261219T050520Z-nvidia-brief-booker-bessent.json",
+    "message_id": 3940,
+    "sent_at": "2026-12-19T05:09:13.613888+00:00"
   }
 }
