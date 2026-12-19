@@ -663,5 +663,10 @@
     "file": "pdi-20261219T020512Z-sec-bullish-equiniti-token.json",
     "message_id": 3937,
     "sent_at": "2026-12-19T02:05:56.961058+00:00"
+  },
+  "2026-12-19-openai-skydive-windows": {
+    "file": "pdi-20261219T030551Z-openai-skydive-windows.json",
+    "message_id": 3938,
+    "sent_at": "2026-12-19T03:07:04.357537+00:00"
   }
 }
