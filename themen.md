@@ -10,3 +10,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ | <Format> | <Thema>`. Rotation: 1 Statemen
 - 5 | 23.12.2026 | Erfolgsgeschichte | Damals – Heute: fast 80.000 $ Verlust, heute ein einfaches System (Wendepunkt selbst verstehen) | Zahlen: Rotation
 - 6 | 24.12.2026 | Visueller Post | Krypto-Bingo: 9 Felder, die ich alle erlebt hab (fast 80.000 $) | Zahlen: Rotation
 - 7 | 25.12.2026 | Frage an die Zielgruppe | Hand aufs Herz: 18 € Kaufkraft je 100 € weg seit 2020 (Destatis), spürst du es beim Ersparten? (Geldentwertung) | Zahlen: Rotation
+- 8 | 26.12.2026 | Schritt-für-Schritt-Anleitung | 4 Schritte vor jeder neuen Wallet-App (70.000 $ an eine gefälschte App, die echt aussah) | Zahlen: Rotation

@@ -87,10 +87,73 @@ POSTS[7] = dict(
              'Schreib Ja oder Nein in die Kommentare.\n\n' + _HT7))
 
 
+# Beitrag 8 (Lauf vom 19.12.2026): Schritt-für-Schritt-Anleitung, 4 Schritte vor jeder neuen Wallet-App
+from gen import s_hook as _h, s_point as _pt, s_proof as _pr, s_memo as _m, s_cta as _c
+
+_CTA8 = 'Das kostenlose Training findest du im Link in meiner Bio.'
+POSTS[8] = dict(
+    format='Schritt-für-Schritt-Anleitung',
+    thema='4 Schritte vor jeder neuen Wallet-App (70.000 $ an eine gefälschte App, die echt aussah)',
+    slides=lambda: [
+        _h('Sah echt aus. War gefälscht. <em>70.000 $</em> weg.',
+           sub='4 Schritte vor jeder neuen Wallet-App. Die hätte ich damals gebraucht.', cue='Erst die Zahl dahinter'),
+        _pr(big='70.000 $', big_sub='hab ich an eine gefälschte Wallet-App verloren. Geladen hab ich sie, weil sie echt aussah.',
+            cue='Schritt 1 kommt vor dem Download'),
+        _pt(1, 'Gibt es diese App vom Anbieter?',
+            'Schau auf der Seite des Anbieters nach, welche Apps er anbietet. Steht deine dort, geht es weiter. Fehlt sie, ist Schluss.',
+            cue='Schritt 2: woher dein Link kommt'),
+        _pt(2, 'Den Weg zur App wählst du selbst.',
+            'Die Adresse des Anbieters tippst du selbst ein. Nie über eine Werbung, einen Link im Chat oder einen Tipp in der Gruppe.',
+            cue='Schritt 3 entlarvt die Kopie'),
+        _pt(3, 'Wer steht als Herausgeber da?',
+            'Im App-Store steht unter dem Namen, wer die App veröffentlicht hat. Name und Logo lassen sich kopieren. Der Herausgeber muss zum Anbieter passen.',
+            cue='Schritt 4 entscheidet, wem das Geld gehört'),
+        _pt(4, 'Deine 12 Wörter kennt nur du.',
+            'Sie entstehen beim Einrichten neu. Wer danach fragt, will dein Geld. Bei mir wollte ein Anrufer sie zum „Synchronisieren“. Er bekam zwölf ausgedachte.',
+            cue='Dein Merkzettel'),
+        _m(['App steht auf der Seite des Anbieters', 'Adresse selbst eingetippt', 'Herausgeber passt zum Anbieter',
+            'Die 12 Wörter kennt nur du'], cta='Speichere dir das vor deinem nächsten Download.'),
+        _c(_CTA8)],
+    alt=['Schritt-für-Schritt-Anleitung: Sah echt aus. War gefälscht. 70.000 Dollar weg. 4 Schritte vor jeder neuen Wallet-App, die hätte ich damals gebraucht',
+         'Beleg: 70.000 Dollar hab ich an eine gefälschte Wallet-App verloren. Geladen hab ich sie, weil sie echt aussah',
+         'Schritt 1: Gibt es diese App vom Anbieter? Schau auf der Seite des Anbieters nach, welche Apps er anbietet. Steht deine dort, geht es weiter, fehlt sie, ist Schluss',
+         'Schritt 2: Den Weg zur App wählst du selbst. Die Adresse des Anbieters tippst du selbst ein, nie über eine Werbung, einen Link im Chat oder einen Tipp in der Gruppe',
+         'Schritt 3: Wer steht als Herausgeber da? Im App-Store steht unter dem Namen, wer die App veröffentlicht hat. Name und Logo lassen sich kopieren, der Herausgeber muss zum Anbieter passen',
+         'Schritt 4: Deine 12 Wörter kennt nur du. Sie entstehen beim Einrichten neu, wer danach fragt, will dein Geld. Bei mir wollte ein Anrufer sie zum Synchronisieren, er bekam zwölf ausgedachte',
+         'Merkzettel: App steht auf der Seite des Anbieters; Adresse selbst eingetippt; Herausgeber passt zum Anbieter; die 12 Wörter kennt nur du. Speichere dir das vor deinem nächsten Download',
+         _CTA8],
+    caption=('Eine App auf meinem Handy. Sie sah aus wie das Original. Gekostet hat sie mich 70.000 $.\n\n'
+             'Ich weiß, wie es dir geht. Du willst deine erste Wallet einrichten und hast Angst, an die falsche App zu geraten.\n\n'
+             'Mir ging es genauso. Nur hab ich damals einfach geladen, was echt aussah. Danach waren 70.000 $ weg.\n\n'
+             'Diese 4 Schritte hätte ich damals gebraucht, vor jeder neuen Wallet-App:\n\n'
+             '1. Gibt es diese App vom Anbieter?\n'
+             '– Schau auf der Seite des Anbieters nach, welche Apps er anbietet.\n'
+             '– Steht deine dort, geht es weiter. Fehlt sie, ist Schluss.\n\n'
+             '2. Den Weg zur App wählst du selbst.\n'
+             '– Die Adresse des Anbieters tippst du selbst ein.\n'
+             '– Nie über eine Werbung, einen Link im Chat oder einen Tipp in der Gruppe.\n\n'
+             '3. Wer steht als Herausgeber da?\n'
+             '– Im App-Store steht unter dem Namen, wer die App veröffentlicht hat.\n'
+             '– Name und Logo lassen sich kopieren. Der Herausgeber muss zum Anbieter passen.\n\n'
+             '4. Deine 12 Wörter kennt nur du.\n'
+             '– Sie entstehen beim Einrichten neu.\n'
+             '– Wer danach fragt, will dein Geld. Bei mir wollte ein Anrufer sie zum „Synchronisieren“. Er bekam zwölf ausgedachte.\n\n'
+             'Dein Merkzettel:\n'
+             '– App steht auf der Seite des Anbieters\n'
+             '– Adresse selbst eingetippt\n'
+             '– Herausgeber passt zum Anbieter\n'
+             '– Die 12 Wörter kennt nur du\n\n'
+             'Das sind die groben Schritte. Wie ich Kauf, Börse und Wallet heute Schritt für Schritt aufbaue, zeige ich im Training.\n\n'
+             'Keine Anbieter-Empfehlung, keine Coin-Empfehlung. Für jeden Krypto-Anfänger, der Bitcoin kaufen, eine Wallet nutzen und sich vor Betrug schützen will.\n\n'
+             + _CTA8 + '\n\n' + _HT7))
+
+
 def render(n):
     p = POSTS[n]
     for k in ('thema', 'caption'):
         check_text('Beitrag %d %s' % (n, k), p[k])
+    for i, a in enumerate(p.get('alt', [])):
+        check_text('Beitrag %d alt %d' % (n, i + 1), a)
     build('beitrag-%d' % n, p['slides']())
     sheet('beitrag-%d' % n)
 
