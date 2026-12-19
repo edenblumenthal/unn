@@ -641,5 +641,10 @@
     "file": "unn-20261218T235259Z.json",
     "message_id": 30813,
     "sent_at": "2026-12-18T23:55:10.394833+00:00"
+  },
+  "2026-12-19-drohnennacht-180-abschuesse-155-angriffe": {
+    "file": "unn-20261219T065409Z.json",
+    "message_id": 30815,
+    "sent_at": "2026-12-19T06:55:43.813282+00:00"
   }
 }
