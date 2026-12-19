@@ -733,5 +733,10 @@
     "file": "pdi-20261219T190522Z-github-fake-fixes-codex-claude-malware.json",
     "message_id": 3954,
     "sent_at": "2026-12-19T19:07:24.933411+00:00"
+  },
+  "2026-12-19-sfr-uebernahme-20-35-mrd": {
+    "file": "pdi-20261219T200544Z-sfr-uebernahme-20-35-mrd.json",
+    "message_id": 3955,
+    "sent_at": "2026-12-19T20:08:35.497515+00:00"
   }
 }
