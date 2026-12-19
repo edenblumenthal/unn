@@ -168,5 +168,10 @@
     "file": "gs-20261219T182422Z-naturmedizin-mate-muedigkeit.json",
     "message_id": 8664,
     "sent_at": "2026-12-19T18:26:40.620138+00:00"
+  },
+  "2026-12-19-alltag-haustier-stress-stimmung": {
+    "file": "gs-20261219T202928Z-alltag-haustier-stress-stimmung.json",
+    "message_id": 8666,
+    "sent_at": "2026-12-19T20:33:07.523240+00:00"
   }
 }
