@@ -738,5 +738,10 @@
     "file": "pdi-20261219T200544Z-sfr-uebernahme-20-35-mrd.json",
     "message_id": 3955,
     "sent_at": "2026-12-19T20:08:35.497515+00:00"
+  },
+  "2026-12-19-canton-post-quanten-signaturen": {
+    "file": "pdi-20261219T230607Z-canton-post-quanten-signaturen.json",
+    "message_id": 3956,
+    "sent_at": "2026-12-19T23:08:24.324830+00:00"
   }
 }
