@@ -718,5 +718,10 @@
     "file": "pdi-20261219T140544Z-krypto-100-mrd-shorts-liquidiert.json",
     "message_id": 3951,
     "sent_at": "2026-12-19T14:06:13.582372+00:00"
+  },
+  "2026-12-19-evaa-ton-exploit-1-2-mio": {
+    "file": "pdi-20261219T151158Z-evaa-ton-exploit-1-2-mio.json",
+    "message_id": 3952,
+    "sent_at": "2026-12-19T15:14:55.692609+00:00"
   }
 }
