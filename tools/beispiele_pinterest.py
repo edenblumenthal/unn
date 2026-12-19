@@ -213,6 +213,23 @@ PINS = {
       bau=lambda: pin2('', 'Krypto Sicherheit: <em>4 Regeln</em> aus 70.000 $ Verlust', '',
          ['App nur vom Anbieter selbst', 'Wörter nur auf Papier', 'Hilfe schreibt nie zuerst', 'Keine Gebühr vor Auszahlung'],
          'Kostenloses Training: chrisalcatrez.de', size='sm', photo=True)),
+    '147': dict(nr=147, datum='26.12.2026', pinnwand='Krypto-Betrug erkennen', uhrzeit='11:27', format='Entscheidungsbaum', farbe='hell',
+      titel='Falscher Support Krypto: 3 Fragen, bevor du im Chat antwortest (Wallets leergeräumt)',
+      beschreibung='Falscher Support Krypto meldet sich meist zuerst. Ich war Admin in der Telegram-Gruppe eines Coin-Projekts. Ein Fake-Account mit meinem Namen schrieb Mitglieder privat an. Danach waren Wallets leer, geschätzt 4.000 bis 5.000 €. Die EU-Aufsicht nennt die unerwartete Nachricht im Chat als typisches Zeichen (Quelle: EBA, EIOPA, ESMA, Factsheet Krypto-Betrug). Die drei Fragen gehst du in jedem Chat durch. Mehr im kostenlosen Training über den Link.',
+      alt='Falscher Support Krypto: Entscheidungsbaum mit drei Fragen vor der Antwort im Chat, jedes Ja heißt Betrug.',
+      bau=lambda: pin2('light', 'Falscher Support? <em>3 Fragen</em> vor deiner Antwort',
+         vz_flow(['Schreibt er dich zuerst an?', 'Will er einen Screenshot?', 'Schickt er einen Link zur Wallet?'],
+                 'Kein Warnsignal. Trotzdem nur über die App melden.'),
+         [], 'Speichern für den nächsten Chat', size='sm')),
+    '148': dict(nr=148, datum='26.12.2026', pinnwand='Geld anlegen und Inflation', uhrzeit='20:16', format='Echt gegen Fake', farbe='schwarz',
+      titel='Inflation Erspartes: echte Anlage oder Fake-Rendite? 3 Zeichen, bevor du dein Geld anlegst',
+      beschreibung='Inflation frisst Erspartes leise, Monat für Monat. Wer das spürt, sucht eine Zahl, die sicher klingt. Ich hab 4.000 bis 5.000 $ in ein Cloud-Mining mit festen Renditen gesteckt. Die feste Zahl hat mich beruhigt. Weg war das Geld trotzdem. Die EU-Aufsicht warnt vor garantiert schnellen und hohen Renditen (Quelle: EBA, EIOPA, ESMA, Factsheet Krypto-Betrug). Der Vergleich ist nachgestellt. Wie ich heute anlege, zeige ich im kostenlosen Training über den Link.',
+      alt='Inflation Erspartes: nachgestellter Vergleich, echte Anlage mit Haken, Fake-Rendite mit Kreuzen und Stempel.',
+      bau=lambda: pin2('', 'Erspartes anlegen: <em>echt</em> oder Fake-Rendite?',
+         vz_vs2('Echte Anlage', ['Kurs schwankt sichtbar', 'Risiko steht dabei', 'Du kannst es erklären'],
+                'Fake-Rendite', ['Feste Zahl pro Monat', 'Bonus für neue Leute', 'Gebühr vorab'],
+                stamp='Fake', note='Nachgestellt'),
+         [], 'Speichern, bevor du Erspartes anlegst', size='sm')),
 }
 
 

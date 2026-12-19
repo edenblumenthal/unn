@@ -22,3 +22,5 @@ Stand aus dem Metricool-Planer am 12.12.2026: Die Pins bis Nummer 130 sind verge
 - 144 | 24.12.2026 20:22 | Krypto-Betrug erkennen | Zahl (akzent) | Phishing Krypto: 494 Mio. $ in einem Jahr aus Wallets geholt (Scam Sniffer), 3 Warnsignale | pinterest/p-144.png | eingeplant | Zahlen: Rotation
 - 145 | 25.12.2026 11:14 | Krypto für Anfänger | Karte (schwarz) | Krypto für Anfänger: Kaufst du, weil andere Ja sagen? 1 Satz vor jedem Kauf, 3 Regeln | pinterest/p-145.png | eingeplant | Zahlen: Rotation
 - 146 | 25.12.2026 20:53 | Bitcoin sicher aufbewahren | Foto (schwarz) | Krypto Sicherheit für Anfänger: 4 Regeln aus 70.000 $ Verlust, bevor du die erste Wallet nutzt | pinterest/p-146.png | eingeplant | Zahlen: Rotation
+- 147 | 26.12.2026 11:27 | Krypto-Betrug erkennen | Entscheidungsbaum (hell) | Falscher Support Krypto: 3 Fragen, bevor du im Chat antwortest (Wallets leergeräumt) | pinterest/p-147.png | eingeplant | Zahlen: Rotation
+- 148 | 26.12.2026 20:16 | Geld anlegen und Inflation | Echt gegen Fake (schwarz) | Inflation Erspartes: echte Anlage oder Fake-Rendite? 3 Zeichen, bevor du dein Geld anlegst | pinterest/p-148.png | eingeplant | Zahlen: Rotation
