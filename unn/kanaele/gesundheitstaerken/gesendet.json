@@ -158,5 +158,10 @@
     "file": "gs-20261219T122945Z-alltag-salzige-snacks-darmentzuendung.json",
     "message_id": 8660,
     "sent_at": "2026-12-19T12:33:11.480867+00:00"
+  },
+  "2026-12-19-datencheck-rsv-impfstoffe-cochrane": {
+    "file": "gs-20261219T152350Z-datencheck-rsv-impfstoffe-cochrane.json",
+    "message_id": 8663,
+    "sent_at": "2026-12-19T15:27:05.215486+00:00"
   }
 }
