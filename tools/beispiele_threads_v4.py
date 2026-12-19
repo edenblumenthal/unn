@@ -77,6 +77,22 @@ RESERVE = [
          text='Preise in Dollar, Krypto im Alltag. Die Ladenkasse sieht davon null.\n\nIn Venezuela bezahle ich digital mit Krypto, übers Internet. Im Geschäft zahle ich damit nie sichtbar.\n\nWas unsichtbar läuft, hält man schnell für ungenutzt.\n\nWo würdest du als Erstes mit Krypto bezahlen?'),
     dict(thema='Mit Krypto bezahlen in Venezuela', feld='Einstieg', var='Story', frei_ab='2027-01-07', verwendet=None,
          text='Venezuela, Preise in Dollar. Mein Krypto geht online raus.\n\nHier ist Krypto Alltag. Ich bezahle damit digital, übers Internet. An der Kasse im Laden sieht man davon bei mir nie etwas.\n\nAlltag ist meistens leise.\n\nKennst du jemanden, der mit Krypto bezahlt?'),
+    dict(thema='Vier Fragen vor dem Kauf', feld='Einstieg', var='Fall', frei_ab='2027-01-08', verwendet=None,
+         text='Zwei Token, null Käufer. USDTS und USDCF hießen sie.\n\nEin Teilnehmer wollte an seine Coins. Auf keiner Börse waren sie handelbar.\n\nEine Frage hätte gereicht: Wo verkaufe ich das wieder?\n\nWer keinen Käufer findet, hält kein Geld.\n\nHast du schon mal einen Coin gekauft, den du nirgends verkaufen konntest?'),
+    dict(thema='Vier Fragen vor dem Kauf', feld='Einstieg', var='These', frei_ab='2027-01-08', verwendet=None,
+         text='Wer vor dem Kauf fragt, zahlt seltener danach.\n\nMeine 5.000 $ im Influencer-Coin: Wer die meisten Coins hielt, hab ich nie geprüft. Die Macher verkauften auf einmal.\n\nEine Frage kostet Sekunden, ein Rug Pull alles.\n\nWelche Frage stellst du vor jedem Kauf?'),
+    dict(thema='Wie viel Geld zum Start', feld='Einstieg', var='Fall', frei_ab='2027-01-08', verwendet=None,
+         text='Startbetrag egal, Verlust 70.000 $.\n\nDie Wallet-App sah echt aus. Den Anbieter gab es als Handy-App nie.\n\nDie Summe am Anfang entscheidet weniger als das Wissen dazu.\n\nWie viel hast du beim ersten Kauf eingesetzt?'),
+    dict(thema='Wie viel Geld zum Start', feld='Einstieg', var='Story', frei_ab='2027-01-08', verwendet=None,
+         text='Lange dachte ich, mehr Geld macht sicherer. 70.000 $ später wusste ich es besser.\n\nEine gefälschte Wallet-App, geladen, weil sie echt aussah.\n\nSicherheit kauft man mit Verstehen, mit Geld kaum.\n\nWas hat dich vor deinem ersten Kauf am meisten gebremst?'),
+    dict(thema='Netzwerkgebühr beim Fake-Trader auf Instagram', feld='Betrug', var='Fall', frei_ab='2027-01-09', verwendet=None,
+         text='Eine Solana-Adresse, zwei, drei Zahlungen, null Auszahlung.\n\nDer Fake-Account eines bekannten Traders verkaufte mir einen Trading-Bot. Jede Gebühr bekam eine neue Begründung.\n\nAuszahlungen, die Geld kosten, zahlen nie aus.\n\nHat dir schon mal jemand vor der Auszahlung eine Gebühr berechnet?'),
+    dict(thema='Netzwerkgebühr beim Fake-Trader auf Instagram', feld='Betrug', var='These', frei_ab='2027-01-09', verwendet=None,
+         text='Wer vor der Auszahlung kassiert, zahlt nie aus.\n\nMeine Begründungen damals: „Netzwerkschwankungen“, „Internetstörung“, „der Bot verlangt eine Gebühr“. Ich zahlte zwei-, dreimal.\n\nJede neue Ausrede ist eine neue Rechnung.\n\nBei welchem Satz wärst du raus gewesen?'),
+    dict(thema='Cloud-Mining mit festen Renditen', feld='Betrug', var='Fall', frei_ab='2027-01-09', verwendet=None,
+         text='4.000 bis 5.000 $ in Cloud-Mining. Versprochen war eine feste Rendite.\n\nWoher sie kommen sollte, hab ich nie gefragt.\n\nFeste Renditen passen zu Krypto wie Garantien zum Wetter.\n\nWie hoch war das beste Angebot, das man dir je gemacht hat?'),
+    dict(thema='Cloud-Mining mit festen Renditen', feld='Betrug', var='These', frei_ab='2027-01-09', verwendet=None,
+         text='Feste Renditen in Krypto sind ein Verkaufsargument, kein Ertrag.\n\nIch hab 4.000 bis 5.000 $ in ein Cloud-Mining mit fester Rendite gesteckt. Gefragt hab ich nur nach der Zahl.\n\nWer die Rendite festlegt, legt auch den Verlust fest.\n\nWürdest du auf eine feste Monatsrendite vertrauen?'),
 ]
 
 if __name__ == '__main__':

@@ -16,3 +16,7 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 10 | 23.12.2026 18:46 | Meme | Anrufer will Seed-Phrase zum Synchronisieren | threads/t-10.png | Sicherheit | Story | Zahlen: Rotation
 - 11 | 24.12.2026 08:29 | Geschichte | Bestätigungssuche vor dem Kauf |  | Psychologie | Story | Zahlen: Rotation
 - 12 | 24.12.2026 19:03 | Nischenmythos | Mit Krypto bezahlen in Venezuela |  | Einstieg | These | Zahlen: Rotation
+- 13 | 25.12.2026 09:14 | Aufzählung | Vier Fragen vor dem Kauf |  | Einstieg | Story | Zahlen: Stellschraube merkmal=Frage im Text
+- 14 | 25.12.2026 18:41 | FAQ | Wie viel Geld zum Start |  | Einstieg | These | Zahlen: Rotation
+- 15 | 26.12.2026 09:52 | Chat-Bild | Netzwerkgebühr beim Fake-Trader auf Instagram | facebook/f-5.png | Betrug | Story | Zahlen: Rotation
+- 16 | 26.12.2026 19:07 | Erfolgsgeschichte | Cloud-Mining mit festen Renditen |  | Betrug | Story | Zahlen: Rotation
