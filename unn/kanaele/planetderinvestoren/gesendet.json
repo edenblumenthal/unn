@@ -683,5 +683,10 @@
     "file": "pdi-20261219T060459Z-bitcoin-ueber-47000.json",
     "message_id": 3942,
     "sent_at": "2026-12-19T06:06:06.094397+00:00"
+  },
+  "2026-12-19-cz-hacker-headhunter": {
+    "file": "pdi-20261219T070550Z-cz-hacker-headhunter.json",
+    "message_id": 3943,
+    "sent_at": "2026-12-19T07:07:16.035038+00:00"
   }
 }
