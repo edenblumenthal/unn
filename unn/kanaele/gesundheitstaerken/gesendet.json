@@ -188,5 +188,10 @@
     "file": "gs-20261220T122950Z-alltag-fisch-depression.json",
     "message_id": 8673,
     "sent_at": "2026-12-20T12:30:51.867393+00:00"
+  },
+  "2026-12-20-studie-sprachuhr-hirnalterung": {
+    "file": "gs-20261220T152932Z-studie-sprachuhr-hirnalterung.json",
+    "message_id": 8674,
+    "sent_at": "2026-12-20T15:33:44.219175+00:00"
   }
 }
