@@ -230,6 +230,27 @@ PINS = {
                 'Fake-Rendite', ['Feste Zahl pro Monat', 'Bonus für neue Leute', 'Gebühr vorab'],
                 stamp='Fake', note='Nachgestellt'),
          [], 'Speichern, bevor du Erspartes anlegst', size='sm')),
+    # Eingeplant am 20.12.2026
+    '149': dict(nr=149, datum='27.12.2026', pinnwand='Krypto-Betrug erkennen', uhrzeit='11:41', format='Karussell (4 Folien)', farbe='hell',
+      titel='Memecoin oder Influencer-Coin? 3 Warnzeichen vor dem Kauf (ich hab 5.000 $ verloren)',
+      beschreibung='Ein Memecoin oder ein Coin vom Influencer fühlt sich nach Abkürzung an. Ich hab 5.000 $ in einen Influencer-Coin gesteckt, weil ein bekanntes Gesicht ihn zeigte. Das Geld war weg. Ein Memecoin hat mich später auch Geld gekostet. Was ich da kaufe, wusste ich beide Male nie. Die drei Warnzeichen auf den Folien gehst du vor jedem Kauf durch. Keine Coin-Empfehlung. Kostenloses Training über den Link.',
+      alt=['Memecoin und Influencer-Coin: große Zahl 5.000 $ Verlust, darüber die Frage nach 3 Warnzeichen vor dem Kauf.',
+           'Memecoin, Warnzeichen 1: Stempel Werbung, ein bekanntes Gesicht als Kaufgrund, zwei Warnzeichen.',
+           'Memecoin, Warnzeichen 2: Karte mit „Jetzt rein“, Zeitdruck statt Grund, zwei Warnzeichen.',
+           'Memecoin, Warnzeichen 3: Karte mit der Frage, wo du wieder verkaufst, zwei Warnzeichen.'],
+      bau=lambda: [
+          pin2('light', 'Coin vom Influencer? <em>3 Warnzeichen</em>', vz_num('5.000 $', 'in einen Influencer-Coin, weg'), [], 'Speichern, bevor du den nächsten Coin kaufst', size='sm'),
+          pin2('light', 'Warnzeichen 1: Das Gesicht ist der Grund', vz_stamp('Werbung', 'Ein bekanntes Gesicht zeigte ihn'), ['Du kaufst wegen der Person', 'Nutzen passt in keinen Satz'], 'Speichern für den nächsten Coin-Tipp', marks='warn', size='sm'),
+          pin2('light', 'Warnzeichen 2: Eile statt Grund', vz_card('„Jetzt rein“', 'Zeitdruck ersetzt jeden Grund'), ['„Nur heute“ oder Countdown', 'Chat feiert jeden Anstieg'], 'Speichern, bevor du schnell kaufst', marks='warn', size='sm'),
+          pin2('light', 'Warnzeichen 3: Verkaufen bleibt offen', vz_card('Wo verkaufen?', 'vor dem Kauf klären'), ['Nur über einen Link kaufbar', 'Verkauf erst „später“ möglich'], 'Speichern vor deinem nächsten Kauf', marks='warn', size='sm')]),
+    '150': dict(nr=150, datum='27.12.2026', pinnwand='Bitcoin sicher aufbewahren', uhrzeit='20:23', format='Beispielsatz', farbe='akzent',
+      titel='Seed-Phrase am Telefon verlangt? 3 Warnsignale, die deine 12 Wörter schützen',
+      beschreibung='Die Seed-Phrase besteht aus meist 12 Wörtern, mit denen jeder deine Wallet öffnen kann. In der Community eines Mining-Anbieters rief mich einer an. Er wollte meine Seed-Phrase zum „Synchronisieren“. Ich gab ihm zwölf ausgedachte Wörter. Er rastete aus. Seitdem gilt bei mir: Wer nach den 12 Wörtern fragt, will das Geld dahinter. Der Satz im Bild ist nachgestellt. Kostenloses Training über den Link.',
+      alt='Seed-Phrase: nachgestellter Satz eines Anrufers in einer Sprechblase, darunter 3 Warnsignale am Telefon.',
+      bau=lambda: pin2('acc', 'Seed-Phrase am Telefon? <em>3 Warnsignale</em>',
+         vz_bubble('Lesen Sie mir Ihre Seed-Phrase vor. Nur zum Synchronisieren.', 'Nachgestellt'),
+         ['Anruf aus der Community', 'Will deine 12 Wörter', '„Synchronisieren“ als Grund'],
+         'Speichern, bevor du ans Telefon gehst', marks='warn')),
 }
 
 
