@@ -741,5 +741,10 @@
     "file": "unn-20261220T065448Z.json",
     "message_id": 30849,
     "sent_at": "2026-12-20T06:57:35.341160+00:00"
+  },
+  "2026-12-20-bilger-ticketschranken-bahnhoefe-test": {
+    "file": "unn-20261220T075417Z.json",
+    "message_id": 30850,
+    "sent_at": "2026-12-20T07:54:31.729346+00:00"
   }
 }
