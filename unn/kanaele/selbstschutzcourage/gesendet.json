@@ -118,5 +118,10 @@
     "file": "ssc-20261220T071040Z-lage-lesen-haende-beobachten.json",
     "message_id": 50,
     "sent_at": "2026-12-20T07:11:06.692398+00:00"
+  },
+  "2026-12-20-gedankenspiel-geldautomat-draengler": {
+    "file": "ssc-20261220T111034Z-gedankenspiel-geldautomat-draengler.json",
+    "message_id": 51,
+    "sent_at": "2026-12-20T11:14:06.725975+00:00"
   }
 }
