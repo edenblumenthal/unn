@@ -768,5 +768,10 @@
     "file": "pdi-20261220T150528Z-bitcoin-quanten-anteil-unter-30.json",
     "message_id": 3963,
     "sent_at": "2026-12-20T15:09:13.804523+00:00"
+  },
+  "2026-12-20-arkea-cyberraub-220-mio": {
+    "file": "pdi-20261220T160558Z-arkea-cyberraub-220-mio.json",
+    "message_id": 3965,
+    "sent_at": "2026-12-20T16:06:25.445107+00:00"
   }
 }
