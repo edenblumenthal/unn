@@ -773,5 +773,10 @@
     "file": "pdi-20261220T160558Z-arkea-cyberraub-220-mio.json",
     "message_id": 3965,
     "sent_at": "2026-12-20T16:06:25.445107+00:00"
+  },
+  "2026-12-20-bitcoin-46212-extreme-angst": {
+    "file": "pdi-20261220T170551Z-bitcoin-46212-extreme-angst.json",
+    "message_id": 3966,
+    "sent_at": "2026-12-20T17:07:47.036999+00:00"
   }
 }
