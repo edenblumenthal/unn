@@ -748,5 +748,10 @@
     "file": "pdi-20261220T000603Z-bitcoin-etf-abflussserie-endet.json",
     "message_id": 3957,
     "sent_at": "2026-12-20T00:09:23.417588+00:00"
+  },
+  "2026-12-20-australien-home-affairs-cyberangriff": {
+    "file": "pdi-20261220T060610Z-australien-home-affairs-cyberangriff.json",
+    "message_id": 3958,
+    "sent_at": "2026-12-20T06:10:10.048888+00:00"
   }
 }
