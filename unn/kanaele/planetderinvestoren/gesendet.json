@@ -778,5 +778,10 @@
     "file": "pdi-20261220T170551Z-bitcoin-46212-extreme-angst.json",
     "message_id": 3966,
     "sent_at": "2026-12-20T17:07:47.036999+00:00"
+  },
+  "2026-12-20-saylor-orange-dot-weihnachten": {
+    "file": "pdi-20261220T190548Z-saylor-orange-dot-weihnachten.json",
+    "message_id": 3967,
+    "sent_at": "2026-12-20T19:06:07.015074+00:00"
   }
 }
