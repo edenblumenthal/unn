@@ -758,5 +758,10 @@
     "file": "pdi-20261220T130531Z-openai-ki-beweis-bsd-vermutung.json",
     "message_id": 3961,
     "sent_at": "2026-12-20T13:07:14.445035+00:00"
+  },
+  "2026-12-20-bitcoin-jahresminus-47-prozent": {
+    "file": "pdi-20261220T141032Z-bitcoin-jahresminus-47-prozent.json",
+    "message_id": 3962,
+    "sent_at": "2026-12-20T14:12:12.377858+00:00"
   }
 }
