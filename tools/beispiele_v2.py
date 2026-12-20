@@ -185,8 +185,8 @@ POSTS[9] = dict(
          'Merkzettel: Mir fehlte nie Zeit, mir fehlte Verständnis; ein Blick auf den Kurs ersetzt keine Regel; Zeit brauchst du einmal, zum Verstehen; Test: Was kaufe ich, wo liegt mein Schlüssel? Speichere dir das für deinen ersten Kauf',
          _CTA9],
     caption=('Wenig Zeit hat mich nie Geld gekostet. Wenig Verständnis schon: 75.000 $.\n\n'
-             '„Kann ich mit wenig Zeit in Krypto einsteigen?“ Diese Frage stellen mir viele Anfänger. Meist mit Job, Familie und vollem Kalender.\n\n'
-             'Ich weiß, wie es dir geht. Du denkst, Bitcoin braucht jeden Tag Stunden am Handy. Mir ging es genauso. Nur lagen meine teuersten Verluste ganz woanders:\n\n'
+             '„Kann ich mit wenig Zeit in Krypto einsteigen?“ Diese Frage kommt oft.\n\n'
+             'Ich weiß, wie es dir geht. Du hast wenig Zeit und Angst, etwas zu übersehen. Bei mir lagen die teuersten Verluste ganz woanders:\n\n'
              '– 70.000 $ an eine gefälschte Wallet-App. Geladen hab ich sie, weil sie echt aussah.\n'
              '– 5.000 $ in einen Influencer-Coin. Gekauft, weil ein bekanntes Gesicht ihn zeigte.\n'
              '– Ende 2024 alle meine Bitcoin verkauft, in Panik. Der Kurs fiel, eine Regel hatte ich keine.\n\n'
