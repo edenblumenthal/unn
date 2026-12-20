@@ -11,3 +11,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ | <Format> | <Thema>`. Rotation: 1 Statemen
 - 6 | 24.12.2026 | Visueller Post | Krypto-Bingo: 9 Felder, die ich alle erlebt hab (fast 80.000 $) | Zahlen: Rotation
 - 7 | 25.12.2026 | Frage an die Zielgruppe | Hand aufs Herz: 18 € Kaufkraft je 100 € weg seit 2020 (Destatis), spürst du es beim Ersparten? (Geldentwertung) | Zahlen: Rotation
 - 8 | 26.12.2026 | Schritt-für-Schritt-Anleitung | 4 Schritte vor jeder neuen Wallet-App (70.000 $ an eine gefälschte App, die echt aussah) | Zahlen: Rotation
+- 9 | 27.12.2026 | FAQ beantworten | Kann ich mit wenig Zeit einsteigen? 75.000 $ verloren, an der Zeit lag es nie (gefälschte App, Influencer-Coin, Panikverkauf) | Zahlen: Rotation

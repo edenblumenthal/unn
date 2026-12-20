@@ -148,6 +148,64 @@ POSTS[8] = dict(
              + _CTA8 + '\n\n' + _HT7))
 
 
+
+# Beitrag 9 (Lauf vom 20.12.2026): FAQ beantworten, Kann ich mit wenig Zeit einsteigen?
+_CTA9 = 'Das kostenlose Training findest du im Link in meiner Bio.'
+POSTS[9] = dict(
+    format='FAQ beantworten',
+    thema='Kann ich mit wenig Zeit einsteigen? 75.000 $ verloren, an der Zeit lag es nie (gefälschte App, Influencer-Coin, Panikverkauf)',
+    slides=lambda: [
+        _h('„Kann ich mit wenig Zeit einsteigen?“ Ich hab <em>75.000 $</em> verloren. An der Zeit lag es nie.',
+           sub='Die Frage, die ich mir heute stelle, steht auf Folie 6.', label='HÄUFIGE FRAGE', cue='Wohin die 75.000 $ gingen'),
+        _pr(head='Wohin mein Geld ging', big='75.000 $',
+            big_sub='70.000 $ an eine gefälschte Wallet-App, geladen, weil sie echt aussah. 5.000 $ in einen Influencer-Coin, weil ein bekanntes Gesicht ihn zeigte.',
+            cue='Was beide Käufe gemeinsam hatten'),
+        _pt(1, 'Mir fehlte keine Zeit. Mir fehlte Verständnis.',
+            'Für beide Käufe hatte ich Zeit genug. Ich wusste nur nie, was ich da kaufe. Darum war das Geld weg.',
+            cue='Warum mehr Hinschauen dich kein bisschen schützt'),
+        _pt(2, 'Ein Blick auf den Kurs ersetzt keine Regel.',
+            'Ende 2024 fiel der Kurs. Eine Regel für so einen Tag hatte ich keine. Also hat die Angst entschieden: alle meine Bitcoin verkauft, in Panik.',
+            cue='Wofür du Zeit wirklich brauchst'),
+        _pt(3, 'Zeit brauchst du vor allem einmal: zum Verstehen.',
+            'Was kaufe ich? Wer verdient daran? Wo liegt mein Schlüssel? Diese Fragen hab ich mir Schritt für Schritt selbst beantwortet. Daraus wurde mein einfaches, langfristiges System.',
+            cue='Dein Test in 5 Sekunden'),
+        _pt(4, 'Der 5-Sekunden-Test vor jedem Kauf.',
+            'Kannst du in einem Satz sagen, was du kaufst und wo dein Schlüssel liegt? Ja: weiter. Nein: erst verstehen, dann kaufen.',
+            cue='Dein Merkzettel'),
+        _m(['Mir fehlte nie Zeit, mir fehlte Verständnis', 'Ein Blick auf den Kurs ersetzt keine Regel',
+            'Zeit brauchst du einmal: zum Verstehen', 'Test: Was kaufe ich, wo liegt mein Schlüssel?'],
+           cta='Speichere dir das für deinen ersten Kauf.'),
+        _c(_CTA9)],
+    alt=['FAQ, häufige Frage: Kann ich mit wenig Zeit einsteigen? Ich hab 75.000 Dollar verloren. An der Zeit lag es nie. Die Frage, die ich mir heute stelle, steht auf Folie 6',
+         'Beleg, wohin mein Geld ging: 75.000 Dollar. 70.000 Dollar an eine gefälschte Wallet-App, geladen, weil sie echt aussah. 5.000 Dollar in einen Influencer-Coin, weil ein bekanntes Gesicht ihn zeigte',
+         'Punkt 1: Mir fehlte keine Zeit, mir fehlte Verständnis. Für beide Käufe hatte ich Zeit genug. Ich wusste nur nie, was ich da kaufe',
+         'Punkt 2: Ein Blick auf den Kurs ersetzt keine Regel. Ende 2024 fiel der Kurs, eine Regel für so einen Tag hatte ich keine. Also hat die Angst entschieden, alle meine Bitcoin verkauft, in Panik',
+         'Punkt 3: Zeit brauchst du vor allem einmal, zum Verstehen. Was kaufe ich, wer verdient daran, wo liegt mein Schlüssel. Daraus wurde mein einfaches, langfristiges System',
+         'Punkt 4, der 5-Sekunden-Test vor jedem Kauf: Kannst du in einem Satz sagen, was du kaufst und wo dein Schlüssel liegt? Ja: weiter. Nein: erst verstehen, dann kaufen',
+         'Merkzettel: Mir fehlte nie Zeit, mir fehlte Verständnis; ein Blick auf den Kurs ersetzt keine Regel; Zeit brauchst du einmal, zum Verstehen; Test: Was kaufe ich, wo liegt mein Schlüssel? Speichere dir das für deinen ersten Kauf',
+         _CTA9],
+    caption=('Wenig Zeit hat mich nie Geld gekostet. Wenig Verständnis schon: 75.000 $.\n\n'
+             '„Kann ich mit wenig Zeit in Krypto einsteigen?“ Diese Frage stellen mir viele Anfänger. Meist mit Job, Familie und vollem Kalender.\n\n'
+             'Ich weiß, wie es dir geht. Du denkst, Bitcoin braucht jeden Tag Stunden am Handy. Mir ging es genauso. Nur lagen meine teuersten Verluste ganz woanders:\n\n'
+             '– 70.000 $ an eine gefälschte Wallet-App. Geladen hab ich sie, weil sie echt aussah.\n'
+             '– 5.000 $ in einen Influencer-Coin. Gekauft, weil ein bekanntes Gesicht ihn zeigte.\n'
+             '– Ende 2024 alle meine Bitcoin verkauft, in Panik. Der Kurs fiel, eine Regel hatte ich keine.\n\n'
+             'Für keinen dieser Fehlgriffe fehlte mir Zeit. Mir fehlte Verständnis.\n\n'
+             'Das hab ich herausgefunden:\n'
+             '– Zeit brauchst du vor allem einmal, am Anfang: um zu verstehen, was du kaufst, wer daran verdient und wo dein Schlüssel liegt.\n'
+             '– Ein Blick auf den Kurs ersetzt keine Regel. Häufiger hinschauen macht dich vor Betrug und Panik kein bisschen sicherer.\n'
+             '– Danach läuft mein System einfach und langfristig, Jahr für Jahr gleich.\n\n'
+             'Dein 5-Sekunden-Test vor jedem Kauf:\n'
+             'Kannst du in einem Satz sagen, was du kaufst und wo dein Schlüssel liegt? Ja: weiter. Nein: erst verstehen, dann kaufen.\n\n'
+             'Dein Merkzettel:\n'
+             '– Mir fehlte nie Zeit, mir fehlte Verständnis\n'
+             '– Ein Blick auf den Kurs ersetzt keine Regel\n'
+             '– Zeit brauchst du einmal: zum Verstehen\n'
+             '– Test: Was kaufe ich, wo liegt mein Schlüssel?\n\n'
+             'Wie mein System im Detail aussieht und welche drei Fehlgriffe Anfänger am meisten kosten, zeige ich im Training.\n\n'
+             'Keine Coin-Empfehlung, keine Anbieter-Empfehlung, keine Kursprognose. Für jeden Krypto-Anfänger, der Bitcoin kaufen, eine Wallet nutzen und sich vor Betrug schützen will.\n\n'
+             + _CTA9 + '\n\n' + _HT7))
+
 def render(n):
     p = POSTS[n]
     for k in ('thema', 'caption'):
