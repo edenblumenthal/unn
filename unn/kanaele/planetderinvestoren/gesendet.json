@@ -763,5 +763,10 @@
     "file": "pdi-20261220T141032Z-bitcoin-jahresminus-47-prozent.json",
     "message_id": 3962,
     "sent_at": "2026-12-20T14:12:12.377858+00:00"
+  },
+  "2026-12-20-bitcoin-quanten-anteil-unter-30": {
+    "file": "pdi-20261220T150528Z-bitcoin-quanten-anteil-unter-30.json",
+    "message_id": 3963,
+    "sent_at": "2026-12-20T15:09:13.804523+00:00"
   }
 }
