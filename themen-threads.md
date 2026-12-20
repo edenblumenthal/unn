@@ -20,3 +20,5 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 14 | 25.12.2026 18:41 | FAQ | Wie viel Geld zum Start |  | Einstieg | These | Zahlen: Rotation
 - 15 | 26.12.2026 09:52 | Chat-Bild | Netzwerkgebühr beim Fake-Trader auf Instagram | facebook/f-5.png | Betrug | Story | Zahlen: Rotation
 - 16 | 26.12.2026 19:07 | Erfolgsgeschichte | Cloud-Mining mit festen Renditen |  | Betrug | Story | Zahlen: Rotation
+- 17 | 27.12.2026 10:12 | Statement | Verdoppeln gegen Einsendung mit falschen Promis |  | Betrug | These | Zahlen: Stellschraube merkmal=Frage im Text
+- 18 | 27.12.2026 19:16 | Frage an die Zielgruppe | Wo liegen deine 12 Wörter |  | Sicherheit | Frage | Zahlen: Rotation

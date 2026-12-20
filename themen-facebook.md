@@ -12,3 +12,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 6 | 24.12.2026 19:46 | Nischenmythos | „Bitcoin ist zu teuer“, Satoshi als kleinste Einheit |  | ja
 - 7 | 25.12.2026 19:31 | FAQ | „Ich versteh fast nichts, bin ich richtig?“ (Cloud-Mining-Episode) |  | ja
 - 8 | 26.12.2026 19:38 | Fall aus der Community | Peter: 83.000 € auf dem Handelskonto, 5 € ausgezahlt |  | ja
+- 9 | 27.12.2026 19:44 | Geschichte | Fake-Admin mit meinem Namen in der Telegram-Gruppe |  | nein

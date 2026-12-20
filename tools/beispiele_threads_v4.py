@@ -93,6 +93,14 @@ RESERVE = [
          text='4.000 bis 5.000 $ in Cloud-Mining. Versprochen war eine feste Rendite.\n\nWoher sie kommen sollte, hab ich nie gefragt.\n\nFeste Renditen passen zu Krypto wie Garantien zum Wetter.\n\nWie hoch war das beste Angebot, das man dir je gemacht hat?'),
     dict(thema='Cloud-Mining mit festen Renditen', feld='Betrug', var='These', frei_ab='2027-01-09', verwendet=None,
          text='Feste Renditen in Krypto sind ein Verkaufsargument, kein Ertrag.\n\nIch hab 4.000 bis 5.000 $ in ein Cloud-Mining mit fester Rendite gesteckt. Gefragt hab ich nur nach der Zahl.\n\nWer die Rendite festlegt, legt auch den Verlust fest.\n\nWürdest du auf eine feste Monatsrendite vertrauen?'),
+    dict(thema='Verdoppeln gegen Einsendung mit falschen Promis', feld='Betrug', var='Fall', frei_ab='2027-01-10', verwendet=None,
+         text='Coins einschicken, doppelt zurück. So beschreiben EU-Aufseher eine eigene Masche.\n\nEBA, EIOPA und ESMA warnen in ihrem Merkblatt vor Werbegeschenken, die eingeschickte Krypto verdoppeln sollen. Oft mit falschen Promis.\n\nWer verdoppeln will, will nur deine erste Hälfte.\n\nWem in deiner Familie würdest du das zuerst zeigen?'),
+    dict(thema='Verdoppeln gegen Einsendung mit falschen Promis', feld='Betrug', var='Story', frei_ab='2027-01-10', verwendet=None,
+         text='Ein bekanntes Gesicht kostete mich Geld. Es war gefälscht.\n\nDer falsche Trader auf Instagram wollte vor der Auszahlung eine Gebühr. Ich zahlte zwei-, dreimal. Gekommen ist nichts.\n\nEin berühmter Name ersetzt keine Prüfung.\n\nHättest du einem bekannten Gesicht schneller vertraut?'),
+    dict(thema='Wo liegen deine 12 Wörter', feld='Sicherheit', var='Fall', frei_ab='2027-01-10', verwendet=None,
+         text='12 Wörter unter einem Video. Zwei Wallets standen mir offen.\n\nIch hab mich eingeloggt. Fünfstellig USDT, sichtbar für jeden mit den Wörtern.\n\nWer die 12 Wörter kennt, braucht kein Passwort mehr.\n\nWo hast du deine 12 Wörter aufgeschrieben?'),
+    dict(thema='Wo liegen deine 12 Wörter', feld='Sicherheit', var='These', frei_ab='2027-01-10', verwendet=None,
+         text='Deine 12 Wörter gehören auf kein Display.\n\nIch hab zwei fremde Wallets geöffnet, nur mit Wörtern aus Kommentaren. Mehr brauchte es dafür nie.\n\nWas fotografiert ist, kann jemand anderes lesen.\n\nWürdest du deine 12 Wörter je in eine Notiz-App tippen?'),
 ]
 
 if __name__ == '__main__':
