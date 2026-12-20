@@ -743,5 +743,10 @@
     "file": "pdi-20261219T230607Z-canton-post-quanten-signaturen.json",
     "message_id": 3956,
     "sent_at": "2026-12-19T23:08:24.324830+00:00"
+  },
+  "2026-12-20-bitcoin-etf-abflussserie-endet": {
+    "file": "pdi-20261220T000603Z-bitcoin-etf-abflussserie-endet.json",
+    "message_id": 3957,
+    "sent_at": "2026-12-20T00:09:23.417588+00:00"
   }
 }
