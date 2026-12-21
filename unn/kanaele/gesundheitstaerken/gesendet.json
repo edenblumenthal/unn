@@ -203,5 +203,10 @@
     "file": "gs-20261220T203000Z-alltag-studenten-erholsamer-schlaf.json",
     "message_id": 8679,
     "sent_at": "2026-12-20T20:27:56.467736+00:00"
+  },
+  "2026-12-21-studie-hla-gene-hundertjaehrige": {
+    "file": "gs-20261221T063046Z-studie-hla-gene-hundertjaehrige.json",
+    "message_id": 8684,
+    "sent_at": "2026-12-21T06:32:34.357680+00:00"
   }
 }
