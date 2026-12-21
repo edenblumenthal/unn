@@ -133,5 +133,10 @@
     "file": "ssc-20261220T191048Z-recht-notwehr-oesterreich.json",
     "message_id": 53,
     "sent_at": "2026-12-20T19:14:21.890431+00:00"
+  },
+  "2026-12-21-lage-lesen-bauchgefuehl": {
+    "file": "ssc-20261221T071038Z-lage-lesen-bauchgefuehl.json",
+    "message_id": 54,
+    "sent_at": "2026-12-21T07:13:49.573690+00:00"
   }
 }
