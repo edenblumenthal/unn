@@ -793,5 +793,10 @@
     "file": "pdi-20261221T000643Z-us-futures-weihnachtswoche.json",
     "message_id": 3969,
     "sent_at": "2026-12-21T00:07:56.640368+00:00"
+  },
+  "2026-12-21-openai-chipkredite-3-jahre": {
+    "file": "pdi-20261221T010552Z-openai-chipkredite-3-jahre.json",
+    "message_id": 3970,
+    "sent_at": "2026-12-21T01:09:21.272068+00:00"
   }
 }
