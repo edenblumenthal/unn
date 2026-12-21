@@ -813,5 +813,10 @@
     "file": "pdi-20261221T040712Z-bitcoin-wochenschluss-minus.json",
     "message_id": 3973,
     "sent_at": "2026-12-21T04:07:05.607761+00:00"
+  },
+  "2026-12-21-rwa-sektor-minus-10-prozent": {
+    "file": "pdi-20261221T050534Z-rwa-sektor-minus-10-prozent.json",
+    "message_id": 3974,
+    "sent_at": "2026-12-21T05:07:38.383221+00:00"
   }
 }

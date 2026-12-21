@@ -1,1 +1,1 @@
-2026-12-21T04:07:05.607761+00:00 | 2026-12-21-bitcoin-wochenschluss-minus | message_id=3973
+2026-12-21T05:07:38.383221+00:00 | 2026-12-21-rwa-sektor-minus-10-prozent | message_id=3974
