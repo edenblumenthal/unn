@@ -818,5 +818,10 @@
     "file": "pdi-20261221T050534Z-rwa-sektor-minus-10-prozent.json",
     "message_id": 3974,
     "sent_at": "2026-12-21T05:07:38.383221+00:00"
+  },
+  "2026-12-21-openai-eim1-agenten-gestoppt": {
+    "file": "pdi-20261221T061040Z-openai-eim1-agenten-gestoppt.json",
+    "message_id": 3975,
+    "sent_at": "2026-12-21T06:12:16.896434+00:00"
   }
 }

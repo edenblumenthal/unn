@@ -1,1 +1,1 @@
-2026-12-21T05:07:38.383221+00:00 | 2026-12-21-rwa-sektor-minus-10-prozent | message_id=3974
+2026-12-21T06:12:16.896434+00:00 | 2026-12-21-openai-eim1-agenten-gestoppt | message_id=3975
