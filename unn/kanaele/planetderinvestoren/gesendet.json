@@ -828,5 +828,10 @@
     "file": "pdi-20261221T061041Z-softbank-plus-8-8-prozent.json",
     "message_id": 3976,
     "sent_at": "2026-12-21T06:16:21.660292+00:00"
+  },
+  "2026-12-21-bitcoin-unter-46000": {
+    "file": "pdi-20261221T070526Z-bitcoin-unter-46000.json",
+    "message_id": 3977,
+    "sent_at": "2026-12-21T07:09:38.667306+00:00"
   }
 }
