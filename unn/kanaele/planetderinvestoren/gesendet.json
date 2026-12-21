@@ -803,5 +803,10 @@
     "file": "pdi-20261221T020515Z-nikkei-plus-1-5-fed-hike-odds.json",
     "message_id": 3971,
     "sent_at": "2026-12-21T02:05:55.655785+00:00"
+  },
+  "2026-12-21-china-lpr-19-monate-unveraendert": {
+    "file": "pdi-20261221T030529Z-china-lpr-19-monate-unveraendert.json",
+    "message_id": 3972,
+    "sent_at": "2026-12-21T03:06:31.227096+00:00"
   }
 }
