@@ -1,1 +1,1 @@
-2026-12-21T03:06:31.227096+00:00 | 2026-12-21-china-lpr-19-monate-unveraendert | message_id=3972
+2026-12-21T04:07:05.607761+00:00 | 2026-12-21-bitcoin-wochenschluss-minus | message_id=3973
