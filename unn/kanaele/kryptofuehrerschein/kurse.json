@@ -1,40 +1,40 @@
 {
-  "datum": "2026-12-21",
-  "stand_utc": "2026-12-21T06:32:33Z",
-  "stand_de": "07:32",
+  "datum": "2026-12-22",
+  "stand_utc": "2026-12-22T06:31:51Z",
+  "stand_de": "07:31",
   "quelle": "CoinGecko",
   "coins": [
     {
       "name": "Bitcoin",
-      "preis": 45947.0,
-      "change_24h": -1.4970546404298477
+      "preis": 44906.0,
+      "change_24h": -2.296051825928
     },
     {
       "name": "Ethereum",
-      "preis": 1520.05,
-      "change_24h": -2.086999106254777
+      "preis": 1463.22,
+      "change_24h": -3.78242895961693
     },
     {
       "name": "Solana",
-      "preis": 59.35,
-      "change_24h": -0.25224902882496486
+      "preis": 56.94,
+      "change_24h": -4.137655144281073
     },
     {
       "name": "XRP",
-      "preis": 0.770784,
-      "change_24h": -1.5843903069606047
+      "preis": 0.742303,
+      "change_24h": -3.7647827342516695
     }
   ],
-  "volumen_usd": 44721022654.35443,
-  "volumen_mrd_usd": 44.7,
+  "volumen_usd": 56976186753.12154,
+  "volumen_mrd_usd": 57.0,
   "fng": {
-    "wert": 14,
-    "gestern": 13,
+    "wert": 12,
+    "gestern": 14,
     "quelle": "alternative.me"
   },
   "btc_technik": {
-    "rsi_14_tage": 36.4,
-    "aenderung_7_tage": -2.4,
+    "rsi_14_tage": 33.7,
+    "aenderung_7_tage": -1.6,
     "quelle": "Tagesschluss USD"
   }
 }
