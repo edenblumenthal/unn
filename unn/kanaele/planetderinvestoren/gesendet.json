@@ -873,5 +873,10 @@
     "file": "pdi-20261223T150557Z-usps-cyberangriff.json",
     "message_id": 3990,
     "sent_at": "2026-12-23T15:09:36.289819+00:00"
+  },
+  "2026-12-23-kern-pce-november": {
+    "file": "pdi-20261223T160541Z-kern-pce-november.json",
+    "message_id": 3991,
+    "sent_at": "2026-12-23T16:06:48.828491+00:00"
   }
 }
