@@ -888,5 +888,10 @@
     "file": "pdi-20261223T180615Z-altria-jt-finales-angebot-imperial.json",
     "message_id": 3994,
     "sent_at": "2026-12-23T18:09:20.964156+00:00"
+  },
+  "2026-12-23-huang-kein-nachfolger": {
+    "file": "pdi-20261223T180617Z-huang-kein-nachfolger.json",
+    "message_id": 3995,
+    "sent_at": "2026-12-23T18:13:29.173840+00:00"
   }
 }
