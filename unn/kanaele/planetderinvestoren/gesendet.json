@@ -863,5 +863,10 @@
     "file": "pdi-20261223T120556Z-nvidia-chips-iran-drohnen.json",
     "message_id": 3987,
     "sent_at": "2026-12-23T12:06:45.091221+00:00"
+  },
+  "2026-12-23-oelpreis-trump-iran": {
+    "file": "pdi-20261223T130606Z-oelpreis-trump-iran.json",
+    "message_id": 3988,
+    "sent_at": "2026-12-23T13:07:26.430223+00:00"
   }
 }
