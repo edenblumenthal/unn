@@ -951,5 +951,10 @@
     "file": "unn-20261223T205412Z.json",
     "message_id": 30909,
     "sent_at": "2026-12-23T21:02:24.834526+00:00"
+  },
+  "2026-12-23-feiertags-waffenruhe-in-kraft": {
+    "file": "unn-20261223T215258Z.json",
+    "message_id": 30910,
+    "sent_at": "2026-12-23T21:55:15.820075+00:00"
   }
 }
