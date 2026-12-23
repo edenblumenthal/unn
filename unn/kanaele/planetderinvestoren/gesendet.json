@@ -848,5 +848,10 @@
     "file": "pdi-20261223T080510Z-trump-chip-exportgesetz.json",
     "message_id": 3983,
     "sent_at": "2026-12-23T08:07:49.665844+00:00"
+  },
+  "2026-12-23-nikkei-chip-export": {
+    "file": "pdi-20261223T090555Z-nikkei-chip-export.json",
+    "message_id": 3985,
+    "sent_at": "2026-12-23T09:08:48.343084+00:00"
   }
 }
