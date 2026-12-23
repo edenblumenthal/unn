@@ -12,3 +12,6 @@ Format der Zeilen: `- N | TT.MM.JJJJ | <Format> | <Thema>`. Rotation: 1 Statemen
 - 7 | 25.12.2026 | Frage an die Zielgruppe | Hand aufs Herz: 18 € Kaufkraft je 100 € weg seit 2020 (Destatis), spürst du es beim Ersparten? (Geldentwertung) | Zahlen: Rotation
 - 8 | 26.12.2026 | Schritt-für-Schritt-Anleitung | 4 Schritte vor jeder neuen Wallet-App (70.000 $ an eine gefälschte App, die echt aussah) | Zahlen: Rotation
 - 9 | 27.12.2026 | FAQ beantworten | Kann ich mit wenig Zeit einsteigen? 75.000 $ verloren, an der Zeit lag es nie (gefälschte App, Influencer-Coin, Panikverkauf) | Zahlen: Rotation
+- 10 | 28.12.2026 | Aufzählung | Thomas: 4 Retter-Mails nach 40.000 $ Verlust, keine echt (Recovery-Betrug, BaFin-Warnung) | Zahlen: Rotation
+- 11 | 29.12.2026 | Statement-Karussell | Dein erster Bitcoin-Kauf sollte lächerlich klein sein (5.000 $ Influencer-Coin, wie viel Geld zum Start) | Zahlen: Rotation
+- 12 | 30.12.2026 | Gegenüberstellung | Was eine Hardware-Wallet schützt – was nur du schützt (Anrufer wollte die 12 Wörter) | Zahlen: Rotation

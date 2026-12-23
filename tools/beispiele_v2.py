@@ -206,6 +206,169 @@ POSTS[9] = dict(
              'Keine Coin-Empfehlung, keine Anbieter-Empfehlung, keine Kursprognose. Für jeden Krypto-Anfänger, der Bitcoin kaufen, eine Wallet nutzen und sich vor Betrug schützen will.\n\n'
              + _CTA9 + '\n\n' + _HT7))
 
+
+# Beiträge 10 bis 12 (Lauf vom 23.12.2026): Aufzählung, Statement-Karussell, Gegenüberstellung
+from gen import s_mail as _ml, s_vs as _vs
+
+_CTA10 = 'Speichere dir das, bevor die nächste Retter-Mail kommt.'
+POSTS[10] = dict(
+    format='Aufzählung',
+    thema='Thomas: 4 Retter-Mails nach 40.000 $ Verlust, keine echt (Recovery-Betrug, BaFin-Warnung)',
+    slides=lambda: [
+        _h('Vier Mails nach <em>40.000 $</em> Verlust. Jede bot Hilfe. Keine war echt.',
+           sub='Thomas (Name geändert) leitet mir jede weiter und fragt: echt? Hier sind alle vier.',
+           cue='Erst der Verlust dahinter'),
+        _pr(big='40.000 $', big_sub='verlor Thomas nach eigener Aussage beim Online-Trading. Seitdem schreiben ihm die Retter.',
+            cue='Mail 1 beruft sich auf eine Aufsicht'),
+        _ml('Angebliche Londoner Kanzlei', '„Im Auftrag der britischen Finanzaufsicht“',
+            'Will das verlorene Geld zurückholen. Zahlung nur bei Erfolg.', tag='Mail 1', label='SINNGEMÄSS WIEDERGEGEBEN',
+            note='Laut BaFin kontaktiert die britische Aufsicht FCA keine Verbraucher in Deutschland. (Quelle: BaFin, 28.10.2022)',
+            cue='Mail 2 nennt sich BaFin'),
+        _ml('„BaFin Team“', 'Mit Link zur echten BaFin-Seite',
+            'Schreibt, die BaFin sei ein „legitimes und seriöses Unternehmen“.', tag='Mail 2', label='SINNGEMÄSS WIEDERGEGEBEN',
+            note='Die BaFin ist eine Behörde. Verlorenes Geld zurückholen ist laut BaFin keine ihrer Aufgaben. (Quelle: BaFin, 04.05.2026)',
+            cue='Mail 3 will deine Stromrechnung'),
+        _ml('„Blockchain Support“', '2,08 BTC angeblich ausgesetzt',
+            'Für die Freigabe verlangt er Ausweis und Stromrechnung.', tag='Mail 3', label='SINNGEMÄSS WIEDERGEGEBEN',
+            note='Bitcoin gehört keiner Firma. Einen Support, der Coins freigibt, gibt es dort nie.',
+            cue='Mail 4 sieht am echtesten aus'),
+        _ml('„Coinbase Wallet“', 'Von einer fremden Adresse',
+            'Ein bekannter Name im Absender. Die Mailadresse dahinter gehört einem Fremden.', tag='Mail 4', label='SINNGEMÄSS WIEDERGEGEBEN',
+            note='Den Namen im Absender kann jeder frei eintippen. Es zählt die Adresse dahinter.',
+            cue='Dein Merkzettel'),
+        _m(['Die BaFin schreibt dich nie von selbst an', 'Ein echter Link macht keine Mail echt',
+            'Ausweis und Stromrechnung bleiben bei dir', 'Es zählt die Adresse, nie der Name im Absender',
+            'Test: Will die Mail zuerst etwas von dir? Dann löschen.']),
+        _c(_CTA10)],
+    alt=['Aufzählung: Vier Mails nach 40.000 Dollar Verlust. Jede bot Hilfe, keine war echt. Thomas, Name geändert, leitet mir jede weiter und fragt: echt? Hier sind alle vier',
+         'Beleg: 40.000 Dollar verlor Thomas nach eigener Aussage beim Online-Trading. Seitdem schreiben ihm die Retter',
+         'Mail 1, sinngemäß wiedergegeben: eine angebliche Londoner Kanzlei, im Auftrag der britischen Finanzaufsicht. Will das verlorene Geld zurückholen, Zahlung nur bei Erfolg. Laut BaFin kontaktiert die britische Aufsicht FCA keine Verbraucher in Deutschland. Quelle: BaFin, 28.10.2022',
+         'Mail 2, sinngemäß wiedergegeben: ein BaFin Team mit Link zur echten BaFin-Seite schreibt, die BaFin sei ein legitimes und seriöses Unternehmen. Die BaFin ist eine Behörde, verlorenes Geld zurückholen ist laut BaFin keine ihrer Aufgaben. Quelle: BaFin, 04.05.2026',
+         'Mail 3, sinngemäß wiedergegeben: ein Blockchain Support meldet 2,08 BTC als ausgesetzt und verlangt für die Freigabe Ausweis und Stromrechnung. Bitcoin gehört keiner Firma, einen Support, der Coins freigibt, gibt es dort nie',
+         'Mail 4, sinngemäß wiedergegeben: eine Coinbase Wallet von einer fremden Adresse. Ein bekannter Name im Absender, die Mailadresse dahinter gehört einem Fremden. Den Namen im Absender kann jeder frei eintippen, es zählt die Adresse dahinter',
+         'Merkzettel: Die BaFin schreibt dich nie von selbst an; ein echter Link macht keine Mail echt; Ausweis und Stromrechnung bleiben bei dir; es zählt die Adresse, nie der Name im Absender; Test: Will die Mail zuerst etwas von dir? Dann löschen',
+         _CTA10],
+    caption=('Erst ist das Geld weg. Dann schreibt dir jemand, der es zurückholen will.\n\n'
+             'Thomas (Name geändert, anonym und mit Zustimmung) hat beim Online-Trading nach eigener Aussage rund 40.000 $ verloren. '
+             'Seitdem kommen Mails. Jede leitet er an mich weiter und fragt: echt?\n\n'
+             'Die vier Absender, sinngemäß wiedergegeben:\n\n'
+             '1. Eine angebliche Londoner Kanzlei, „im Auftrag der britischen Finanzaufsicht“\n'
+             '– Will das Geld zurückholen. Zahlung nur bei Erfolg.\n'
+             '– Laut BaFin kontaktiert die britische Aufsicht FCA keine Verbraucher in Deutschland (Quelle: BaFin, Warnung vom 28.10.2022).\n\n'
+             '2. Ein „BaFin Team“\n'
+             '– Schreibt, die BaFin sei ein „legitimes und seriöses Unternehmen“, und verlinkt die echte BaFin-Seite.\n'
+             '– Die BaFin ist eine Behörde. Verlorenes Geld zurückholen gehört laut BaFin zu keiner ihrer Aufgaben. '
+             'Sie beauftragt dafür keine Dritten und schreibt von sich aus niemanden an (Quelle: BaFin, Verbrauchermitteilung vom 04.05.2026).\n\n'
+             '3. Ein „Blockchain Support“\n'
+             '– Meldet 2,08 BTC als ausgesetzt und will Ausweis und Stromrechnung.\n'
+             '– Bitcoin gehört keiner Firma. Einen Support, der Coins freigibt, gibt es dort nie.\n\n'
+             '4. Eine „Coinbase Wallet“\n'
+             '– Bekannter Name im Absender, geschickt von einer fremden Adresse.\n'
+             '– Den Namen im Absender kann jeder frei eintippen. Es zählt die Adresse dahinter.\n\n'
+             'Ich kenne das Gefühl nach einem Verlust. Du greifst nach jeder Hand, die sich anbietet. '
+             'Ich hab nach meinen Verlusten lange bei anderen nach Bestätigung gesucht. Genau dort warten die Retter.\n\n'
+             'Dein Merkzettel:\n'
+             '– Die BaFin schreibt dich nie von selbst an\n'
+             '– Ein echter Link macht keine Mail echt\n'
+             '– Ausweis und Stromrechnung bleiben bei dir\n'
+             '– Es zählt die Adresse, nie der Name im Absender\n'
+             '– Test: Will die Mail zuerst etwas von dir? Dann löschen.\n\n'
+             'Keine Anbieter-Empfehlung. Für jeden Krypto-Anfänger, der nach einem Betrug Hilfe sucht, eine Wallet hat oder an einer Börse Bitcoin kauft.\n\n'
+             'Hast du nach einem Verlust schon so eine Mail bekommen? Schreib Ja oder Nein in die Kommentare.\n\n'
+             + _CTA10 + '\n\n' + _HT7))
+
+_CTA11 = 'Schick das jemandem, der gerade seinen ersten Bitcoin kaufen will.'
+_SRC11a = 'Blockstream Glossar, Eintrag „Sats“'
+_SRC11b = 'Verbraucherzentrale, Kryptoanlagen: Was sind die Risiken?, Stand 06.08.2026'
+POSTS[11] = dict(
+    format='Statement-Karussell',
+    thema='Dein erster Bitcoin-Kauf sollte lächerlich klein sein (5.000 $ Influencer-Coin, wie viel Geld zum Start)',
+    slides=lambda: [
+        _h('Dein erster Bitcoin-Kauf sollte <em>lächerlich klein</em> sein.',
+           sub='Klingt nach Zeitverschwendung. Mein Influencer-Coin sieht das anders.', cue='Was er mich gekostet hat'),
+        _pr(big='5.000 $', big_sub='steckte ich in einen Influencer-Coin, weil ein bekanntes Gesicht ihn zeigte. Mit 50 € hätte mich derselbe Fehlgriff 50 € gekostet.',
+            cue='Warum klein am Anfang zählt'),
+        _pt(1, 'Am Anfang weißt du am wenigsten.',
+            'Darum ist dort jeder Fehlgriff am wahrscheinlichsten. Bei mir kamen Influencer-Coin, Memecoin und Cloud-Mining, bevor ich verstand, was ich kaufe.',
+            cue='Der Einwand, den ich am häufigsten höre'),
+        _pt(2, '„Ein Bitcoin ist mir zu teuer.“',
+            'Du musst keinen ganzen kaufen. Ein Bitcoin teilt sich in 100 Millionen Stücke. Das kleinste heißt Satoshi.',
+            source=_SRC11a, cue='Was ein kleiner Betrag dir schenkt'),
+        _pt(3, 'Ein kleiner Betrag kauft dir Übung.',
+            'Den ersten Kauf, die erste Wallet, die erste Überweisung machst du mit Geld, dessen Verlust du verschmerzt. Ein Fehlgriff kostet dann Kleingeld statt Erspartes.',
+            cue='Und jetzt die milde Seite'),
+        _pt(4, 'Klein bleibt es nur am Anfang.',
+            'Verstehst du, was du kaufst und wo dein Schlüssel liegt, darf der Betrag wachsen. Wie viel, entscheidest du. Auch ein Totalverlust ist bei Krypto denkbar.',
+            source=_SRC11b, cue='Dein Merkzettel'),
+        _m(['Erster Kauf: so klein, dass ein Fehlgriff kaum wehtut', 'Ein Bitcoin teilt sich in 100 Millionen Stücke',
+            'Erst verstehen, dann den Betrag erhöhen', 'Nur Geld, dessen Verlust du verschmerzt']),
+        _c(_CTA11)],
+    alt=['Statement: Dein erster Bitcoin-Kauf sollte lächerlich klein sein. Klingt nach Zeitverschwendung, mein Influencer-Coin sieht das anders',
+         'Beleg: 5.000 Dollar steckte ich in einen Influencer-Coin, weil ein bekanntes Gesicht ihn zeigte. Mit 50 Euro hätte mich derselbe Fehlgriff 50 Euro gekostet',
+         'Punkt 1: Am Anfang weißt du am wenigsten, darum ist dort jeder Fehlgriff am wahrscheinlichsten. Bei mir kamen Influencer-Coin, Memecoin und Cloud-Mining, bevor ich verstand, was ich kaufe',
+         'Punkt 2: Ein Bitcoin ist mir zu teuer. Du musst keinen ganzen kaufen, ein Bitcoin teilt sich in 100 Millionen Stücke, das kleinste heißt Satoshi. Quelle: Blockstream Glossar',
+         'Punkt 3: Ein kleiner Betrag kauft dir Übung. Den ersten Kauf, die erste Wallet, die erste Überweisung machst du mit Geld, dessen Verlust du verschmerzt',
+         'Punkt 4: Klein bleibt es nur am Anfang. Verstehst du, was du kaufst und wo dein Schlüssel liegt, darf der Betrag wachsen. Auch ein Totalverlust ist bei Krypto denkbar. Quelle: Verbraucherzentrale',
+         'Merkzettel: erster Kauf so klein, dass ein Fehlgriff kaum wehtut; ein Bitcoin teilt sich in 100 Millionen Stücke; erst verstehen, dann den Betrag erhöhen; nur Geld, dessen Verlust du verschmerzt',
+         _CTA11],
+    caption=('„Mit 50 € lohnt sich Bitcoin kaum.“ Für deinen ersten Kauf ist genau das der Punkt.\n\n'
+             'Meine These: Dein erster Bitcoin-Kauf sollte lächerlich klein sein.\n\n'
+             'Warum ich so denke:\n'
+             '– 5.000 $ hab ich in einen Influencer-Coin gesteckt, weil ein bekanntes Gesicht ihn zeigte. Das Geld war weg. Mit 50 € hätte mich derselbe Fehlgriff 50 € gekostet.\n'
+             '– Am Anfang weißt du am wenigsten. Bei mir kamen Influencer-Coin, Memecoin und Cloud-Mining, bevor ich verstand, was ich kaufe.\n'
+             '– „Ein Bitcoin ist mir zu teuer“ zählt dabei kaum. Ein Bitcoin teilt sich in 100 Millionen Stücke, das kleinste heißt Satoshi (Quelle: Blockstream Glossar, Eintrag „Sats“).\n'
+             '– Ein kleiner Betrag kauft dir Übung: den ersten Kauf, die erste Wallet, die erste Überweisung. Ein Fehlgriff kostet dann Kleingeld statt Erspartes.\n\n'
+             'Die milde Seite: Klein bleibt es nur am Anfang. Verstehst du, was du kaufst und wo dein Schlüssel liegt, darf der Betrag wachsen. '
+             'Wie viel, entscheidest du. Auch ein Totalverlust ist bei Krypto denkbar (Quelle: Verbraucherzentrale, „Kryptoanlagen: Was sind die Risiken?“, Stand 06.08.2026).\n\n'
+             'Dein Merkzettel:\n'
+             '– Erster Kauf: so klein, dass ein Fehlgriff kaum wehtut\n'
+             '– Ein Bitcoin teilt sich in 100 Millionen Stücke\n'
+             '– Erst verstehen, dann den Betrag erhöhen\n'
+             '– Nur Geld, dessen Verlust du verschmerzt\n\n'
+             'Keine Kursprognose, keine Coin-Empfehlung, keine Anbieter-Empfehlung. Für jeden Krypto-Anfänger, der Bitcoin kaufen will und Angst vor dem ersten Fehlgriff hat.\n\n'
+             'Mit welchem Betrag in Euro hast du angefangen oder würdest du anfangen? Schreib die Zahl in die Kommentare.\n\n'
+             + _CTA11 + '\n\n' + _HT7))
+
+_CTA12 = 'Speichere dir das, bevor du deine Hardware-Wallet einrichtest.'
+_SRC12 = 'BTC-ECHO, 16.08.2024: Das BSI rät zu Hardware-Wallets'
+
+
+def _vs_mit_quelle(*a, source='', **k):
+    s = _vs(*a, **k)
+    s['inner'] = s['inner'][:-len('</div>')] + '<div class="src chk">Quelle: %s</div></div>' % _esc(source)
+    return s
+
+
+_L12 = ['Deine Schlüssel bleiben auf dem Gerät, offline.', 'Schadsoftware auf Handy oder Rechner kommt kaum an sie ran.',
+        'Jede Überweisung bestätigst du am Gerät.']
+_R12 = ['Deine 12 Wörter. Wer sie kennt, braucht dein Gerät nie.', 'Die Adresse, an die du sendest. Vergleich sie am Gerät.',
+        'Woher das Gerät kommt. Kauf es neu beim Hersteller.']
+POSTS[12] = dict(
+    format='Gegenüberstellung',
+    thema='Was eine Hardware-Wallet schützt – was nur du schützt (Anrufer wollte die 12 Wörter)',
+    slides=lambda: [_vs_mit_quelle('Schützt deine Hardware-Wallet', _L12, 'Schützt nur du', _R12,
+                                   title='Ein Anrufer wollte meine <em>12 Wörter</em>. Keine Hardware-Wallet hätte ihn gestoppt.',
+                                   cta=_CTA12, label='SICHERHEIT', source=_SRC12)],
+    alt=['Gegenüberstellung: Ein Anrufer wollte meine 12 Wörter, keine Hardware-Wallet hätte ihn gestoppt. Schützt deine Hardware-Wallet: '
+         + '; '.join(_L12) + ' Schützt nur du: ' + '; '.join(_R12) + ' ' + _CTA12 + ' Quelle: BTC-ECHO, 16.08.2024, das BSI rät zu Hardware-Wallets.'],
+    caption=('Er wollte meine Seed-Phrase zum „Synchronisieren“. Ich gab ihm zwölf ausgedachte Wörter.\n\n'
+             'Das war in der Community eines Mining-Anbieters. Der Anrufer klang hilfsbereit. Als die Wörter nie funktionierten, rastete er aus.\n\n'
+             'Eine Hardware-Wallet ist eine gute Sache. Auch das BSI rät zu Hardware-Wallets (Quelle: BTC-ECHO, 16.08.2024). '
+             'Den Anrufer hätte sie trotzdem nie gestoppt. Wer deine 12 Wörter kennt, braucht dein Gerät nie.\n\n'
+             'Das schützt deine Hardware-Wallet:\n'
+             '– Deine Schlüssel bleiben auf dem Gerät, offline.\n'
+             '– Schadsoftware auf Handy oder Rechner kommt kaum an sie ran.\n'
+             '– Jede Überweisung bestätigst du am Gerät.\n\n'
+             'Das schützt nur du:\n'
+             '– Deine 12 Wörter. Sie öffnen deine Wallet auch ohne das Gerät.\n'
+             '– Die Adresse, an die du sendest. Vergleich sie am Gerät, bevor du bestätigst.\n'
+             '– Woher das Gerät kommt. Kauf es neu beim Hersteller.\n\n'
+             'Das Gerät schützt deine Schlüssel. Deine Seed-Phrase schützt nur du.\n\n'
+             'Keine Anbieter-Empfehlung, keine Coin-Empfehlung. Für jeden Krypto-Anfänger, der Bitcoin von der Börse in eine eigene Wallet holen will.\n\n'
+             'Hast du deine 12 Wörter schon einmal in ein Handy eingetippt oder fotografiert? Schreib Ja oder Nein in die Kommentare.\n\n'
+             + _CTA12 + '\n\n' + _HT7))
+
+
 def render(n):
     p = POSTS[n]
     for k in ('thema', 'caption'):
