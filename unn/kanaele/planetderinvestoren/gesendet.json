@@ -858,5 +858,10 @@
     "file": "pdi-20261223T110526Z-cloudsek-hack.json",
     "message_id": 3986,
     "sent_at": "2026-12-23T11:06:03.108486+00:00"
+  },
+  "2026-12-23-nvidia-chips-iran-drohnen": {
+    "file": "pdi-20261223T120556Z-nvidia-chips-iran-drohnen.json",
+    "message_id": 3987,
+    "sent_at": "2026-12-23T12:06:45.091221+00:00"
   }
 }
