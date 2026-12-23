@@ -868,5 +868,10 @@
     "file": "pdi-20261223T130606Z-oelpreis-trump-iran.json",
     "message_id": 3988,
     "sent_at": "2026-12-23T13:07:26.430223+00:00"
+  },
+  "2026-12-23-usps-cyberangriff": {
+    "file": "pdi-20261223T150557Z-usps-cyberangriff.json",
+    "message_id": 3990,
+    "sent_at": "2026-12-23T15:09:36.289819+00:00"
   }
 }
