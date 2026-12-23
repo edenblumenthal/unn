@@ -218,5 +218,10 @@
     "file": "gs-20261223T122422Z-alltag-gehen-nach-essen-blutzucker.json",
     "message_id": 8705,
     "sent_at": "2026-12-23T12:27:00.129565+00:00"
+  },
+  "2026-12-23-studie-nachtsauerstoff-organalterung": {
+    "file": "gs-20261223T153025Z-studie-nachtsauerstoff-organalterung.json",
+    "message_id": 8707,
+    "sent_at": "2026-12-23T15:34:10.030896+00:00"
   }
 }
