@@ -208,5 +208,10 @@
     "file": "gs-20261221T063046Z-studie-hla-gene-hundertjaehrige.json",
     "message_id": 8684,
     "sent_at": "2026-12-21T06:32:34.357680+00:00"
+  },
+  "2026-12-23-naturmedizin-fenchel-blaehungen": {
+    "file": "gs-20261223T092400Z-naturmedizin-fenchel-blaehungen.json",
+    "message_id": 8704,
+    "sent_at": "2026-12-23T09:25:00.702095+00:00"
   }
 }
