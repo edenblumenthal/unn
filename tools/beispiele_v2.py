@@ -349,10 +349,9 @@ POSTS[12] = dict(
     slides=lambda: [_vs_mit_quelle('Schützt deine Hardware-Wallet', _L12, 'Schützt nur du', _R12,
                                    title='Ein Anrufer wollte meine <em>12 Wörter</em>. Keine Hardware-Wallet hätte ihn gestoppt.',
                                    cta=_CTA12, label='SICHERHEIT', source=_SRC12)],
-    alt=['Gegenüberstellung: Ein Anrufer wollte meine 12 Wörter, keine Hardware-Wallet hätte ihn gestoppt. Schützt deine Hardware-Wallet: '
-         + '; '.join(_L12) + ' Schützt nur du: ' + '; '.join(_R12) + ' ' + _CTA12 + ' Quelle: BTC-ECHO, 16.08.2024, das BSI rät zu Hardware-Wallets.'],
+    alt=['Gegenüberstellung: Ein Anrufer wollte meine 12 Wörter, keine Hardware-Wallet hätte ihn gestoppt. Schützt deine Hardware-Wallet: Deine Schlüssel bleiben auf dem Gerät, offline; Schadsoftware auf Handy oder Rechner kommt kaum an sie ran; Jede Überweisung bestätigst du am Gerät. Schützt nur du: Deine 12 Wörter, wer sie kennt, braucht dein Gerät nie; Die Adresse, an die du sendest, vergleich sie am Gerät; Woher das Gerät kommt, kauf es neu beim Hersteller. Speichere dir das, bevor du deine Hardware-Wallet einrichtest. Quelle: BTC-ECHO, 16.08.2024, das BSI rät zu Hardware-Wallets.'],
     caption=('Er wollte meine Seed-Phrase zum „Synchronisieren“. Ich gab ihm zwölf ausgedachte Wörter.\n\n'
-             'Das war in der Community eines Mining-Anbieters. Der Anrufer klang hilfsbereit. Als die Wörter nie funktionierten, rastete er aus.\n\n'
+             'Das war am Telefon, in der Community eines Mining-Anbieters. Der Betrüger rastete aus.\n\n'
              'Eine Hardware-Wallet ist eine gute Sache. Auch das BSI rät zu Hardware-Wallets (Quelle: BTC-ECHO, 16.08.2024). '
              'Den Anrufer hätte sie trotzdem nie gestoppt. Wer deine 12 Wörter kennt, braucht dein Gerät nie.\n\n'
              'Das schützt deine Hardware-Wallet:\n'
