@@ -898,5 +898,10 @@
     "file": "pdi-20261223T190520Z-cloudflare-ki-angriffe-3000.json",
     "message_id": 3996,
     "sent_at": "2026-12-23T19:06:43.797965+00:00"
+  },
+  "2026-12-23-weihnachts-optionsverfall": {
+    "file": "pdi-20261223T200602Z-weihnachts-optionsverfall.json",
+    "message_id": 3997,
+    "sent_at": "2026-12-23T20:08:31.743685+00:00"
   }
 }
