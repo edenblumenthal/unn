@@ -878,5 +878,10 @@
     "file": "pdi-20261223T160541Z-kern-pce-november.json",
     "message_id": 3991,
     "sent_at": "2026-12-23T16:06:48.828491+00:00"
+  },
+  "2026-12-23-spacex-nvidia-250-mrd": {
+    "file": "pdi-20261223T171115Z-spacex-nvidia-250-mrd.json",
+    "message_id": 3992,
+    "sent_at": "2026-12-23T17:12:08.306149+00:00"
   }
 }
