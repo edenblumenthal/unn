@@ -903,5 +903,10 @@
     "file": "pdi-20261223T200602Z-weihnachts-optionsverfall.json",
     "message_id": 3997,
     "sent_at": "2026-12-23T20:08:31.743685+00:00"
+  },
+  "2026-12-23-verschluesselung-sechs-monate": {
+    "file": "pdi-20261223T210554Z-verschluesselung-sechs-monate.json",
+    "message_id": 3998,
+    "sent_at": "2026-12-23T21:09:56.848142+00:00"
   }
 }
