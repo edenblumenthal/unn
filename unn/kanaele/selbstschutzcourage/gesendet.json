@@ -138,5 +138,10 @@
     "file": "ssc-20261221T071038Z-lage-lesen-bauchgefuehl.json",
     "message_id": 54,
     "sent_at": "2026-12-21T07:13:49.573690+00:00"
+  },
+  "2026-12-23-lage-lesen-heimweg-dunkelheit": {
+    "file": "ssc-20261223T071041Z-lage-lesen-heimweg-dunkelheit.json",
+    "message_id": 55,
+    "sent_at": "2026-12-23T07:10:59.145925+00:00"
   }
 }
