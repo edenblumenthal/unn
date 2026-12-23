@@ -22,3 +22,7 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 16 | 26.12.2026 19:07 | Erfolgsgeschichte | Cloud-Mining mit festen Renditen |  | Betrug | Story | Zahlen: Rotation
 - 17 | 27.12.2026 10:12 | Statement | Verdoppeln gegen Einsendung mit falschen Promis |  | Betrug | These | Zahlen: Stellschraube merkmal=Frage im Text
 - 18 | 27.12.2026 19:16 | Frage an die Zielgruppe | Wo liegen deine 12 Wörter |  | Sicherheit | Frage | Zahlen: Rotation
+- 19 | 28.12.2026 08:44 | Thread | Falscher Community Support in Krypto-Gruppen (Lena) |  | Betrug | Fall | Zahlen: Stellschraube merkmal=Frage im Text · eigene Antworten 5
+- 20 | 28.12.2026 18:57 | Meme | Zu spät für Bitcoin? | threads/t-20.png | Einstieg | These | Zahlen: Rotation
+- 21 | 29.12.2026 09:23 | Geschichte | Fragen nach dem Entwicklerteam ohne Antwort |  | Betrug | Story | Zahlen: Rotation
+- 22 | 29.12.2026 19:21 | Nischenmythos | Börse gegen eigene Wallet (FTX 2022) |  | Sicherheit | Fall | Zahlen: Rotation

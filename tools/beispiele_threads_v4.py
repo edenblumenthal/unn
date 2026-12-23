@@ -101,6 +101,22 @@ RESERVE = [
          text='12 Wörter unter einem Video. Zwei Wallets standen mir offen.\n\nIch hab mich eingeloggt. Fünfstellig USDT, sichtbar für jeden mit den Wörtern.\n\nWer die 12 Wörter kennt, braucht kein Passwort mehr.\n\nWo hast du deine 12 Wörter aufgeschrieben?'),
     dict(thema='Wo liegen deine 12 Wörter', feld='Sicherheit', var='These', frei_ab='2027-01-10', verwendet=None,
          text='Deine 12 Wörter gehören auf kein Display.\n\nIch hab zwei fremde Wallets geöffnet, nur mit Wörtern aus Kommentaren. Mehr brauchte es dafür nie.\n\nWas fotografiert ist, kann jemand anderes lesen.\n\nWürdest du deine 12 Wörter je in eine Notiz-App tippen?'),
+    dict(thema='Falscher Community Support in Krypto-Gruppen (Lena)', feld='Betrug', var='These', frei_ab='2027-01-11', verwendet=None,
+         text='Eine Frage in der Krypto-Gruppe ist eine offene Tür.\n\nLena (Name geändert) bat dort um Hilfe. Ein falscher „Community Support“ antwortete. In wenigen Wochen fehlten rund 1.000 € aus zwei Wallets.\n\nWer zuerst hilft, ist selten der Echte.\n\nWo holst du dir Hilfe, wenn in deiner Wallet etwas hakt?'),
+    dict(thema='Falscher Community Support in Krypto-Gruppen (Lena)', feld='Betrug', var='Story', frei_ab='2027-01-11', verwendet=None,
+         text='Ein Helfer am Telefon. Meine 12 Wörter: ausgedacht.\n\nIn der Community eines Mining-Anbieters wollte ein Mann meine Seed-Phrase zum „Synchronisieren“. Ich gab ihm zwölf erfundene Wörter. Er rastete aus.\n\nEchte Hilfe braucht keine 12 Wörter.\n\nWem würdest du am Telefon deine Wallet zeigen?'),
+    dict(thema='Zu spät für Bitcoin?', feld='Einstieg', var='Fall', frei_ab='2027-01-11', verwendet=None,
+         text='Alle Bitcoin verkauft. Später kam der Neustart mit System.\n\nEnde 2024 hab ich in Panik verkauft. Danach hab ich Schritt für Schritt verstanden, was ich kaufe. Heute: jedes Jahr fünfstellig im Plus. Meine Zahl, kein Versprechen.\n\nSpät dran ist, wer ohne Plan einsteigt.\n\nWann hast du dir zuletzt „zu spät“ gesagt?'),
+    dict(thema='Zu spät für Bitcoin?', feld='Einstieg', var='Story', frei_ab='2027-01-11', verwendet=None,
+         text='70.000 $ weg. Angefangen hab ich danach trotzdem.\n\nNach der gefälschten Wallet-App hätte ich aufhören können. Ich hab stattdessen verstanden, was ich kaufe, und ein System mit vier Schritten gebaut.\n\nDer Zeitpunkt zählt weniger als der Plan.\n\nWas hält dich gerade vom ersten Kauf ab?'),
+    dict(thema='Fragen nach dem Entwicklerteam ohne Antwort', feld='Betrug', var='Fall', frei_ab='2027-01-12', verwendet=None,
+         text='Ein Fake-Account mit meinem Namen. Danach geschätzt 4.000 bis 5.000 € weg.\n\nIch war Admin der Telegram-Gruppe. Meine Fragen nach dem Entwicklerteam blieben offen. Mitglieder wurden in meinem Namen angeschrieben.\n\nEin Name im Chat beweist gar nichts.\n\nPrüfst du, wer dir in einer Gruppe privat schreibt?'),
+    dict(thema='Fragen nach dem Entwicklerteam ohne Antwort', feld='Betrug', var='These', frei_ab='2027-01-12', verwendet=None,
+         text='Ein Coin ohne Gesichter ist ein Coin ohne Haftung.\n\nIch hab als Admin eines Coin-Projekts nach dem Entwicklerteam gefragt. Eine Antwort kam nie.\n\nWer sich versteckt, plant den Abgang.\n\nWürdest du in ein Projekt ohne bekanntes Team investieren?'),
+    dict(thema='Börse gegen eigene Wallet (FTX 2022)', feld='Sicherheit', var='These', frei_ab='2027-01-12', verwendet=None,
+         text='Dein Börsen-Guthaben ist ein Versprechen der Börse.\n\nFTX stoppte am 8. November 2022 die Auszahlungen, drei Tage später kam die Insolvenz (Quelle: The Block). Kunden sahen ihr Guthaben, ran kam keiner.\n\nWer den Schlüssel hält, entscheidet.\n\nVertraust du deiner Börse mehr als dir selbst?'),
+    dict(thema='Börse gegen eigene Wallet (FTX 2022)', feld='Sicherheit', var='Story', frei_ab='2027-01-12', verwendet=None,
+         text='Eigene Wallet, 70.000 $ weg. Die App war gefälscht.\n\nIch wollte selbst verwahren und hab eine Wallet-App geladen, weil sie echt aussah. Den Anbieter gab es als Handy-App nie.\n\nSelbst verwahren beginnt bei der Herkunft der App.\n\nWoher weißt du, dass deine Wallet-App echt ist?'),
 ]
 
 if __name__ == '__main__':
