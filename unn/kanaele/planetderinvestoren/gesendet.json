@@ -908,5 +908,10 @@
     "file": "pdi-20261223T210554Z-verschluesselung-sechs-monate.json",
     "message_id": 3998,
     "sent_at": "2026-12-23T21:09:56.848142+00:00"
+  },
+  "2026-12-23-anthropic-plus-11-prozent": {
+    "file": "pdi-20261223T220524Z-anthropic-plus-11-prozent.json",
+    "message_id": 3999,
+    "sent_at": "2026-12-23T22:07:09.883428+00:00"
   }
 }
