@@ -853,5 +853,10 @@
     "file": "pdi-20261223T090555Z-nikkei-chip-export.json",
     "message_id": 3985,
     "sent_at": "2026-12-23T09:08:48.343084+00:00"
+  },
+  "2026-12-23-cloudsek-hack": {
+    "file": "pdi-20261223T110526Z-cloudsek-hack.json",
+    "message_id": 3986,
+    "sent_at": "2026-12-23T11:06:03.108486+00:00"
   }
 }
