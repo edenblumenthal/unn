@@ -16,3 +16,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 10 | 28.12.2026 19:33 | Meme | Anrufer will Seed-Phrase zum Synchronisieren | threads/t-10.png | nein
 - 11 | 29.12.2026 19:18 | Frage an die Zielgruppe | Wie viele Meinungen vor dem Kauf (Bestätigungssuche) |  | nein
 - 12 | 30.12.2026 19:47 | Aufzählung | Vier Orte, an denen ich Betrügern begegnet bin |  | ja
+- 13 | 31.12.2026 19:39 | Chat-Bild plus Damals–Heute | Köder-Wallet mit Seed-Phrase im YouTube-Kommentar | facebook/f-13.png | ja

@@ -117,6 +117,22 @@ RESERVE = [
          text='Dein Börsen-Guthaben ist ein Versprechen der Börse.\n\nFTX stoppte am 8. November 2022 die Auszahlungen, drei Tage später kam die Insolvenz (Quelle: The Block). Kunden sahen ihr Guthaben, ran kam keiner.\n\nWer den Schlüssel hält, entscheidet.\n\nVertraust du deiner Börse mehr als dir selbst?'),
     dict(thema='Börse gegen eigene Wallet (FTX 2022)', feld='Sicherheit', var='Story', frei_ab='2027-01-12', verwendet=None,
          text='Eigene Wallet, 70.000 $ weg. Die App war gefälscht.\n\nIch wollte selbst verwahren und hab eine Wallet-App geladen, weil sie echt aussah. Den Anbieter gab es als Handy-App nie.\n\nSelbst verwahren beginnt bei der Herkunft der App.\n\nWoher weißt du, dass deine Wallet-App echt ist?'),
+    dict(thema='Vier Betrügersätze aus eigener Erfahrung', feld='Betrug', var='Fall', frei_ab='2027-01-13', verwendet=None,
+         text='Ein Satz im Kommentar, zwei Wallets, mehrmals 10 $ weg.\n\n„Hab eine Wallet gefunden, hier die Seed-Phrase.“ So stand es unter meinen Videos.\nIch zahlte TRX als Gebühr ein. Nach Minuten war es weg.\n\nEin Fundstück mit Gebühr ist eine Falle.\n\nWelcher Satz hat dich schon mal fast überzeugt?'),
+    dict(thema='Vier Betrügersätze aus eigener Erfahrung', feld='Betrug', var='These', frei_ab='2027-01-13', verwendet=None,
+         text='Jeder Betrüger, der mir begegnet ist, wollte zuerst eine Gebühr.\n\nDer Fake-Trader auf Instagram: zwei-, dreimal Netzwerkgebühr.\nDie Köder-Wallets: jedes Mal rund 10 $ in TRX.\n\nGeld vor dem Geld ist das Erkennungszeichen.\n\nHat dich schon mal jemand vor einer Auszahlung zur Kasse gebeten?'),
+    dict(thema='Welchen Coin soll ich kaufen', feld='Einstieg', var='Fall', frei_ab='2027-01-13', verwendet=None,
+         text='5.000 $ auf einen Tipp. Danach fiel der Kurs senkrecht.\n\nEin Influencer empfahl seinen Coin. Ich kaufte.\nDie Macher verkauften auf einmal.\n\nWer dir einen Coin empfiehlt, hält ihn oft selbst.\n\nHast du schon mal auf einen Tipp hin gekauft?'),
+    dict(thema='Welchen Coin soll ich kaufen', feld='Einstieg', var='Story', frei_ab='2027-01-13', verwendet=None,
+         text='Lange hab ich gefragt, was ich kaufen soll. Gekostet hat es 5.000 $.\n\nDie Antwort kam von einem Influencer. Sein Coin endete per Rug Pull.\nHeute frage ich zuerst, was ich da kaufe.\n\nDie bessere Frage kostet kein Geld.\n\nWelche Frage stellst du vor einem Kauf?'),
+    dict(thema='Gefälschte Wallet-App, heute System', feld='Sicherheit', var='Fall', frei_ab='2027-01-14', verwendet=None,
+         text='Eine App, die echt aussah. 70.000 $ weg.\n\nIch hab sie geladen, weil sie echt aussah.\nEine Handy-App gab es von dem Anbieter nie.\n\nAussehen ist bei Apps kein Beweis.\n\nVon wo lädst du deine Krypto-Apps?'),
+    dict(thema='Gefälschte Wallet-App, heute System', feld='Sicherheit', var='These', frei_ab='2027-01-14', verwendet=None,
+         text='Je echter eine Krypto-App aussieht, desto weniger beweist das.\n\nMeine teuerste App sah perfekt aus. Kosten: 70.000 $.\nDen Anbieter gab es als App nie.\n\nEin Logo kostet einen Betrüger fast nichts.\n\nHättest du die App vor dem Laden geprüft?'),
+    dict(thema='Inflation ohne Abbuchung (Destatis 2022)', feld='Geldentwertung', var='Fall', frei_ab='2027-01-14', verwendet=None,
+         text='2022 lag die Inflationsrate in Deutschland bei 7,9 %. Gemeldet von Destatis.\n\nAuf dem Konto stand am Jahresende dieselbe Zahl.\nIm Supermarkt reichte sie für weniger.\n\nGleicher Kontostand heißt nie gleiche Kaufkraft.\n\nWo hast du die Preise 2022 am stärksten gespürt?'),
+    dict(thema='Inflation ohne Abbuchung (Destatis 2022)', feld='Geldentwertung', var='Story', frei_ab='2027-01-14', verwendet=None,
+         text='In Venezuela stehen die Preise in Dollar. Das hat einen Grund.\n\nHier ist Krypto Alltag. Ich bezahle digital übers Internet.\nWer hier lebt, schaut zuerst auf die Währung.\n\nEine Währung ist so viel wert wie das, was sie kauft.\n\nIn welcher Währung denkst du beim Sparen?'),
 ]
 
 if __name__ == '__main__':

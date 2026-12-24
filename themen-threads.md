@@ -26,3 +26,7 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 20 | 28.12.2026 18:57 | Meme | Zu spät für Bitcoin? | threads/t-20.png | Einstieg | These | Zahlen: Rotation
 - 21 | 29.12.2026 09:23 | Geschichte | Fragen nach dem Entwicklerteam ohne Antwort |  | Betrug | Story | Zahlen: Rotation
 - 22 | 29.12.2026 19:21 | Nischenmythos | Börse gegen eigene Wallet (FTX 2022) |  | Sicherheit | Fall | Zahlen: Rotation
+- 23 | 30.12.2026 08:52 | Aufzählung | Vier Betrügersätze aus eigener Erfahrung |  | Betrug | Story | Zahlen: Stellschraube merkmal=Frage im Text
+- 24 | 30.12.2026 18:36 | FAQ | Welchen Coin soll ich kaufen |  | Einstieg | These | Zahlen: Rotation
+- 25 | 31.12.2026 09:17 | Erfolgsgeschichte | Gefälschte Wallet-App, heute System |  | Sicherheit | Story | Zahlen: Rotation
+- 26 | 31.12.2026 19:08 | Statement | Inflation ohne Abbuchung (Destatis 2022) |  | Geldentwertung | These | Zahlen: Rotation
