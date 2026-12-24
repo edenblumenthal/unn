@@ -948,5 +948,10 @@
     "file": "pdi-20261224T050527Z-skhynix-10-mrd-ki-fonds.json",
     "message_id": 4006,
     "sent_at": "2026-12-24T05:09:27.164896+00:00"
+  },
+  "2026-12-24-usa-china-handelsfrieden-juli": {
+    "file": "pdi-20261224T060509Z-usa-china-handelsfrieden-juli.json",
+    "message_id": 4007,
+    "sent_at": "2026-12-24T06:05:57.516325+00:00"
   }
 }
