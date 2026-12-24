@@ -983,5 +983,10 @@
     "file": "pdi-20261224T130520Z-bitcoin-plus-3-heiligabend.json",
     "message_id": 4014,
     "sent_at": "2026-12-24T13:07:01.744417+00:00"
+  },
+  "2026-12-24-openai-sound-generierung": {
+    "file": "pdi-20261224T140542Z-openai-sound-generierung.json",
+    "message_id": 4015,
+    "sent_at": "2026-12-24T14:08:18.914606+00:00"
   }
 }
