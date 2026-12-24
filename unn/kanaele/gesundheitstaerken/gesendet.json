@@ -248,5 +248,10 @@
     "file": "gs-20261224T122916Z-alltag-hundertjaehrige-gallensaeuren-darm.json",
     "message_id": 8723,
     "sent_at": "2026-12-24T12:30:16.010107+00:00"
+  },
+  "2026-12-24-studie-gefaessalterung-organe": {
+    "file": "gs-20261224T152359Z-studie-gefaessalterung-organe.json",
+    "message_id": 8726,
+    "sent_at": "2026-12-24T15:25:56.609855+00:00"
   }
 }
