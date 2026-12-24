@@ -253,5 +253,10 @@
     "file": "gs-20261224T152359Z-studie-gefaessalterung-organe.json",
     "message_id": 8726,
     "sent_at": "2026-12-24T15:25:56.609855+00:00"
+  },
+  "2026-12-24-studie-statine-junge-erwachsene": {
+    "file": "gs-20261224T183036Z-studie-statine-junge-erwachsene.json",
+    "message_id": 8729,
+    "sent_at": "2026-12-24T18:33:28.032636+00:00"
   }
 }
