@@ -258,5 +258,10 @@
     "file": "gs-20261224T183036Z-studie-statine-junge-erwachsene.json",
     "message_id": 8729,
     "sent_at": "2026-12-24T18:33:28.032636+00:00"
+  },
+  "2026-12-24-alltag-trinkmenge-stresshormon": {
+    "file": "gs-20261224T202405Z-alltag-trinkmenge-stresshormon.json",
+    "message_id": 8732,
+    "sent_at": "2026-12-24T20:26:57.435256+00:00"
   }
 }
