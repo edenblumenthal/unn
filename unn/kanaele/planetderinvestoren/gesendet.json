@@ -928,5 +928,10 @@
     "file": "pdi-20261224T010619Z-anthropic-oss-scanner-21337.json",
     "message_id": 4002,
     "sent_at": "2026-12-24T01:07:01.552592+00:00"
+  },
+  "2026-12-24-tesla-erstes-cybercab-privat": {
+    "file": "pdi-20261224T020555Z-tesla-erstes-cybercab-privat.json",
+    "message_id": 4003,
+    "sent_at": "2026-12-24T02:07:42.867166+00:00"
   }
 }
