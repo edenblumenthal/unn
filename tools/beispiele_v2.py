@@ -368,6 +368,61 @@ POSTS[12] = dict(
              + _CTA12 + '\n\n' + _HT7))
 
 
+_CTA13 = 'Schick das jemandem, der sagt, Krypto sei nur Betrug.'
+_SRC13 = 'Chainalysis, Crypto Crime Report 2026, via The Block, 08.01.2026'
+POSTS[13] = dict(
+    format='Nischenmythos entlarven',
+    thema='Mythos: Krypto ist nur Betrug (unter 1 % laut Chainalysis, Betrug sitzt an App, Kontakt, Versprechen)',
+    slides=lambda: [
+        s_hook('„Krypto ist nur Betrug.“', label='MYTHOS',
+               sub='Ich hab <em>70.000 $</em> an Betrüger verloren. Der Bitcoin selbst hat mir davon keinen Cent genommen.',
+               cue='Die Zahl, die den Mythos kippt'),
+        s_proof(big='unter 1 %', big_sub='aller Krypto-Zahlungen gingen 2025 an Adressen von Kriminellen. In Summe trotzdem 154 Mrd. $.',
+                source=_SRC13, cue='Wo der Betrug bei mir saß'),
+        s_point(1, 'Die App', 'Meine Wallet-App sah echt aus. Als Handy-App gab es sie beim Anbieter nie. 70.000 $ weg. Gefälscht war die App, kein Bitcoin.',
+                cue='Der 2. Ort will Geld vor der Auszahlung'),
+        s_point(2, 'Der Kontakt', 'Ein Betrüger auf Instagram wollte vor der Auszahlung eine „Netzwerkgebühr“. Ich zahlte. Die Auszahlung kam nie.',
+                cue='Der 3. Ort klingt am sichersten'),
+        s_point(3, 'Das Versprechen', '4.000 bis 5.000 $ steckte ich in ein Cloud-Mining mit festen Renditen. Die feste Zahl hat mich beruhigt. Weg war das Geld trotzdem.',
+                cue='Die Frage, die ich mir heute stelle'),
+        s_point('Ergebnis', 'Ich frage heute nie: Ist Krypto Betrug?',
+                'Ich frage: Wer steht zwischen mir und meinem Bitcoin? Eine App, ein Kontakt oder ein Versprechen? Genau dort prüfe ich.',
+                cue='Dein Merkzettel'),
+        s_memo(['Unter 1 % der Krypto-Zahlungen gehen an Kriminelle (Chainalysis)',
+                'Eine App nur, wenn der Anbieter sie selbst anbietet',
+                'Wer vor der Auszahlung Geld will, zahlt nie aus',
+                'Feste Rendite heißt: Finger weg',
+                'Frage: Wer steht zwischen mir und meinem Bitcoin?']),
+        s_cta(_CTA13)],
+    alt=['Mythos: Krypto ist nur Betrug. Ich hab 70.000 Dollar an Betrüger verloren, der Bitcoin selbst hat mir davon keinen Cent genommen',
+         'Beleg: unter 1 Prozent aller Krypto-Zahlungen gingen 2025 an Adressen von Kriminellen, in Summe trotzdem 154 Milliarden Dollar. Quelle: Chainalysis, Crypto Crime Report 2026, via The Block, 08.01.2026',
+         'Punkt 1, die App: Meine Wallet-App sah echt aus, als Handy-App gab es sie beim Anbieter nie. 70.000 Dollar weg, gefälscht war die App, kein Bitcoin',
+         'Punkt 2, der Kontakt: Ein Betrüger auf Instagram wollte vor der Auszahlung eine Netzwerkgebühr. Ich zahlte, die Auszahlung kam nie',
+         'Punkt 3, das Versprechen: 4.000 bis 5.000 Dollar steckte ich in ein Cloud-Mining mit festen Renditen. Die feste Zahl hat mich beruhigt, weg war das Geld trotzdem',
+         'Ergebnis: Ich frage heute nie, ob Krypto Betrug ist. Ich frage, wer zwischen mir und meinem Bitcoin steht: eine App, ein Kontakt oder ein Versprechen',
+         'Merkzettel: unter 1 Prozent der Krypto-Zahlungen gehen an Kriminelle; eine App nur, wenn der Anbieter sie selbst anbietet; wer vor der Auszahlung Geld will, zahlt nie aus; feste Rendite heißt Finger weg; Frage: Wer steht zwischen mir und meinem Bitcoin?',
+         _CTA13],
+    caption=('Fast jeder Betrug, den ich erlebt hab, saß neben dem Bitcoin. Nie im Bitcoin.\n\n'
+             'Der Mythos: Krypto ist nur Betrug.\n\n'
+             'Ich verstehe, woher der Satz kommt. Ich hab 70.000 $ an eine gefälschte Wallet-App verloren. Ich hab einem Betrüger auf Instagram eine „Netzwerkgebühr“ gezahlt. Ich hab 4.000 bis 5.000 $ in ein Cloud-Mining mit festen Renditen gesteckt.\n\n'
+             'Die Zahl dazu: Unter 1 % aller Krypto-Zahlungen gingen 2025 an Adressen von Kriminellen. In Summe trotzdem 154 Mrd. $ (Quelle: Chainalysis, Crypto Crime Report 2026, via The Block, 08.01.2026). Wenig im Anteil, viel in Euro. Darum lohnt der Blick, wo der Betrug sitzt.\n\n'
+             'Bei mir saß er an drei Orten:\n'
+             '1. Die App. Sie sah echt aus, als Handy-App gab es sie beim Anbieter nie. Gefälscht war die App, kein Bitcoin.\n'
+             '2. Der Kontakt. Wer vor der Auszahlung eine Gebühr will, zahlt nie aus.\n'
+             '3. Das Versprechen. Eine feste Rendite hat mich beruhigt. Weg war das Geld trotzdem.\n\n'
+             'Meine Frage heute: Wer steht zwischen mir und meinem Bitcoin? Eine App, ein Kontakt oder ein Versprechen? Genau dort prüfe ich.\n\n'
+             'Dein Merkzettel:\n'
+             '– Unter 1 % der Krypto-Zahlungen gehen an Kriminelle (Chainalysis)\n'
+             '– Eine Wallet-App nur, wenn der Anbieter sie selbst anbietet\n'
+             '– Wer vor der Auszahlung Geld will, zahlt nie aus\n'
+             '– Feste Rendite heißt: Finger weg\n'
+             '– Frage: Wer steht zwischen mir und meinem Bitcoin?\n\n'
+             'Keine Coin-Empfehlung, keine Kursprognose. Für jeden Krypto-Anfänger, der Betrug erkennen will, bevor er an einer Börse kauft oder eine Wallet einrichtet.\n\n'
+             'Hast du selbst schon mal gedacht, Krypto sei nur Betrug? Schreib Ja oder Nein in die Kommentare.\n\n'
+             + _CTA13 + '\n\n' + _HT7))
+
+
+
 def render(n):
     p = POSTS[n]
     for k in ('thema', 'caption'):
