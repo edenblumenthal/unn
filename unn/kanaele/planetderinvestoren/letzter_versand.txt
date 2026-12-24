@@ -1,1 +1,1 @@
-2026-12-24T15:09:32.092857+00:00 | 2026-12-24-bitcoin-etf-zufluss-19-8-mio | message_id=4016
+2026-12-24T17:08:01.134783+00:00 | 2026-12-24-krypto-liquidationen-301-mio | message_id=4017

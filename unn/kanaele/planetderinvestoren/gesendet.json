@@ -993,5 +993,10 @@
     "file": "pdi-20261224T150546Z-bitcoin-etf-zufluss-19-8-mio.json",
     "message_id": 4016,
     "sent_at": "2026-12-24T15:09:32.092857+00:00"
+  },
+  "2026-12-24-krypto-liquidationen-301-mio": {
+    "file": "pdi-20261224T170532Z-krypto-liquidationen-301-mio.json",
+    "message_id": 4017,
+    "sent_at": "2026-12-24T17:08:01.134783+00:00"
   }
 }
