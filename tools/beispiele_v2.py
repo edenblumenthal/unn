@@ -405,7 +405,7 @@ POSTS[13] = dict(
     caption=('Fast jeder Betrug, den ich erlebt hab, saß neben dem Bitcoin. Nie im Bitcoin.\n\n'
              'Der Mythos: Krypto ist nur Betrug.\n\n'
              'Ich verstehe, woher der Satz kommt. Ich hab 70.000 $ an eine gefälschte Wallet-App verloren. Ich hab einem Betrüger auf Instagram eine „Netzwerkgebühr“ gezahlt. Ich hab 4.000 bis 5.000 $ in ein Cloud-Mining mit festen Renditen gesteckt.\n\n'
-             'Die Zahl dazu: Unter 1 % aller Krypto-Zahlungen gingen 2025 an Adressen von Kriminellen. In Summe trotzdem 154 Mrd. $ (Quelle: Chainalysis, Crypto Crime Report 2026, via The Block, 08.01.2026). Wenig im Anteil, viel in Euro. Darum lohnt der Blick, wo der Betrug sitzt.\n\n'
+             'Die Zahl dazu: Unter 1 % aller Krypto-Zahlungen gingen 2025 an Adressen von Kriminellen. In Summe trotzdem 154 Mrd. $ (Quelle: Chainalysis, Crypto Crime Report 2026, via The Block, 08.01.2026). Wenig im Anteil, viel Geld in Summe. Darum lohnt der Blick, wo der Betrug sitzt.\n\n'
              'Bei mir saß er an drei Orten:\n'
              '1. Die App. Sie sah echt aus, als Handy-App gab es sie beim Anbieter nie. Gefälscht war die App, kein Bitcoin.\n'
              '2. Der Kontakt. Wer vor der Auszahlung eine Gebühr will, zahlt nie aus.\n'
