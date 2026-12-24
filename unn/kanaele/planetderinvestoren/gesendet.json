@@ -943,5 +943,10 @@
     "file": "pdi-20261224T040508Z-nissan-toyota-motoren.json",
     "message_id": 4005,
     "sent_at": "2026-12-24T04:08:53.427675+00:00"
+  },
+  "2026-12-24-skhynix-10-mrd-ki-fonds": {
+    "file": "pdi-20261224T050527Z-skhynix-10-mrd-ki-fonds.json",
+    "message_id": 4006,
+    "sent_at": "2026-12-24T05:09:27.164896+00:00"
   }
 }
