@@ -953,5 +953,10 @@
     "file": "pdi-20261224T060509Z-usa-china-handelsfrieden-juli.json",
     "message_id": 4007,
     "sent_at": "2026-12-24T06:05:57.516325+00:00"
+  },
+  "2026-12-24-brent-unter-90": {
+    "file": "pdi-20261224T071200Z-brent-unter-90.json",
+    "message_id": 4008,
+    "sent_at": "2026-12-24T07:15:27.243024+00:00"
   }
 }
