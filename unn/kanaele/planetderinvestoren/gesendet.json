@@ -998,5 +998,10 @@
     "file": "pdi-20261224T170532Z-krypto-liquidationen-301-mio.json",
     "message_id": 4017,
     "sent_at": "2026-12-24T17:08:01.134783+00:00"
+  },
+  "2026-12-24-wallstreet-heiligabend-schluss": {
+    "file": "pdi-20261224T180704Z-wallstreet-heiligabend-schluss.json",
+    "message_id": 4018,
+    "sent_at": "2026-12-24T18:09:09.910443+00:00"
   }
 }
