@@ -923,5 +923,10 @@
     "file": "pdi-20261224T000602Z-nvidia-erholung-140.json",
     "message_id": 4001,
     "sent_at": "2026-12-24T00:09:40.245571+00:00"
+  },
+  "2026-12-24-anthropic-oss-scanner-21337": {
+    "file": "pdi-20261224T010619Z-anthropic-oss-scanner-21337.json",
+    "message_id": 4002,
+    "sent_at": "2026-12-24T01:07:01.552592+00:00"
   }
 }
