@@ -163,5 +163,10 @@
     "file": "ssc-20261224T071045Z-lage-lesen-aufzug.json",
     "message_id": 59,
     "sent_at": "2026-12-24T07:11:23.197559+00:00"
+  },
+  "2026-12-24-gedankenspiel-taschendieb-gedraenge": {
+    "file": "ssc-20261224T111048Z-gedankenspiel-taschendieb-gedraenge.json",
+    "message_id": 60,
+    "sent_at": "2026-12-24T11:12:21.157797+00:00"
   }
 }
