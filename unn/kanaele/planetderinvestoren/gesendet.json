@@ -938,5 +938,10 @@
     "file": "pdi-20261224T030626Z-fedwatch-zinserhoehung-januar.json",
     "message_id": 4004,
     "sent_at": "2026-12-24T03:08:19.373971+00:00"
+  },
+  "2026-12-24-nissan-toyota-motoren": {
+    "file": "pdi-20261224T040508Z-nissan-toyota-motoren.json",
+    "message_id": 4005,
+    "sent_at": "2026-12-24T04:08:53.427675+00:00"
   }
 }
