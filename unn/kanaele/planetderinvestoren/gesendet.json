@@ -958,5 +958,10 @@
     "file": "pdi-20261224T071200Z-brent-unter-90.json",
     "message_id": 4008,
     "sent_at": "2026-12-24T07:15:27.243024+00:00"
+  },
+  "2026-12-24-fortescue-china-erzdeal": {
+    "file": "pdi-20261224T080525Z-fortescue-china-erzdeal.json",
+    "message_id": 4009,
+    "sent_at": "2026-12-24T08:08:29.760693+00:00"
   }
 }
