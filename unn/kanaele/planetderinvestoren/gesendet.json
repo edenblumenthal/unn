@@ -988,5 +988,10 @@
     "file": "pdi-20261224T140542Z-openai-sound-generierung.json",
     "message_id": 4015,
     "sent_at": "2026-12-24T14:08:18.914606+00:00"
+  },
+  "2026-12-24-bitcoin-etf-zufluss-19-8-mio": {
+    "file": "pdi-20261224T150546Z-bitcoin-etf-zufluss-19-8-mio.json",
+    "message_id": 4016,
+    "sent_at": "2026-12-24T15:09:32.092857+00:00"
   }
 }
