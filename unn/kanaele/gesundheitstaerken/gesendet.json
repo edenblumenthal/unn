@@ -263,5 +263,10 @@
     "file": "gs-20261224T202405Z-alltag-trinkmenge-stresshormon.json",
     "message_id": 8732,
     "sent_at": "2026-12-24T20:26:57.435256+00:00"
+  },
+  "2026-12-25-naturmedizin-lindenblueten-erkaeltung": {
+    "file": "gs-20261225T063044Z-naturmedizin-lindenblueten-erkaeltung.json",
+    "message_id": 8736,
+    "sent_at": "2026-12-25T06:32:59.611379+00:00"
   }
 }
