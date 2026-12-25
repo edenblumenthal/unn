@@ -1033,5 +1033,10 @@
     "file": "pdi-20261225T030455Z-altman-ki-aufsicht-behoerde.json",
     "message_id": 4025,
     "sent_at": "2026-12-25T03:09:03.599972+00:00"
+  },
+  "2026-12-25-musk-grok-4-8-beta": {
+    "file": "pdi-20261225T040541Z-musk-grok-4-8-beta.json",
+    "message_id": 4026,
+    "sent_at": "2026-12-25T04:05:54.239558+00:00"
   }
 }
