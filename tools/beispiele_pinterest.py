@@ -319,6 +319,22 @@ PINS = {
          vz_bars([('Auf dem Konto', '1.000 €', 1), ('Kaufkraft nach 4 Jahren (Destatis)', '838 €', .838)]),
          ['Inflation jedes Jahr nachsehen', 'Nur Überschuss anlegen', 'Nie aus Panik umschichten'],
          'Speichern, bevor du Erspartes umschichtest', size='sm', marks='num')),
+    '159': dict(nr=159, datum='01.01.2027', pinnwand='Krypto für Anfänger', uhrzeit='11:19', format='Kurve', farbe='hell',
+      titel='Bitcoin kaufen Anfänger: Wie viel Geld zum Start? 4 Regeln für den ersten Betrag (5.000 $ verloren)',
+      beschreibung='Bitcoin kaufen als Anfänger heißt nie, einen ganzen Bitcoin zu kaufen. Ein Bitcoin teilt sich in 100 Millionen Stücke, das kleinste heißt Satoshi (Quelle: Blockstream). Ich hab früher 5.000 $ in einen Influencer-Coin gesteckt, weil ein bekanntes Gesicht ihn zeigte. Mit 50 € hätte mich derselbe Fehlgriff 50 € gekostet. Keine Anlageempfehlung. Wie ich heute einsteige, zeige ich im kostenlosen Training über den Link.',
+      alt='Bitcoin kaufen Anfänger: Kurve mit Punkten in festem Abstand, darunter vier Regeln für den ersten Betrag.',
+      bau=lambda: pin2('light', 'Wie viel Geld für den <em>ersten</em> Bitcoin?',
+         vz_curve('Kleiner Betrag, fester Abstand'),
+         ['Kein ganzer Bitcoin nötig', 'Erster Kauf: winzig klein', 'Fester Tag, fester Betrag', 'Erst verstehen, dann erhöhen'],
+         'Speichern vor deinem ersten Kauf', size='sm', marks='num')),
+    '160': dict(nr=160, datum='01.01.2027', pinnwand='Bitcoin sicher aufbewahren', uhrzeit='20:44', format='Zahl', farbe='akzent',
+      titel='Krypto Wallet statt Börse? 3 Tage von Auszahlungsstopp bis Pleite (FTX), 4 Regeln für dein Guthaben',
+      beschreibung='Eine Krypto Wallet mit deinen eigenen 12 Wörtern hältst du selbst, ein Guthaben auf der Börse hängt an der Börse. FTX stoppte am 8. November 2022 die Auszahlungen, drei Tage später kam die Insolvenz (Quelle: The Block, Stiftung Warentest). Kunden sahen ihr Guthaben. Ran kam keiner. Ich hab selbst 70.000 $ an eine gefälschte Wallet-App verloren. Seitdem prüfe ich vor jedem Kauf, wo mein Schlüssel liegt. Wie ich das heute mache, zeige ich im kostenlosen Training über den Link.',
+      alt='Krypto Wallet oder Börse: große Zahl 3 Tage vom Auszahlungsstopp bis zur Insolvenz bei FTX, darunter vier Regeln.',
+      bau=lambda: pin2('acc', 'Krypto Wallet oder <em>Börse</em>?',
+         vz_num('3 Tage', 'vom Auszahlungsstopp bis zur Insolvenz bei FTX'),
+         ['Börse nur zum Kaufen', 'Langfristiges in eigene Wallet', '12 Wörter nur offline', 'Auszahlung erst klein testen'],
+         'Speichern vor der Einzahlung', size='', marks='num')),
 }
 
 
