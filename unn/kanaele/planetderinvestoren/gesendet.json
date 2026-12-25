@@ -1103,5 +1103,10 @@
     "file": "pdi-20261225T160630Z-japan-160-billionen-yen-ki-chips.json",
     "message_id": 4040,
     "sent_at": "2026-12-25T16:14:16.550340+00:00"
+  },
+  "2026-12-25-csx-whitearmor-180000-datensaetze": {
+    "file": "pdi-20261225T180519Z-csx-whitearmor-180000-datensaetze.json",
+    "message_id": 4041,
+    "sent_at": "2026-12-25T18:08:44.381285+00:00"
   }
 }
