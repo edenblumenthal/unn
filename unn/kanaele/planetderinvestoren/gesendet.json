@@ -1013,5 +1013,10 @@
     "file": "pdi-20261224T220548Z-trump-unterzeichnet-ki-chip-gesetz.json",
     "message_id": 4021,
     "sent_at": "2026-12-24T22:08:09.835480+00:00"
+  },
+  "2026-12-25-orlando-health-vortex-hack": {
+    "file": "pdi-20261225T000516Z-orlando-health-vortex-hack.json",
+    "message_id": 4022,
+    "sent_at": "2026-12-25T00:05:57.303075+00:00"
   }
 }
