@@ -1053,5 +1053,10 @@
     "file": "pdi-20261225T070537Z-bitcoin-optionsverfall-10-mrd.json",
     "message_id": 4030,
     "sent_at": "2026-12-25T07:09:39.800446+00:00"
+  },
+  "2026-12-25-bitcoin-weihnachten-minus-43": {
+    "file": "pdi-20261225T080536Z-bitcoin-weihnachten-minus-43.json",
+    "message_id": 4031,
+    "sent_at": "2026-12-25T08:06:46.532570+00:00"
   }
 }
