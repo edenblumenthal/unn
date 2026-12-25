@@ -1028,5 +1028,10 @@
     "file": "pdi-20261225T020546Z-new-york-rechenzentren-gesetz.json",
     "message_id": 4024,
     "sent_at": "2026-12-25T02:12:03.886613+00:00"
+  },
+  "2026-12-25-altman-ki-aufsicht-behoerde": {
+    "file": "pdi-20261225T030455Z-altman-ki-aufsicht-behoerde.json",
+    "message_id": 4025,
+    "sent_at": "2026-12-25T03:09:03.599972+00:00"
   }
 }
