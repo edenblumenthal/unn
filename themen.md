@@ -16,3 +16,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ | <Format> | <Thema>`. Rotation: 1 Statemen
 - 11 | 29.12.2026 | Statement-Karussell | Dein erster Bitcoin-Kauf sollte lächerlich klein sein (5.000 $ Influencer-Coin, wie viel Geld zum Start) | Zahlen: Rotation
 - 12 | 30.12.2026 | Gegenüberstellung | Was eine Hardware-Wallet schützt – was nur du schützt (Anrufer wollte die 12 Wörter) | Zahlen: Rotation
 - 13 | 31.12.2026 | Nischenmythos entlarven | Mythos: Krypto ist nur Betrug (unter 1 % laut Chainalysis, Betrug sitzt an App, Kontakt, Versprechen) | Zahlen: Rotation
+- 14 | 01.01.2027 | Erfolgsgeschichte | Damals – Heute: Admin im Coin-Projekt ohne Antwort vom Team, Fake-Account mit meinem Namen, heute ein eigenes System (Gruppen-Kontakte) | Zahlen: Rotation

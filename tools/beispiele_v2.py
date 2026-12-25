@@ -422,6 +422,64 @@ POSTS[13] = dict(
              + _CTA13 + '\n\n' + _HT7))
 
 
+# Beitrag 14 (Lauf vom 25.12.2026): Erfolgsgeschichte, Damals Admin ohne bekanntes Team, heute ein eigenes System
+_CTA14 = 'Das kostenlose Training findest du im Link in meiner Bio.'
+POSTS[14] = dict(
+    format='Erfolgsgeschichte',
+    thema='Damals – Heute: Admin im Coin-Projekt ohne Antwort vom Team, Fake-Account mit meinem Namen, heute ein eigenes System (Gruppen-Kontakte)',
+    slides=lambda: [
+        s_hook('Damals Admin in einem Coin-Projekt, dessen Team nie antwortete. Heute jedes Jahr <em>fünfstellig</em> im Plus.',
+               sub='Meine Zahl, kein Versprechen für dich. Dazwischen lag eine Gruppe, die Geld verlor.', cue='Was in meiner Gruppe passierte'),
+        s_proof(head='Damals, in meiner eigenen Telegram-Gruppe', big='4.000–5.000 €',
+                big_sub='So viel war geschätzt aus Wallets von Mitgliedern weg. Angeschrieben hatte sie ein Fake-Account mit meinem Namen.',
+                cue='Die Frage, auf die nie eine Antwort kam'),
+        s_point('Damals', 'Ich hab nach dem Team gefragt. Zurück kam nichts.',
+                'Als Admin wollte ich wissen, wer hinter dem Projekt steht. Auf meine Fragen gab es keine Antwort. Mein Name stand trotzdem für die Gruppe.',
+                cue='Was mein Name wert war'),
+        s_point('Die Erkenntnis', 'Ein Name in der Gruppe beweist nichts.',
+                'Meinen hat ein Fremder kopiert und damit Mitglieder privat angeschrieben. Name und Bild kann jeder übernehmen.',
+                cue='Der Wendepunkt'),
+        s_point('Wendepunkt', 'Ich hab angefangen, selbst zu verstehen.',
+                'Schritt für Schritt. Was kaufe ich da? Wer steht dahinter? Wo liegt mein Schlüssel? Daraus wurde ein einfaches, langfristiges System.',
+                cue='Was daraus wurde'),
+        s_point('Heute', 'Jedes Jahr ein fünfstelliger Gewinn.',
+                'Meine Zahl, kein Versprechen für dich. Dazu über 250 Kunden. Ich bin kein Genie. Wenn ich das nach 70.000 $ Verlust geschafft habe, schaffst du den sicheren Einstieg auch.',
+                cue='Dein Merkzettel'),
+        s_memo(['Kein bekanntes Team: kein Kauf',
+                'Ein Name in der Gruppe beweist nichts',
+                'Schreibt dir „der Admin“ privat: nichts senden',
+                'Kaufen erst, wenn du erklären kannst, was es ist'],
+               cta='Speichere dir das, bevor du einer Krypto-Gruppe beitrittst.'),
+        s_cta(_CTA14)],
+    alt=['Erfolgsgeschichte: Damals Admin in einem Coin-Projekt, dessen Team nie antwortete. Heute jedes Jahr fünfstellig im Plus. Meine Zahl, kein Versprechen für dich',
+         'Beleg: In meiner eigenen Telegram-Gruppe waren geschätzt 4.000 bis 5.000 Euro aus Wallets von Mitgliedern weg. Angeschrieben hatte sie ein Fake-Account mit meinem Namen',
+         'Damals: Ich hab nach dem Team gefragt, zurück kam nichts. Als Admin wollte ich wissen, wer hinter dem Projekt steht, auf meine Fragen gab es keine Antwort',
+         'Die Erkenntnis: Ein Name in der Gruppe beweist nichts. Meinen hat ein Fremder kopiert und damit Mitglieder privat angeschrieben',
+         'Wendepunkt: Ich hab angefangen, selbst zu verstehen. Was kaufe ich, wer steht dahinter, wo liegt mein Schlüssel. Daraus wurde ein einfaches, langfristiges System',
+         'Heute: jedes Jahr ein fünfstelliger Gewinn, meine Zahl, kein Versprechen für dich. Dazu über 250 Kunden. Ich bin kein Genie, wenn ich das nach 70.000 Dollar Verlust geschafft habe, schaffst du den sicheren Einstieg auch',
+         'Merkzettel: kein bekanntes Team, kein Kauf; ein Name in der Gruppe beweist nichts; schreibt dir der Admin privat, nichts senden; kaufen erst, wenn du erklären kannst, was es ist. Speichere dir das, bevor du einer Krypto-Gruppe beitrittst',
+         _CTA14],
+    caption=('Mein Name stand für ein Coin-Projekt. Wer dahinter stand, hab ich nie erfahren.\n\n'
+             'Ich weiß, wie es dir geht. Du bist in einer Krypto-Gruppe, der Admin wirkt vertraut, der Name passt. Also wird es schon stimmen.\n\n'
+             'Mir ging es genauso, nur von der anderen Seite:\n'
+             '– Ich war Admin in der Telegram-Gruppe eines Coin-Projekts.\n'
+             '– Ich hab gefragt, wer das Entwicklerteam ist. Eine Antwort kam nie.\n'
+             '– Ein Fake-Account mit meinem Namen schrieb Mitglieder privat an.\n'
+             '– Danach waren Wallets leer, geschätzt 4.000 bis 5.000 €.\n\n'
+             'Das habe ich herausgefunden: Ein Name in einer Gruppe beweist nichts. Name und Bild kann jeder kopieren. Sicher wird es erst, wenn du selbst verstehst, was du kaufst und wer dahinter steht.\n\n'
+             'Schritt für Schritt hab ich genau das gemacht. Daraus wurde ein einfaches, langfristiges System für Bitcoin.\n\n'
+             'Heute steht bei mir jedes Jahr ein fünfstelliger Krypto-Gewinn. Meine Zahl, kein Versprechen für dich. Dazu über 250 Kunden.\n\n'
+             'Dein Merkzettel:\n'
+             '– Kein bekanntes Team: kein Kauf\n'
+             '– Ein Name in der Gruppe beweist nichts\n'
+             '– Schreibt dir „der Admin“ privat: nichts senden\n'
+             '– Kaufen erst, wenn du erklären kannst, was es ist\n\n'
+             'Ich bin kein Genie. Wenn ich das nach 70.000 $ Verlust geschafft habe, schaffst du den sicheren Einstieg auch.\n\n'
+             'Keine Coin-Empfehlung, keine Kursprognose. Für jeden Krypto-Anfänger, der in Gruppen unterwegs ist und sich vor Betrug an Wallet und Börse schützen will.\n\n'
+             + _CTA14 + '\n\n' + _HT7))
+
+
+
 
 def render(n):
     p = POSTS[n]
