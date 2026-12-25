@@ -1038,5 +1038,10 @@
     "file": "pdi-20261225T040541Z-musk-grok-4-8-beta.json",
     "message_id": 4026,
     "sent_at": "2026-12-25T04:05:54.239558+00:00"
+  },
+  "2026-12-25-softbank-sb-energy-ipo-pause": {
+    "file": "pdi-20261225T050557Z-softbank-sb-energy-ipo-pause.json",
+    "message_id": 4027,
+    "sent_at": "2026-12-25T05:07:25.786424+00:00"
   }
 }
