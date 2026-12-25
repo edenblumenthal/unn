@@ -1043,5 +1043,10 @@
     "file": "pdi-20261225T050557Z-softbank-sb-energy-ipo-pause.json",
     "message_id": 4027,
     "sent_at": "2026-12-25T05:07:25.786424+00:00"
+  },
+  "2026-12-25-nikkei-weihnachten-minus-06": {
+    "file": "pdi-20261225T060514Z-nikkei-weihnachten-minus-06.json",
+    "message_id": 4029,
+    "sent_at": "2026-12-25T06:08:23.309244+00:00"
   }
 }
