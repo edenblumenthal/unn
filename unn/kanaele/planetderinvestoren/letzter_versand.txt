@@ -1,1 +1,1 @@
-2026-12-25T16:10:08.911293+00:00 | 2026-12-25-coinbase-exploit-80-mio | message_id=4039
+2026-12-25T16:14:16.550340+00:00 | 2026-12-25-japan-160-billionen-yen-ki-chips | message_id=4040

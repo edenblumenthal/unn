@@ -1098,5 +1098,10 @@
     "file": "pdi-20261225T160627Z-coinbase-exploit-80-mio.json",
     "message_id": 4039,
     "sent_at": "2026-12-25T16:10:08.911293+00:00"
+  },
+  "2026-12-25-japan-160-billionen-yen-ki-chips": {
+    "file": "pdi-20261225T160630Z-japan-160-billionen-yen-ki-chips.json",
+    "message_id": 4040,
+    "sent_at": "2026-12-25T16:14:16.550340+00:00"
   }
 }
