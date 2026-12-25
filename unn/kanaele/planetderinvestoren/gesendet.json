@@ -1088,5 +1088,10 @@
     "file": "pdi-20261225T140518Z-pboc-warnt-anleihenhaendler.json",
     "message_id": 4037,
     "sent_at": "2026-12-25T14:08:14.297666+00:00"
+  },
+  "2026-12-25-rajasthan-ransomware-127-portale": {
+    "file": "pdi-20261225T150537Z-rajasthan-ransomware-127-portale.json",
+    "message_id": 4038,
+    "sent_at": "2026-12-25T15:08:53.022015+00:00"
   }
 }
