@@ -1108,5 +1108,10 @@
     "file": "pdi-20261225T180519Z-csx-whitearmor-180000-datensaetze.json",
     "message_id": 4041,
     "sent_at": "2026-12-25T18:08:44.381285+00:00"
+  },
+  "2026-12-25-papst-leo-ki-warnung": {
+    "file": "pdi-20261225T220503Z-papst-leo-ki-warnung.json",
+    "message_id": 4042,
+    "sent_at": "2026-12-25T22:05:26.648680+00:00"
   }
 }
