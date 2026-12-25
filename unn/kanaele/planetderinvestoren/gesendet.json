@@ -1113,5 +1113,10 @@
     "file": "pdi-20261225T220503Z-papst-leo-ki-warnung.json",
     "message_id": 4042,
     "sent_at": "2026-12-25T22:05:26.648680+00:00"
+  },
+  "2026-12-25-musk-grok-3-6-billionen-training": {
+    "file": "pdi-20261225T230525Z-musk-grok-3-6-billionen-training.json",
+    "message_id": 4043,
+    "sent_at": "2026-12-25T23:06:35.826572+00:00"
   }
 }
