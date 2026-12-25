@@ -1063,5 +1063,10 @@
     "file": "pdi-20261225T091042Z-bitcoin-etf-zufluss-281-mio.json",
     "message_id": 4032,
     "sent_at": "2026-12-25T09:12:01.628083+00:00"
+  },
+  "2026-12-25-suedkorea-zoll-hack-860000": {
+    "file": "pdi-20261225T100537Z-suedkorea-zoll-hack-860000.json",
+    "message_id": 4033,
+    "sent_at": "2026-12-25T10:09:25.119890+00:00"
   }
 }
