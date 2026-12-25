@@ -1093,5 +1093,10 @@
     "file": "pdi-20261225T150537Z-rajasthan-ransomware-127-portale.json",
     "message_id": 4038,
     "sent_at": "2026-12-25T15:08:53.022015+00:00"
+  },
+  "2026-12-25-coinbase-exploit-80-mio": {
+    "file": "pdi-20261225T160627Z-coinbase-exploit-80-mio.json",
+    "message_id": 4039,
+    "sent_at": "2026-12-25T16:10:08.911293+00:00"
   }
 }
