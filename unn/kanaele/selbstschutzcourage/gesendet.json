@@ -193,5 +193,10 @@
     "file": "ssc-20261225T161039Z-mythos-ein-treffer-reicht.json",
     "message_id": 65,
     "sent_at": "2026-12-25T16:14:21.017652+00:00"
+  },
+  "2026-12-25-gedankenspiel-auto-scheibe-klopfen": {
+    "file": "ssc-20261225T191049Z-gedankenspiel-auto-scheibe-klopfen.json",
+    "message_id": 66,
+    "sent_at": "2026-12-25T19:14:08.233301+00:00"
   }
 }
