@@ -30,3 +30,5 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 24 | 30.12.2026 18:36 | FAQ | Welchen Coin soll ich kaufen |  | Einstieg | These | Zahlen: Rotation
 - 25 | 31.12.2026 09:17 | Erfolgsgeschichte | Gefälschte Wallet-App, heute System |  | Sicherheit | Story | Zahlen: Rotation
 - 26 | 31.12.2026 19:08 | Statement | Inflation ohne Abbuchung (Destatis 2022) |  | Geldentwertung | These | Zahlen: Rotation
+- 27 | 01.01.2027 09:11 | Frage an die Zielgruppe | Sparplan statt Timing |  | Einstieg | Frage | Zahlen: Stellschraube merkmal=Frage im Text
+- 28 | 01.01.2027 18:47 | Thread | Address Poisoning (68 Mio. $, CoinDesk 2024) |  | Betrug | Fall | Zahlen: Rotation · eigene Antworten 5

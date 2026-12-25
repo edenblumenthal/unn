@@ -133,6 +133,14 @@ RESERVE = [
          text='2022 lag die Inflationsrate in Deutschland bei 7,9 %. Gemeldet von Destatis.\n\nAuf dem Konto stand am Jahresende dieselbe Zahl.\nIm Supermarkt reichte sie für weniger.\n\nGleicher Kontostand heißt nie gleiche Kaufkraft.\n\nWo hast du die Preise 2022 am stärksten gespürt?'),
     dict(thema='Inflation ohne Abbuchung (Destatis 2022)', feld='Geldentwertung', var='Story', frei_ab='2027-01-14', verwendet=None,
          text='In Venezuela stehen die Preise in Dollar. Das hat einen Grund.\n\nHier ist Krypto Alltag. Ich bezahle digital übers Internet.\nWer hier lebt, schaut zuerst auf die Währung.\n\nEine Währung ist so viel wert wie das, was sie kauft.\n\nIn welcher Währung denkst du beim Sparen?'),
+    dict(thema='Sparplan statt Timing', feld='Einstieg', var='These', frei_ab='2027-01-15', verwendet=None,
+         text='Den perfekten Kaufmoment gibt es. Erwischen wirst du ihn nie.\n\nEnde 2024 hab ich in Panik alles verkauft. Mein Gefühl hielt das für den richtigen Moment.\n\nEin fester Kauftag schlägt jedes Bauchgefühl.\n\nWartest du gerade auf den richtigen Moment?'),
+    dict(thema='Sparplan statt Timing', feld='Einstieg', var='Story', frei_ab='2027-01-15', verwendet=None,
+         text='Ein schlechter Tag, und alle meine Bitcoin waren verkauft.\n\nDas war Ende 2024. Kein Plan, nur Panik.\nHeute entscheidet bei mir ein System mit vier Schritten.\n\nGefühle sind gute Warner und schlechte Händler.\n\nWann hast du zuletzt aus einem Gefühl heraus gekauft oder verkauft?'),
+    dict(thema='Address Poisoning (68 Mio. $, CoinDesk 2024)', feld='Betrug', var='These', frei_ab='2027-01-15', verwendet=None,
+         text='Dein Verlauf ist kein Adressbuch. Betrüger schreiben mit.\n\nIm Mai 2024 gingen so 1.155 Wrapped Bitcoin an eine Doppelgänger-Adresse, rund 68 Mio. $ (Quelle: CoinDesk).\n\nEine kopierte Adresse ist erst geprüft, wenn jedes Zeichen stimmt.\n\nWie viele Zeichen prüfst du vor dem Senden?'),
+    dict(thema='Address Poisoning (68 Mio. $, CoinDesk 2024)', feld='Betrug', var='Story', frei_ab='2027-01-15', verwendet=None,
+         text='Sah echt aus. Hat mich 70.000 $ gekostet.\n\nBei mir war es eine Wallet-App, die echt aussah. Den Anbieter gab es als Handy-App nie.\nBei Address Poisoning ist es eine Adresse, die echt aussieht.\n\nWas echt aussieht, hat der Betrüger so gebaut.\n\nWorauf verlässt du dich, bevor du Krypto sendest?'),
 ]
 
 if __name__ == '__main__':
