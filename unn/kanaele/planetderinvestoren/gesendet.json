@@ -1073,5 +1073,10 @@
     "file": "pdi-20261225T110508Z-tokio-inflation-3-1.json",
     "message_id": 4034,
     "sent_at": "2026-12-25T11:06:03.398026+00:00"
+  },
+  "2026-12-25-bitcoin-50000-shorts-liquidiert": {
+    "file": "pdi-20261225T120559Z-bitcoin-50000-shorts-liquidiert.json",
+    "message_id": 4035,
+    "sent_at": "2026-12-25T12:06:46.773154+00:00"
   }
 }
