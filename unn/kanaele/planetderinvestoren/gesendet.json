@@ -1078,5 +1078,10 @@
     "file": "pdi-20261225T120559Z-bitcoin-50000-shorts-liquidiert.json",
     "message_id": 4035,
     "sent_at": "2026-12-25T12:06:46.773154+00:00"
+  },
+  "2026-12-25-bytedance-ki-chef-wu-geht": {
+    "file": "pdi-20261225T131037Z-bytedance-ki-chef-wu-geht.json",
+    "message_id": 4036,
+    "sent_at": "2026-12-25T13:11:34.517073+00:00"
   }
 }
