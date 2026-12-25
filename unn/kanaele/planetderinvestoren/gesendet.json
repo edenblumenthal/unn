@@ -1048,5 +1048,10 @@
     "file": "pdi-20261225T060514Z-nikkei-weihnachten-minus-06.json",
     "message_id": 4029,
     "sent_at": "2026-12-25T06:08:23.309244+00:00"
+  },
+  "2026-12-25-bitcoin-optionsverfall-10-mrd": {
+    "file": "pdi-20261225T070537Z-bitcoin-optionsverfall-10-mrd.json",
+    "message_id": 4030,
+    "sent_at": "2026-12-25T07:09:39.800446+00:00"
   }
 }
