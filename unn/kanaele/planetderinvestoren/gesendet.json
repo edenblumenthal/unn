@@ -1058,5 +1058,10 @@
     "file": "pdi-20261225T080536Z-bitcoin-weihnachten-minus-43.json",
     "message_id": 4031,
     "sent_at": "2026-12-25T08:06:46.532570+00:00"
+  },
+  "2026-12-25-bitcoin-etf-zufluss-281-mio": {
+    "file": "pdi-20261225T091042Z-bitcoin-etf-zufluss-281-mio.json",
+    "message_id": 4032,
+    "sent_at": "2026-12-25T09:12:01.628083+00:00"
   }
 }
