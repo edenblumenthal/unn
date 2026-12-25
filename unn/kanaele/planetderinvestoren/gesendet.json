@@ -1023,5 +1023,10 @@
     "file": "pdi-20261225T020544Z-ki-agenten-51-us-behoerden.json",
     "message_id": 4023,
     "sent_at": "2026-12-25T02:07:57.834658+00:00"
+  },
+  "2026-12-25-new-york-rechenzentren-gesetz": {
+    "file": "pdi-20261225T020546Z-new-york-rechenzentren-gesetz.json",
+    "message_id": 4024,
+    "sent_at": "2026-12-25T02:12:03.886613+00:00"
   }
 }
