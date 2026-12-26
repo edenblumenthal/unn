@@ -1148,5 +1148,10 @@
     "file": "pdi-20261226T140543Z-esmt-chiphersteller-cyberangriff.json",
     "message_id": 4050,
     "sent_at": "2026-12-26T14:06:58.939150+00:00"
+  },
+  "2026-12-26-rogers-cyberangriff-kundendaten": {
+    "file": "pdi-20261226T150534Z-rogers-cyberangriff-kundendaten.json",
+    "message_id": 4051,
+    "sent_at": "2026-12-26T15:07:59.903751+00:00"
   }
 }
