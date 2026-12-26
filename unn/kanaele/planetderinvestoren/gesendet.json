@@ -1133,5 +1133,10 @@
     "file": "pdi-20261226T080518Z-tepco-verkauft-bitcoin-mining.json",
     "message_id": 4046,
     "sent_at": "2026-12-26T08:06:53.385729+00:00"
+  },
+  "2026-12-26-korea-banken-ki-hack-68000": {
+    "file": "pdi-20261226T100542Z-korea-banken-ki-hack-68000.json",
+    "message_id": 4047,
+    "sent_at": "2026-12-26T10:09:25.844303+00:00"
   }
 }
