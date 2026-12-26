@@ -313,5 +313,10 @@
     "file": "gs-20261226T152429Z-studie-lebenszufriedenheit-sterberisiko.json",
     "message_id": 8774,
     "sent_at": "2026-12-26T15:28:25.017872+00:00"
+  },
+  "2026-12-26-studie-darm-vagusnerv-gedaechtnis": {
+    "file": "gs-20261226T182501Z-studie-darm-vagusnerv-gedaechtnis.json",
+    "message_id": 8775,
+    "sent_at": "2026-12-26T18:27:53.063144+00:00"
   }
 }
