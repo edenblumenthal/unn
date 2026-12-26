@@ -1138,5 +1138,10 @@
     "file": "pdi-20261226T100542Z-korea-banken-ki-hack-68000.json",
     "message_id": 4047,
     "sent_at": "2026-12-26T10:09:25.844303+00:00"
+  },
+  "2026-12-26-kryptomarkt-1-81-billionen": {
+    "file": "pdi-20261226T110557Z-kryptomarkt-1-81-billionen.json",
+    "message_id": 4048,
+    "sent_at": "2026-12-26T11:06:39.035608+00:00"
   }
 }
