@@ -1153,5 +1153,10 @@
     "file": "pdi-20261226T150534Z-rogers-cyberangriff-kundendaten.json",
     "message_id": 4051,
     "sent_at": "2026-12-26T15:07:59.903751+00:00"
+  },
+  "2026-12-26-nordkorea-ki-hacker-400-mio": {
+    "file": "pdi-20261226T170603Z-nordkorea-ki-hacker-400-mio.json",
+    "message_id": 4052,
+    "sent_at": "2026-12-26T17:06:19.015022+00:00"
   }
 }
