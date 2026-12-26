@@ -1101,5 +1101,10 @@
     "file": "unn-20261225T235310Z.json",
     "message_id": 30947,
     "sent_at": "2026-12-25T23:53:42.748407+00:00"
+  },
+  "2026-12-26-kiew-infrastruktur-strom-wasser-ausfall": {
+    "file": "unn-20261226T005423Z.json",
+    "message_id": 30948,
+    "sent_at": "2026-12-26T00:58:24.524639+00:00"
   }
 }
