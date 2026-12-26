@@ -335,6 +335,21 @@ PINS = {
          vz_num('3 Tage', 'vom Auszahlungsstopp bis zur Insolvenz bei FTX'),
          ['Börse nur zum Kaufen', 'Langfristiges in eigene Wallet', '12 Wörter nur offline', 'Auszahlung erst klein testen'],
          'Speichern vor der Einzahlung', size='', marks='num')),
+    '161': dict(nr=161, datum='02.01.2027', pinnwand='Krypto-Betrug erkennen', uhrzeit='11:37', format='Karte', farbe='schwarz',
+      titel='Krypto Wallet Adresse kopiert? 68 Mio. $ an eine Fälschung (CoinDesk), 3 Regeln vor dem Senden',
+      beschreibung='Eine Krypto Wallet Adresse sieht schnell richtig aus. Im Mai 2024 gingen so 1.155 Wrapped Bitcoin, rund 68 Mio. $, an eine gefälschte Adresse. Vorne und hinten glich sie der echten in je sechs Zeichen (Quelle: CoinDesk, 03.05.2024). Ich hab 70.000 $ an eine Wallet-App verloren, die echt aussah. Seitdem reicht mir echt aussehen nie mehr. Die drei Regeln im Bild gehören vor jede Überweisung. Mehr im kostenlosen Training über den Link.',
+      alt='Krypto Wallet Adresse: Karte mit 6 + 6 Zeichen einer gefälschten Adresse, darunter drei Regeln vor dem Senden.',
+      bau=lambda: pin2('', 'Adresse kopiert? <em>68 Mio. $</em> an eine Fälschung',
+         vz_card('6 + 6 Zeichen', 'vorne und hinten gleich, die Mitte gefälscht'),
+         ['Nie aus dem Verlauf kopieren', 'Adresse frisch von der Quelle', 'Auch die Mitte vergleichen'],
+         'Speichern, bevor du das nächste Mal Krypto sendest', size='sm')),
+    '162': dict(nr=162, datum='02.01.2027', pinnwand='Bitcoin sicher aufbewahren', uhrzeit='20:18', format='Foto', farbe='schwarz',
+      titel='Seed-Phrase aufbewahren: 4 Regeln für deine 12 Wörter (wer sie kennt, hat dein Geld)',
+      beschreibung='Deine Seed-Phrase, meist 12 Wörter, ist der Generalschlüssel zu deiner Wallet. Wo sie liegt, entscheidet über dein Geld. In der Community eines Mining-Anbieters wollte ein Anrufer meine Seed-Phrase zum „Synchronisieren“. Ich gab ihm zwölf ausgedachte Wörter. Er rastete aus. Die vier Regeln im Bild sind zum Nachschlagen gedacht. Wie ich meine Wallet heute aufbaue, zeige ich im kostenlosen Training über den Link.',
+      alt='Seed-Phrase: Foto von Chris, darüber vier Regeln, wo deine 12 Wörter sicher liegen.',
+      bau=lambda: pin2('', 'Seed-Phrase: <em>4 Regeln</em> für deine 12 Wörter', '',
+         ['Nur auf Papier, offline', 'Nie als Foto im Handy', 'Nie in Cloud oder Mail', 'Niemand fragt sie je ab'],
+         'Kostenloses Training: chrisalcatrez.de', size='sm', photo=True)),
 }
 
 
