@@ -1143,5 +1143,10 @@
     "file": "pdi-20261226T110557Z-kryptomarkt-1-81-billionen.json",
     "message_id": 4048,
     "sent_at": "2026-12-26T11:06:39.035608+00:00"
+  },
+  "2026-12-26-esmt-chiphersteller-cyberangriff": {
+    "file": "pdi-20261226T140543Z-esmt-chiphersteller-cyberangriff.json",
+    "message_id": 4050,
+    "sent_at": "2026-12-26T14:06:58.939150+00:00"
   }
 }
