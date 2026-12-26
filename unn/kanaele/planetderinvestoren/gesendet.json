@@ -1168,5 +1168,10 @@
     "file": "pdi-20261226T190605Z-bitcoin-dezember-minus-17.json",
     "message_id": 4054,
     "sent_at": "2026-12-26T19:08:38.958534+00:00"
+  },
+  "2026-12-26-china-droht-wegen-ki-chip-gesetz": {
+    "file": "pdi-20261226T230538Z-china-droht-wegen-ki-chip-gesetz.json",
+    "message_id": 4055,
+    "sent_at": "2026-12-26T23:09:30.090576+00:00"
   }
 }
