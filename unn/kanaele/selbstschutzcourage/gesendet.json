@@ -203,5 +203,10 @@
     "file": "ssc-20261226T071038Z-lage-lesen-fahrdienst-einsteigen.json",
     "message_id": 67,
     "sent_at": "2026-12-26T07:14:01.839461+00:00"
+  },
+  "2026-12-26-gedankenspiel-park-joggen-begleiter": {
+    "file": "ssc-20261226T111058Z-gedankenspiel-park-joggen-begleiter.json",
+    "message_id": 68,
+    "sent_at": "2026-12-26T11:14:55.251087+00:00"
   }
 }
