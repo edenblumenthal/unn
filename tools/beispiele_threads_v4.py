@@ -31,7 +31,7 @@ MUSTER = [
 RESERVE = [
     dict(thema='Köder-Wallet mit öffentlicher Seed-Phrase', feld='Betrug', var='These', frei_ab='2027-01-02', verwendet=None,
          text='Wer eine Seed-Phrase verschenkt, verschenkt kein Geld.\n\nIn zwei fremden Wallets lag fünfstellig USDT. Ich zahlte jeweils rund 10 $ in TRX ein. Nach Minuten weg, mehrmals.\n\nGeschenktes Guthaben ist der Köder, die Gebühr die Beute.\n\nWürdest du in eine fremde Wallet einzahlen?'),
-    dict(thema='Köder-Wallet mit öffentlicher Seed-Phrase', feld='Betrug', var='Story', frei_ab='2027-01-02', verwendet=None,
+    dict(thema='Köder-Wallet mit öffentlicher Seed-Phrase', feld='Betrug', var='Story', frei_ab='2027-01-02', verwendet='2027-01-02',
          text='Ein Kommentar unter meinem Video: „Hier die Seed-Phrase.“ Ich hab sie eingegeben.\n\nFünfstellig USDT, nur das TRX zum Abheben fehlte. Rund 10 $ rein. Minuten später leer.\n\nFremdes Guthaben hat immer einen fremden Besitzer.\n\nHast du so einen Kommentar schon mal gesehen?'),
     dict(thema='Rückhol-Betrug nach Verlust (Thomas)', feld='Betrug', var='These', frei_ab='2027-01-02', verwendet=None,
          text='Nach dem ersten Betrug kommt der zweite, als Hilfe verkleidet.\n\nThomas (Name geändert) verlor rund 40.000 $. Danach schrieben ihm eine Kanzlei, ein „BaFin Team“ und ein „Blockchain Support“.\n\nWer Geld zurückverspricht, will zuerst neues.\n\nKennst du jemanden, dem das passiert ist?'),
@@ -141,6 +141,10 @@ RESERVE = [
          text='Dein Verlauf ist kein Adressbuch. Betrüger schreiben mit.\n\nIm Mai 2024 gingen so 1.155 Wrapped Bitcoin an eine Doppelgänger-Adresse, rund 68 Mio. $ (Quelle: CoinDesk).\n\nEine kopierte Adresse ist erst geprüft, wenn jedes Zeichen stimmt.\n\nWie viele Zeichen prüfst du vor dem Senden?'),
     dict(thema='Address Poisoning (68 Mio. $, CoinDesk 2024)', feld='Betrug', var='Story', frei_ab='2027-01-15', verwendet=None,
          text='Sah echt aus. Hat mich 70.000 $ gekostet.\n\nBei mir war es eine Wallet-App, die echt aussah. Den Anbieter gab es als Handy-App nie.\nBei Address Poisoning ist es eine Adresse, die echt aussieht.\n\nWas echt aussieht, hat der Betrüger so gebaut.\n\nWorauf verlässt du dich, bevor du Krypto sendest?'),
+    dict(thema='Schwankungen aushalten (Bitcoin 2021/22)', feld='Psychologie', var='These', frei_ab='2027-01-16', verwendet=None,
+         text='Wer nur steigende Kurse aushält, hält keine Kurse aus.\n\nBitcoin fiel von fast 69.000 $ Ende 2021 auf unter 16.000 $ ein Jahr später (Quellen: CNBC, Decrypt).\n\nEin eingeplanter Absturz ist ein Termin.\n\nWie gehst du mit einem Minus von 50 % um?'),
+    dict(thema='Schwankungen aushalten (Bitcoin 2021/22)', feld='Psychologie', var='Story', frei_ab='2027-01-16', verwendet=None,
+         text='Ende 2024: alle Bitcoin verkauft. Grund: Panik.\n\nDer Kurs schwankte, und ich hatte keinen Plan dafür.\nHeute entscheidet ein System mit vier Schritten, auf Jahre angelegt.\n\nWer Schwankungen einplant, muss in Panik nichts entscheiden.\n\nWas hat dich bei einem Minus schon mal nervös gemacht?'),
 ]
 
 if __name__ == '__main__':

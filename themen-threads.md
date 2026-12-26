@@ -32,3 +32,5 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 26 | 31.12.2026 19:08 | Statement | Inflation ohne Abbuchung (Destatis 2022) |  | Geldentwertung | These | Zahlen: Rotation
 - 27 | 01.01.2027 09:11 | Frage an die Zielgruppe | Sparplan statt Timing |  | Einstieg | Frage | Zahlen: Stellschraube merkmal=Frage im Text
 - 28 | 01.01.2027 18:47 | Thread | Address Poisoning (68 Mio. $, CoinDesk 2024) |  | Betrug | Fall | Zahlen: Rotation · eigene Antworten 5
+- 29 | 02.01.2027 09:38 | Meme | Schwankungen aushalten (Bitcoin 2021/22, CNBC/Decrypt) | threads/t-29.png | Psychologie | Fall | Zahlen: Stellschraube merkmal=Frage im Text
+- 30 | 02.01.2027 19:13 | Geschichte | Köder-Wallet mit öffentlicher Seed-Phrase |  | Betrug | Story | Zahlen: Rotation
