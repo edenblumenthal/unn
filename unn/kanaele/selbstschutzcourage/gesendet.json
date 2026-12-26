@@ -213,5 +213,10 @@
     "file": "ssc-20261226T161052Z-so-funktioniert-es-grobe-bewegungen.json",
     "message_id": 69,
     "sent_at": "2026-12-26T16:13:19.557610+00:00"
+  },
+  "2026-12-26-danach-verletzungen-sichern": {
+    "file": "ssc-20261226T191041Z-danach-verletzungen-sichern.json",
+    "message_id": 70,
+    "sent_at": "2026-12-26T19:12:49.220013+00:00"
   }
 }
