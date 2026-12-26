@@ -6,7 +6,7 @@ Neue Texte als weiteren POSTS-Eintrag anhaengen. Neu geschrieben am 12.12.2026.
 Rendern: python3 tools/beispiele_v2.py [Nummer]
 """
 import sys
-from gen import s_hook, s_point, s_proof, s_memo, s_cta, build, sheet, check_text
+from gen import s_hook, s_point, s_proof, s_memo, s_cta, build, sheet, check_text, s_flow
 
 POSTS = {
     17: dict(format='Schritt-für-Schritt-Anleitung', thema='So funktioniert mein System',
@@ -478,6 +478,49 @@ POSTS[14] = dict(
              'Keine Coin-Empfehlung, keine Kursprognose. Für jeden Krypto-Anfänger, der in Gruppen unterwegs ist und sich vor Betrug an Wallet und Börse schützen will.\n\n'
              + _CTA14 + '\n\n' + _HT7))
 
+
+
+# Beitrag 15 (Lauf vom 26.12.2026): Visueller Post, Ablauf mit Pfeilen, Peters Fall (Fake-Trading über Instagram-Werbung)
+_CTA15 = 'Schick das jemandem, der auf Instagram Werbung für ein Nebeneinkommen sieht.'
+_STEPS15 = [
+    ('Werbung auf Instagram: gute Gewinne, Nebeneinkommen.', 'Gewinn wird versprochen, bevor du etwas verstehst.'),
+    ('Für gut 250 € wird sein Handelskonto „aktiviert“.', 'Du zahlst, bevor du einen echten Anbieter siehst.'),
+    ('„Laura“ ruft mehrmals am Tag an und handelt für ihn.', 'Eine Fremde entscheidet über dein Geld.'),
+    ('Für ein Angebot über 10.000 € will sie 5.000 € privat dazulegen. Peter holt 5.000 € Bargeld von der Kreditkarte.', 'Jemand legt angeblich Geld dazu, damit du mehr einzahlst.'),
+    ('Das Konto zeigt 83.000 €. Ausgezahlt werden 5 €.', 'Eine Zahl auf dem Bildschirm ist kein Geld.'),
+]
+POSTS[15] = dict(
+    format='Visueller Post',
+    thema='Ablauf mit Pfeilen: Peter, 250 € rein, 83.000 € auf dem Bildschirm, 5 € raus, 5 Schritte mit Warnsignal (Fake-Trading über Instagram-Werbung)',
+    slides=lambda: [s_flow('250 € rein. 83.000 € auf dem Bildschirm. <em>5 € raus.</em>', _STEPS15,
+                           foot='Schaden laut Peters Anzeige: rund 62.000 €.',
+                           source='Peter, Name geändert. Fall aus meiner Community, anonym und mit Zustimmung.',
+                           cta=_CTA15)],
+    alt=['Ablauf mit Pfeilen: 250 Euro rein, 83.000 Euro auf dem Bildschirm, 5 Euro raus. Peters Weg in fünf Schritten, je mit Warnsignal. '
+         '1. Werbung auf Instagram mit guten Gewinnen und Nebeneinkommen, Warnsignal: Gewinn wird versprochen, bevor du etwas verstehst. '
+         '2. Für gut 250 Euro wird sein Handelskonto aktiviert, Warnsignal: Du zahlst, bevor du einen echten Anbieter siehst. '
+         '3. Laura ruft mehrmals am Tag an und handelt für ihn, Warnsignal: Eine Fremde entscheidet über dein Geld. '
+         '4. Für ein Angebot über 10.000 Euro will sie 5.000 Euro privat dazulegen, Peter holt 5.000 Euro Bargeld von der Kreditkarte, Warnsignal: Jemand legt angeblich Geld dazu, damit du mehr einzahlst. '
+         '5. Das Konto zeigt 83.000 Euro, ausgezahlt werden 5 Euro, Warnsignal: Eine Zahl auf dem Bildschirm ist kein Geld. '
+         'Schaden laut Peters Anzeige rund 62.000 Euro. Peter, Name geändert. ' + _CTA15],
+    caption=('Fünf Schritte. Jeder sah nach Gewinn aus.\n\n'
+             'Peter (Name geändert) hat mir seinen Fall erzählt. Er ist anonym und mit seiner Zustimmung hier. So lief er ab:\n\n'
+             '1. Eine Werbung auf Instagram. Gute Gewinne, ein Nebeneinkommen.\n'
+             '2. Für gut 250 € wird sein Handelskonto „aktiviert“.\n'
+             '3. „Laura“, angeblich zehn Jahre Erfahrung und Abteilungsleiterin, ruft mehrmals am Tag an. Sie handelt für ihn.\n'
+             '4. Für ein Sechs-Monats-Angebot über 10.000 € will sie 5.000 € privat dazulegen. Peter holt 5.000 € als Bargeld von der Kreditkarte.\n'
+             '5. Sein Konto zeigt 83.000 €. Ausgezahlt werden 5 €.\n\n'
+             'Danach wurde es schlimmer. Statt einer Auszahlung landete Geld von Fremden auf seinem Girokonto. Das sollte er über eine Krypto-Börse an ein „Sicherheitskonto“ weiterschicken. Drei seiner Girokonten wurden geschlossen. Sein Schaden laut Anzeige: rund 62.000 €, einschließlich Forderungen aus zurückgebuchten Zahlungen.\n\n'
+             'Die Warnsignale, Schritt für Schritt:\n'
+             '– Gewinn wird versprochen, bevor du etwas verstehst\n'
+             '– Du zahlst, bevor du einen echten Anbieter siehst\n'
+             '– Eine Fremde handelt mit deinem Geld\n'
+             '– Jemand legt angeblich Geld dazu, damit du mehr einzahlst\n'
+             '– Eine Zahl auf dem Bildschirm ist kein Geld, erst die Auszahlung zählt\n\n'
+             'Ich kenne das Gefühl. Mir hat ein Betrüger auf Instagram vor der Auszahlung eine „Netzwerkgebühr“ abverlangt. Ich hab gezahlt. Die Auszahlung kam nie.\n\n'
+             'Keine Coin-Empfehlung, keine Anbieter-Empfehlung. Für jeden Krypto-Anfänger, der Bitcoin kaufen will und sich vor Betrug schützen möchte, bevor Geld auf eine Börse oder in eine Wallet geht.\n\n'
+             'An welchem Schritt wärst du ausgestiegen? Schreib die Zahl in die Kommentare.\n\n'
+             + _CTA15 + '\n\n' + _HT7))
 
 
 

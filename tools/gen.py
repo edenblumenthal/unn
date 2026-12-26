@@ -377,6 +377,37 @@ def s_bingo(title, cells, cta='', label='', cols=3):
     return _slide(inner + '</div>', 'bingo')
 
 
+_DOWN = ('<svg viewBox="0 0 24 40" style="width:calc(22px*var(--k));height:calc(30px*var(--k));display:block;flex:none;'
+         'margin:calc(8px*var(--k)) 0 calc(8px*var(--k)) calc(29px*var(--k))"><path d="M12 2v32M4 26l8 9 8-9" fill="none" '
+         'stroke="#9C9C96" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
+
+def s_flow(title, steps, foot='', cta='', label='', source=''):
+    """Ablauf mit Pfeilen (Visueller Post): steps = [(Schritt, Warnsignal), ...], 4 bis 6 Schritte.
+    Schritt in Montserrat, Warnsignal klein in Libre Baskerville darunter; Pfeile zwischen den Schritten."""
+    rows = []
+    for i, (st, warn) in enumerate(steps, 1):
+        r = ('<div class="chk" style="display:flex;gap:calc(26px*var(--k));align-items:flex-start">'
+             '<div class="m" style="flex:none;width:calc(80px*var(--k));height:calc(80px*var(--k));border:2px solid #2b2b28;'
+             'border-radius:50%%;display:flex;align-items:center;justify-content:center;font-weight:800;'
+             'font-size:calc(36px*var(--k));color:var(--tx)">%d</div><div style="flex:1">'
+             '<div class="m" style="font-weight:700;font-size:calc(34px*var(--k));line-height:1.22;color:var(--tx)">%s</div>'
+             % (i, re.sub(r'(\d) (€|\$)', '\\1\u00a0\\2', esc(st))))
+        if warn:
+            r += ('<div style="font-size:calc(27px*var(--k));line-height:1.35;color:var(--sub);margin-top:calc(8px*var(--k))">'
+                  'Warnsignal: %s</div>' % esc(warn))
+        rows.append(r + '</div></div>')
+    inner = (_label(label) + '<div class="grow"><div class="h1 chk" style="font-size:calc(%dpx*var(--k));margin-bottom:calc(40px*var(--k))">%s</div>'
+             % (_fs(title, 66, 50, 20, 70), esc(title)) + _DOWN.join(rows))
+    if foot:
+        inner += '<div class="p chk" style="font-size:calc(32px*var(--k));margin-top:calc(34px*var(--k));color:var(--tx)">%s</div>' % esc(foot)
+    if source:
+        inner += '<div class="src chk">%s</div>' % esc(source)
+    if cta:
+        inner += '<div class="m chk" style="font-weight:700;color:var(--acc);font-size:calc(32px*var(--k));margin-top:calc(30px*var(--k))">%s</div>' % esc(cta)
+    return _slide(inner + '</div>', 'flow')
+
+
 def s_question(question, kicker='Hand aufs Herz', cta='', label=''):
     """Frage an die Zielgruppe als Einzelbild."""
     inner = (_label(label) + '<div class="grow"><div class="m chk" style="font-weight:800;color:var(--acc);font-size:calc(46px*var(--k));'
