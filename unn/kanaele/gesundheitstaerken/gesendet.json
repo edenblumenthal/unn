@@ -308,5 +308,10 @@
     "file": "gs-20261226T123514Z-alltag-intervallfasten-entzuendung-bilanz.json",
     "message_id": 8771,
     "sent_at": "2026-12-26T12:36:39.547522+00:00"
+  },
+  "2026-12-26-studie-lebenszufriedenheit-sterberisiko": {
+    "file": "gs-20261226T152429Z-studie-lebenszufriedenheit-sterberisiko.json",
+    "message_id": 8774,
+    "sent_at": "2026-12-26T15:28:25.017872+00:00"
   }
 }
