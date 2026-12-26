@@ -1,1 +1,1 @@
-2026-12-26T05:08:12.609206+00:00 | 2026-12-26-bitcoin-wochenbilanz-kw52-plus-6-64 | message_id=4045
+2026-12-26T08:06:53.385729+00:00 | 2026-12-26-tepco-verkauft-bitcoin-mining | message_id=4046

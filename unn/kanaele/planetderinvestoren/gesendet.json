@@ -1128,5 +1128,10 @@
     "file": "pdi-20261226T050550Z-bitcoin-wochenbilanz-kw52-plus-6-64.json",
     "message_id": 4045,
     "sent_at": "2026-12-26T05:08:12.609206+00:00"
+  },
+  "2026-12-26-tepco-verkauft-bitcoin-mining": {
+    "file": "pdi-20261226T080518Z-tepco-verkauft-bitcoin-mining.json",
+    "message_id": 4046,
+    "sent_at": "2026-12-26T08:06:53.385729+00:00"
   }
 }
