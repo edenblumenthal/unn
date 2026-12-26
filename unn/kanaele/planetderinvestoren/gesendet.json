@@ -1118,5 +1118,10 @@
     "file": "pdi-20261225T230525Z-musk-grok-3-6-billionen-training.json",
     "message_id": 4043,
     "sent_at": "2026-12-25T23:06:35.826572+00:00"
+  },
+  "2026-12-26-charles-weihnachten-technologie-warnung": {
+    "file": "pdi-20261226T000517Z-charles-weihnachten-technologie-warnung.json",
+    "message_id": 4044,
+    "sent_at": "2026-12-26T00:07:46.075468+00:00"
   }
 }
