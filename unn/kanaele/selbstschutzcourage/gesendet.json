@@ -198,5 +198,10 @@
     "file": "ssc-20261225T191049Z-gedankenspiel-auto-scheibe-klopfen.json",
     "message_id": 66,
     "sent_at": "2026-12-25T19:14:08.233301+00:00"
+  },
+  "2026-12-26-lage-lesen-fahrdienst-einsteigen": {
+    "file": "ssc-20261226T071038Z-lage-lesen-fahrdienst-einsteigen.json",
+    "message_id": 67,
+    "sent_at": "2026-12-26T07:14:01.839461+00:00"
   }
 }
