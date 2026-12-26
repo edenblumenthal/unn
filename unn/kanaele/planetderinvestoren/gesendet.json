@@ -1123,5 +1123,10 @@
     "file": "pdi-20261226T000517Z-charles-weihnachten-technologie-warnung.json",
     "message_id": 4044,
     "sent_at": "2026-12-26T00:07:46.075468+00:00"
+  },
+  "2026-12-26-bitcoin-wochenbilanz-kw52-plus-6-64": {
+    "file": "pdi-20261226T050550Z-bitcoin-wochenbilanz-kw52-plus-6-64.json",
+    "message_id": 4045,
+    "sent_at": "2026-12-26T05:08:12.609206+00:00"
   }
 }
