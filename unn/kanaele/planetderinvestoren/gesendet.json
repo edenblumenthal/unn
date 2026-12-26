@@ -1158,5 +1158,10 @@
     "file": "pdi-20261226T170603Z-nordkorea-ki-hacker-400-mio.json",
     "message_id": 4052,
     "sent_at": "2026-12-26T17:06:19.015022+00:00"
+  },
+  "2026-12-26-bescom-lockbit-ransomware": {
+    "file": "pdi-20261226T180522Z-bescom-lockbit-ransomware.json",
+    "message_id": 4053,
+    "sent_at": "2026-12-26T18:07:28.393043+00:00"
   }
 }
