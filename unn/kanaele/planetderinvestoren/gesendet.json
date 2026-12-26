@@ -1163,5 +1163,10 @@
     "file": "pdi-20261226T180522Z-bescom-lockbit-ransomware.json",
     "message_id": 4053,
     "sent_at": "2026-12-26T18:07:28.393043+00:00"
+  },
+  "2026-12-26-bitcoin-dezember-minus-17": {
+    "file": "pdi-20261226T190605Z-bitcoin-dezember-minus-17.json",
+    "message_id": 4054,
+    "sent_at": "2026-12-26T19:08:38.958534+00:00"
   }
 }
