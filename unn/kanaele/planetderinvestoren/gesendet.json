@@ -1173,5 +1173,10 @@
     "file": "pdi-20261226T230538Z-china-droht-wegen-ki-chip-gesetz.json",
     "message_id": 4055,
     "sent_at": "2026-12-26T23:09:30.090576+00:00"
+  },
+  "2026-12-27-coinbase-hack-uebersteigt-q3-gewinn": {
+    "file": "pdi-20261227T000545Z-coinbase-hack-uebersteigt-q3-gewinn.json",
+    "message_id": 4056,
+    "sent_at": "2026-12-27T00:06:28.698940+00:00"
   }
 }
