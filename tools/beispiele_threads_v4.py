@@ -145,6 +145,14 @@ RESERVE = [
          text='Wer nur steigende Kurse aushält, hält keine Kurse aus.\n\nBitcoin fiel von fast 69.000 $ Ende 2021 auf unter 16.000 $ ein Jahr später (Quellen: CNBC, Decrypt).\n\nEin eingeplanter Absturz ist ein Termin.\n\nWie gehst du mit einem Minus von 50 % um?'),
     dict(thema='Schwankungen aushalten (Bitcoin 2021/22)', feld='Psychologie', var='Story', frei_ab='2027-01-16', verwendet=None,
          text='Ende 2024: alle Bitcoin verkauft. Grund: Panik.\n\nDer Kurs schwankte, und ich hatte keinen Plan dafür.\nHeute entscheidet ein System mit vier Schritten, auf Jahre angelegt.\n\nWer Schwankungen einplant, muss in Panik nichts entscheiden.\n\nWas hat dich bei einem Minus schon mal nervös gemacht?'),
+    dict(thema='Streuung mit vielen kleinen Coins (CoinGecko 2026)', feld='Einstieg', var='Fall', frei_ab='2027-01-17', verwendet=None,
+         text='Mehr als jeder zweite Token seit 2021 gilt als gescheitert. Quelle: CoinGecko.\n\nGezählt wurden Token, die seit 2021 gelistet wurden. Über die Hälfte davon handelt heute keiner mehr.\n\nEin Korb voller Lose bleibt ein Korb voller Lose.\n\nNach welchem Kriterium wählst du deine Coins aus?'),
+    dict(thema='Streuung mit vielen kleinen Coins (CoinGecko 2026)', feld='Einstieg', var='Story', frei_ab='2027-01-17', verwendet=None,
+         text='Mehrere kleine Coins im Depot. Jeder endete im Minus.\n\nGestreut fühlte sich das an. Verstanden hatte ich keinen davon.\n\nViele Coins ohne Verständnis sind viele Wetten.\n\nVon wie vielen deiner Coins kennst du die Macher?'),
+    dict(thema='Gier bei vier Griffen', feld='Psychologie', var='Fall', frei_ab='2027-01-17', verwendet=None,
+         text='Fünfstellig USDT in einer fremden Wallet. Gier zahlte die Gebühr.\n\nDie 12 Wörter standen öffentlich unter meinem Video. Ich loggte mich ein und zahlte rund 10 $ in TRX. Nach Minuten weg, mehrmals.\n\nFremdes Geld, das auf dich wartet, wartet auf deins.\n\nHättest du dich eingeloggt?'),
+    dict(thema='Gier bei vier Griffen', feld='Psychologie', var='These', frei_ab='2027-01-17', verwendet=None,
+         text='Gier fühlt sich an wie Mut. Sie kostet wie Leichtsinn.\n\nMein Memecoin war aufregend. Was dahintersteckt, wusste ich kaum. Das Geld war weg.\n\nWer sich beim Kauf mutig fühlt, prüft besser zweimal.\n\nWann hast du zuletzt aus Aufregung gekauft?'),
 ]
 
 if __name__ == '__main__':
