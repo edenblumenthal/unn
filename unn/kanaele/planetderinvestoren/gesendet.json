@@ -1238,5 +1238,10 @@
     "file": "pdi-20261227T160602Z-vodafone-cyberangriff.json",
     "message_id": 4068,
     "sent_at": "2026-12-27T16:06:35.745230+00:00"
+  },
+  "2026-12-27-google-gemini-krypto-schutz": {
+    "file": "pdi-20261227T170513Z-google-gemini-krypto-schutz.json",
+    "message_id": 4069,
+    "sent_at": "2026-12-27T17:07:19.826980+00:00"
   }
 }
