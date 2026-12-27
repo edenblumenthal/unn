@@ -1213,5 +1213,10 @@
     "file": "pdi-20261227T090548Z-zcash-top10-kw52-plus-19.json",
     "message_id": 4063,
     "sent_at": "2026-12-27T09:07:50.213274+00:00"
+  },
+  "2026-12-27-nz-polizei-hack-daten": {
+    "file": "pdi-20261227T100536Z-nz-polizei-hack-daten.json",
+    "message_id": 4064,
+    "sent_at": "2026-12-27T10:09:08.937212+00:00"
   }
 }
