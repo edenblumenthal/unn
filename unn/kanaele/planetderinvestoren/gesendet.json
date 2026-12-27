@@ -1198,5 +1198,10 @@
     "file": "pdi-20261227T060622Z-china-industriegewinne-november.json",
     "message_id": 4060,
     "sent_at": "2026-12-27T06:08:11.231146+00:00"
+  },
+  "2026-12-27-china-ki-hack-50-zahlungsdienste": {
+    "file": "pdi-20261227T070615Z-china-ki-hack-50-zahlungsdienste.json",
+    "message_id": 4061,
+    "sent_at": "2026-12-27T07:09:29.258725+00:00"
   }
 }
