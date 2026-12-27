@@ -350,6 +350,23 @@ PINS = {
       bau=lambda: pin2('', 'Seed-Phrase: <em>4 Regeln</em> für deine 12 Wörter', '',
          ['Nur auf Papier, offline', 'Nie als Foto im Handy', 'Nie in Cloud oder Mail', 'Niemand fragt sie je ab'],
          'Kostenloses Training: chrisalcatrez.de', size='sm', photo=True)),
+    '163': dict(nr=163, datum='03.01.2027', pinnwand='Krypto-Betrug erkennen', uhrzeit='11:42', format='Entscheidungsbaum', farbe='hell',
+  titel='Krypto Betrug erkennen: Online-Bekanntschaft will, dass du einzahlst? 3 Fragen gegen Love Scam',
+  beschreibung='Krypto Betrug erkennen fängt manchmal bei einer neuen Bekanntschaft im Netz an. Laut ESMA, EBA und EIOPA überreden Love-Scammer erst zu einer kleinen Einzahlung, damit ihr System echt wirkt (Quelle: Factsheet Crypto-Betrug). Mich hat ein Betrüger auf Instagram angeschrieben. Vor der Auszahlung wollte er eine „Netzwerkgebühr“. Ich hab gezahlt, die Auszahlung kam nie. Die drei Fragen im Bild sind für den nächsten Chat. Mehr im kostenlosen Training über den Link.',
+  alt='Krypto Betrug erkennen: Entscheidungsbaum mit drei Fragen, wenn eine Online-Bekanntschaft eine Einzahlung will.',
+  bau=lambda: pin2('light', 'Online-Bekanntschaft redet über Krypto? <em>3 Fragen</em>',
+     vz_flow(['Schlägt dein Kontakt eine App vor?', 'Sollst du erst klein einzahlen?', 'Will er ein gemeinsames Konto?'],
+             'Kein Ja. Trotzdem nur über eigene Wege kaufen.'),
+     [], 'Speichern für den nächsten Chat', size='sm')),
+    '164': dict(nr=164, datum='03.01.2027', pinnwand='Krypto-Betrug erkennen', uhrzeit='20:07', format='Echt gegen Fake', farbe='schwarz',
+  titel='Bitcoin verdoppeln per Giveaway? Echt oder Fake: 3 Zeichen, bevor du etwas sendest (ESMA)',
+  beschreibung='Bitcoin verdoppeln per Giveaway klingt nach Glück. Laut ESMA, EBA und EIOPA versprechen falsche Werbegeschenke, deine Kryptowerte zu verdoppeln, wenn du zuerst Geld sendest, oft im Post oder Livestream mit einem berühmten Namen (Quelle: Factsheet Crypto-Betrug). Ich hab 5.000 $ in einen Influencer-Coin gesteckt, weil ein bekanntes Gesicht ihn zeigte. Weg war das Geld. Ein bekanntes Gesicht beweist nichts. Der Vergleich im Bild ist nachgestellt. Mehr im kostenlosen Training über den Link.',
+  alt='Bitcoin verdoppeln: nachgestellter Vergleich, echte Aktion mit Haken, Fake-Giveaway mit Kreuzen und Stempel.',
+  bau=lambda: pin2('', 'Bitcoin verdoppeln? <em>Echt</em> oder Fake',
+     vz_vs2('Echte Aktion', ['Du sendest nie zuerst', 'Steht beim Anbieter selbst', 'Kein Countdown'],
+            'Fake-Giveaway', ['Erst senden, doppelt zurück', 'Livestream mit Promi', 'Nur 10 Minuten Zeit'],
+            stamp='Fake', note='Nachgestellt'),
+     [], 'Speichern vor dem nächsten Giveaway', size='sm')),
 }
 
 
