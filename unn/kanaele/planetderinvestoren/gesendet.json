@@ -1258,5 +1258,10 @@
     "file": "pdi-20261227T200533Z-vodafone-25000-kunden.json",
     "message_id": 4073,
     "sent_at": "2026-12-27T20:05:50.785197+00:00"
+  },
+  "2026-12-27-bitcoin-ueber-50000": {
+    "file": "pdi-20261227T210555Z-bitcoin-ueber-50000.json",
+    "message_id": 4074,
+    "sent_at": "2026-12-27T21:06:38.036657+00:00"
   }
 }
