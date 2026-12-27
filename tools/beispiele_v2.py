@@ -523,6 +523,32 @@ POSTS[15] = dict(
              + _CTA15 + '\n\n' + _HT7))
 
 
+# Beitrag 16 (Lauf vom 27.12.2026): Frage an die Zielgruppe, Gebühr vor Auszahlung (Instagram-Betrüger, Netzwerkgebühr)
+_CTA16 = 'Schreib Ja oder Nein in die Kommentare.'
+POSTS[16] = dict(
+    format='Frage an die Zielgruppe',
+    thema='Hand aufs Herz: Netzwerkgebühr gezahlt, 0 $ ausgezahlt, hättest du gezahlt? (Gebühr vor Auszahlung, Instagram-Betrüger, Verbraucherzentrale)',
+    slides=lambda: [_s_question('„Zahl erst die Netzwerkgebühr, dann kommt dein Gewinn.“ Ich hab gezahlt. Ausgezahlt: 0 $. Hättest du gezahlt?',
+                                cta=_CTA16, label='BETRUG ERKENNEN')],
+    alt=['Frage an die Zielgruppe, Hand aufs Herz: Zahl erst die Netzwerkgebühr, dann kommt dein Gewinn. '
+         'Ich hab gezahlt. Ausgezahlt: 0 Dollar. Hättest du gezahlt? ' + _CTA16],
+    caption=('Dein Gewinn ist da. Davor steht nur eine Gebühr.\n\n'
+             'So lief es bei mir. Ein Betrüger auf Instagram versprach mir eine Auszahlung. Vorher wollte er eine „Netzwerkgebühr“. '
+             'Ich hab gezahlt. Die Auszahlung kam nie.\n\n'
+             'Das ist kein Einzelfall. Die Verbraucherzentrale beschreibt genau diese Masche: Auszahlungen sind unmöglich oder werden an neue Einzahlungen gekoppelt, '
+             'um angebliche Steuern oder Gebühren zu begleichen. (Quelle: Verbraucherzentrale, Anlagebetrug über WhatsApp-Gruppen, Stand 17.09.2026)\n\n'
+             'Warum zahlt man trotzdem? Weil der Gewinn so nah aussieht. Neben der großen Zahl wirkt die Gebühr klein.\n\n'
+             'Daran erkennst du die Masche:\n'
+             '– Vor der Auszahlung sollst du zahlen: Gebühr, Steuer oder Freischaltung\n'
+             '– Die Gebühr soll extra kommen, statt vom Guthaben abgezogen zu werden\n'
+             '– Der Kontakt kam zu dir, über Instagram, WhatsApp oder eine Krypto-Gruppe\n\n'
+             'Meine Regel heute: Wer vor dem Auszahlen Geld will, zahlt nie aus.\n\n'
+             'Keine Coin-Empfehlung, keine Anbieter-Empfehlung. Für jeden Krypto-Anfänger, der Bitcoin kaufen will und sich vor Betrug schützen möchte, '
+             'bevor Geld auf eine Börse oder in eine Wallet geht.\n\n'
+             'Hand aufs Herz: Hättest du die Gebühr gezahlt? Ich frage, weil ich es getan hab.\n\n'
+             + _CTA16 + '\n\n' + _HT7))
+
+
 
 def render(n):
     p = POSTS[n]

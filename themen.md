@@ -18,3 +18,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ | <Format> | <Thema>`. Rotation: 1 Statemen
 - 13 | 31.12.2026 | Nischenmythos entlarven | Mythos: Krypto ist nur Betrug (unter 1 % laut Chainalysis, Betrug sitzt an App, Kontakt, Versprechen) | Zahlen: Rotation
 - 14 | 01.01.2027 | Erfolgsgeschichte | Damals – Heute: Admin im Coin-Projekt ohne Antwort vom Team, Fake-Account mit meinem Namen, heute ein eigenes System (Gruppen-Kontakte) | Zahlen: Rotation
 - 15 | 02.01.2027 | Visueller Post | Ablauf mit Pfeilen: Peter, 250 € rein, 83.000 € auf dem Bildschirm, 5 € raus, 5 Schritte mit Warnsignal (Fake-Trading über Instagram-Werbung) | Zahlen: Rotation
+- 16 | 03.01.2027 | Frage an die Zielgruppe | Hand aufs Herz: Netzwerkgebühr gezahlt, 0 $ ausgezahlt, hättest du gezahlt? (Gebühr vor Auszahlung, Instagram-Betrüger, Verbraucherzentrale) | Zahlen: Rotation
