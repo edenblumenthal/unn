@@ -1248,5 +1248,10 @@
     "file": "pdi-20261227T180530Z-openai-voller-bsd-beweis.json",
     "message_id": 4070,
     "sent_at": "2026-12-27T18:08:19.612313+00:00"
+  },
+  "2026-12-27-deepseek-moonshot-huawei-chips": {
+    "file": "pdi-20261227T190540Z-deepseek-moonshot-huawei-chips.json",
+    "message_id": 4071,
+    "sent_at": "2026-12-27T19:09:07.419769+00:00"
   }
 }
