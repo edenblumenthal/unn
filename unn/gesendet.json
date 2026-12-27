@@ -1196,5 +1196,10 @@
     "file": "unn-20261226T235329Z.json",
     "message_id": 30971,
     "sent_at": "2026-12-26T23:56:13.315029+00:00"
+  },
+  "2026-12-27-tel-aviv-ausschreitungen-74-verletzte-29-festnahmen": {
+    "file": "unn-20261227T005357Z.json",
+    "message_id": 30972,
+    "sent_at": "2026-12-27T00:56:55.628141+00:00"
   }
 }
