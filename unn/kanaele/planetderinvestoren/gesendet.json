@@ -1243,5 +1243,10 @@
     "file": "pdi-20261227T170513Z-google-gemini-krypto-schutz.json",
     "message_id": 4069,
     "sent_at": "2026-12-27T17:07:19.826980+00:00"
+  },
+  "2026-12-27-openai-voller-bsd-beweis": {
+    "file": "pdi-20261227T180530Z-openai-voller-bsd-beweis.json",
+    "message_id": 4070,
+    "sent_at": "2026-12-27T18:08:19.612313+00:00"
   }
 }
