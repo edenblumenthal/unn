@@ -1193,5 +1193,10 @@
     "file": "pdi-20261227T050518Z-bitcoin-49000-extreme-angst.json",
     "message_id": 4059,
     "sent_at": "2026-12-27T05:07:21.453303+00:00"
+  },
+  "2026-12-27-china-industriegewinne-november": {
+    "file": "pdi-20261227T060622Z-china-industriegewinne-november.json",
+    "message_id": 4060,
+    "sent_at": "2026-12-27T06:08:11.231146+00:00"
   }
 }
