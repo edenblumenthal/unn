@@ -1203,5 +1203,10 @@
     "file": "pdi-20261227T070615Z-china-ki-hack-50-zahlungsdienste.json",
     "message_id": 4061,
     "sent_at": "2026-12-27T07:09:29.258725+00:00"
+  },
+  "2026-12-27-bitcoin-mining-difficulty-minus-5-94": {
+    "file": "pdi-20261227T080522Z-bitcoin-mining-difficulty-minus-5-94.json",
+    "message_id": 4062,
+    "sent_at": "2026-12-27T08:06:38.068840+00:00"
   }
 }
