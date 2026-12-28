@@ -1303,5 +1303,10 @@
     "file": "pdi-20261228T100535Z-usa-angriff-kuba-havanna.json",
     "message_id": 4082,
     "sent_at": "2026-12-28T10:08:05.711299+00:00"
+  },
+  "2026-12-28-mt-gox-bewegt-34358-btc": {
+    "file": "pdi-20261228T110543Z-mt-gox-bewegt-34358-btc.json",
+    "message_id": 4084,
+    "sent_at": "2026-12-28T11:08:50.387100+00:00"
   }
 }
