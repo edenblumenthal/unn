@@ -1308,5 +1308,10 @@
     "file": "pdi-20261228T110543Z-mt-gox-bewegt-34358-btc.json",
     "message_id": 4084,
     "sent_at": "2026-12-28T11:08:50.387100+00:00"
+  },
+  "2026-12-28-nikkei-schliesst-unter-60000": {
+    "file": "pdi-20261228T120637Z-nikkei-schliesst-unter-60000.json",
+    "message_id": 4085,
+    "sent_at": "2026-12-28T12:09:39.411115+00:00"
   }
 }
