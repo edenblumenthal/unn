@@ -373,5 +373,10 @@
     "file": "gs-20261228T153018Z-studie-kaffee-biologische-alterung.json",
     "message_id": 8803,
     "sent_at": "2026-12-28T15:32:34.587472+00:00"
+  },
+  "2026-12-28-studie-selen-darmentzuendung": {
+    "file": "gs-20261228T182449Z-studie-selen-darmentzuendung.json",
+    "message_id": 8806,
+    "sent_at": "2026-12-28T18:28:57.482165+00:00"
   }
 }
