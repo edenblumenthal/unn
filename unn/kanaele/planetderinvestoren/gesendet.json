@@ -1293,5 +1293,10 @@
     "file": "pdi-20261228T070644Z-bitcoin-unter-48500.json",
     "message_id": 4080,
     "sent_at": "2026-12-28T07:08:06.447848+00:00"
+  },
+  "2026-12-28-weihnachts-krypto-hacks-rekord": {
+    "file": "pdi-20261228T080512Z-weihnachts-krypto-hacks-rekord.json",
+    "message_id": 4081,
+    "sent_at": "2026-12-28T08:09:24.748341+00:00"
   }
 }
