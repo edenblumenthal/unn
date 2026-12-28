@@ -1333,5 +1333,10 @@
     "file": "pdi-20261228T160556Z-chipaktien-fallen-exportgesetz.json",
     "message_id": 4090,
     "sent_at": "2026-12-28T16:09:44.602628+00:00"
+  },
+  "2026-12-28-krypto-liquidationen-313-mio": {
+    "file": "pdi-20261228T170527Z-krypto-liquidationen-313-mio.json",
+    "message_id": 4091,
+    "sent_at": "2026-12-28T17:07:05.212829+00:00"
   }
 }
