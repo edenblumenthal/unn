@@ -353,5 +353,10 @@
     "file": "gs-20261227T202357Z-alltag-durchschlafen-arbeit-ab-50.json",
     "message_id": 8789,
     "sent_at": "2026-12-27T20:26:07.625546+00:00"
+  },
+  "2026-12-28-studie-kohlekraft-feinstaub-alterung": {
+    "file": "gs-20261228T063604Z-studie-kohlekraft-feinstaub-alterung.json",
+    "message_id": 8794,
+    "sent_at": "2026-12-28T06:39:31.446070+00:00"
   }
 }
