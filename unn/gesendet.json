@@ -1326,5 +1326,10 @@
     "file": "unn-20261228T005304Z.json",
     "message_id": 31001,
     "sent_at": "2026-12-28T00:56:12.686883+00:00"
+  },
+  "2026-12-28-hisbollah-dahiyeh-schuhfabrik-brand": {
+    "file": "unn-20261228T025445Z.json",
+    "message_id": 31002,
+    "sent_at": "2026-12-28T02:58:06.256007+00:00"
   }
 }
