@@ -1268,5 +1268,10 @@
     "file": "pdi-20261227T230514Z-bitcoin-woche-plus-7.json",
     "message_id": 4075,
     "sent_at": "2026-12-27T23:08:23.322320+00:00"
+  },
+  "2026-12-28-trump-chip-exportgesetz-ohne-unterschrift": {
+    "file": "pdi-20261228T000554Z-trump-chip-exportgesetz.json",
+    "message_id": 4076,
+    "sent_at": "2026-12-28T00:09:22.212571+00:00"
   }
 }
