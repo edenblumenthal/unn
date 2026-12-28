@@ -1298,5 +1298,10 @@
     "file": "pdi-20261228T080512Z-weihnachts-krypto-hacks-rekord.json",
     "message_id": 4081,
     "sent_at": "2026-12-28T08:09:24.748341+00:00"
+  },
+  "2026-12-28-usa-angriff-kuba-havanna": {
+    "file": "pdi-20261228T100535Z-usa-angriff-kuba-havanna.json",
+    "message_id": 4082,
+    "sent_at": "2026-12-28T10:08:05.711299+00:00"
   }
 }
