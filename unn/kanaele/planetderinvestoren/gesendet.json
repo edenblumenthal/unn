@@ -1368,5 +1368,10 @@
     "file": "pdi-20261228T220526Z-wall-street-schluss-kuba.json",
     "message_id": 4097,
     "sent_at": "2026-12-28T22:06:35.255930+00:00"
+  },
+  "2026-12-28-lausanne-cyberangriff": {
+    "file": "pdi-20261228T230539Z-lausanne-cyberangriff.json",
+    "message_id": 4098,
+    "sent_at": "2026-12-28T23:08:03.073887+00:00"
   }
 }
