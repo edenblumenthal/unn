@@ -1313,5 +1313,10 @@
     "file": "pdi-20261228T120637Z-nikkei-schliesst-unter-60000.json",
     "message_id": 4085,
     "sent_at": "2026-12-28T12:09:39.411115+00:00"
+  },
+  "2026-12-28-china-banken-cyber-budget": {
+    "file": "pdi-20261228T130539Z-china-banken-cyber-budget.json",
+    "message_id": 4086,
+    "sent_at": "2026-12-28T13:06:29.368732+00:00"
   }
 }
