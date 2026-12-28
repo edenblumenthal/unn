@@ -1323,5 +1323,10 @@
     "file": "pdi-20261228T140544Z-ethereum-1533-dollar.json",
     "message_id": 4088,
     "sent_at": "2026-12-28T14:07:21.967650+00:00"
+  },
+  "2026-12-28-strategy-kaufpause-strc": {
+    "file": "pdi-20261228T150616Z-strategy-kaufpause-strc.json",
+    "message_id": 4089,
+    "sent_at": "2026-12-28T15:08:11.487685+00:00"
   }
 }
