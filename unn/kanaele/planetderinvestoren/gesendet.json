@@ -1283,5 +1283,10 @@
     "file": "pdi-20261228T050620Z-mistral-vibe-sandbox-einbruch.json",
     "message_id": 4078,
     "sent_at": "2026-12-28T05:10:04.619604+00:00"
+  },
+  "2026-12-28-asien-boersen-chip-gesetz": {
+    "file": "pdi-20261228T060547Z-asien-boersen-chip-gesetz.json",
+    "message_id": 4079,
+    "sent_at": "2026-12-28T06:06:57.300586+00:00"
   }
 }
