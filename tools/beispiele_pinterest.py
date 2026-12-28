@@ -367,6 +367,27 @@ PINS = {
             'Fake-Giveaway', ['Erst senden, doppelt zurück', 'Livestream mit Promi', 'Nur 10 Minuten Zeit'],
             stamp='Fake', note='Nachgestellt'),
      [], 'Speichern vor dem nächsten Giveaway', size='sm')),
+    # Eingeplant am 28.12.2026
+    '165': dict(nr=165, datum='04.01.2027', pinnwand='Krypto-Betrug erkennen', uhrzeit='11:08', format='Karussell (4 Folien)', farbe='hell',
+  titel='Krypto Betrug erkennen: Promi wirbt für Krypto? 3 Warnzeichen bei Deepfake-Werbung',
+  beschreibung='Krypto Betrug erkennen wird schwerer, seit Betrüger bekannte Gesichter per Deepfake für sich werben lassen. Laut Verbraucherzentrale führen solche Anzeigen auf TikTok, YouTube oder Telegram zu echt wirkenden Seiten mit Logos und Bewertungen (Stand: 23.03.2026). Ich hab 70.000 $ an eine Wallet-App verloren. Geladen hab ich sie, weil sie echt aussah. Echt aussehen beweist nichts. Die drei Warnzeichen auf den Folien gehst du vor jedem Klick durch. Mehr im kostenlosen Training über den Link.',
+  alt=['Krypto Betrug erkennen: Stempel Deepfake, darüber die Frage nach 3 Warnzeichen bei Krypto-Werbung mit Promi.',
+       'Krypto Betrug erkennen, Warnzeichen 1: Karte mit „10.000 € pro Woche“, zwei Warnzeichen zum Versprechen.',
+       'Krypto Betrug erkennen, Warnzeichen 2: Karte mit der Frage nach der Quelle, zwei Warnzeichen.',
+       'Krypto Betrug erkennen, Warnzeichen 3: Karte „Kein Impressum“, zwei Warnzeichen zur Webseite.'],
+  bau=lambda: [
+    pin2('light', 'Promi wirbt für Krypto? <em>3 Warnzeichen</em>', vz_stamp('Deepfake', 'Das Gesicht ist echt, das Angebot nie'), [], 'Speichern, bevor du auf die nächste Anzeige klickst', size='sm'),
+    pin2('light', 'Warnzeichen 1: Eine <em>Summe</em> pro Woche', vz_card('„10.000 € pro Woche“', 'so steht es in der Fake-Werbung'), ['„Staatliche Förderung“', '„Insider-Geheimtipp“'], 'Speichern für die nächste Krypto-Anzeige', marks='warn', size='sm'),
+    pin2('light', 'Warnzeichen 2: Keine <em>Quelle</em> außer der Anzeige', vz_card('Wo ist die Quelle?', 'Promi-Kanal und echte Presse prüfen'), ['Kein Bericht in echten Medien', 'Nichts auf dem Promi-Kanal'], 'Speichern, bevor du dich registrierst', marks='warn', size='sm'),
+    pin2('light', 'Warnzeichen 3: Die Seite wirkt nur <em>echt</em>', vz_card('Kein Impressum', 'Logos und Bewertungen beweisen nichts'), ['Fremde Domain', 'Viele Tippfehler'], 'Speichern, bevor du dort etwas einzahlst', marks='warn', size='sm')]),
+    '166': dict(nr=166, datum='04.01.2027', pinnwand='Krypto-Betrug erkennen', uhrzeit='20:34', format='Beispielsatz', farbe='akzent',
+  titel='Job-Betrug mit Krypto: Für den Nebenjob erst einzahlen? 3 Warnsignale vor dem „VIP-Level“ (EVZ)',
+  beschreibung='Job-Betrug mit Krypto beginnt oft als Nebenjob per WhatsApp oder Telegram. Laut Europäischem Verbraucherzentrum bewertest du Hotels oder vergibst Likes, die Provision kommt oft in Krypto. Willst du auszahlen, sollst du erst einzahlen, etwa für ein „VIP-Level“ (Quelle: EVZ). Bei mir war es ein Betrüger auf Instagram. Vor der Auszahlung wollte er eine „Netzwerkgebühr“. Ich hab gezahlt, die Auszahlung kam nie. Der Satz im Bild ist nachgestellt. Kostenloses Training über den Link.',
+  alt='Job-Betrug mit Krypto: nachgestellter Satz zum VIP-Level in einer Sprechblase, darunter drei Warnsignale.',
+  bau=lambda: pin2('acc', 'Nebenjob per Messenger? <em>3 Warnsignale</em>',
+     vz_bubble('Für die Auszahlung schaltest du erst das VIP-Level frei.', 'Nachgestellt'),
+     ['Job kommt per Messenger', 'Provision in Krypto', 'Erst einzahlen, dann auszahlen'],
+     'Speichern, bevor du den nächsten Nebenjob annimmst', marks='warn')),
 }
 
 
