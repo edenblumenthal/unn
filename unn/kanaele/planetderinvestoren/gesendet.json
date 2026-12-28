@@ -1338,5 +1338,10 @@
     "file": "pdi-20261228T170527Z-krypto-liquidationen-313-mio.json",
     "message_id": 4091,
     "sent_at": "2026-12-28T17:07:05.212829+00:00"
+  },
+  "2026-12-28-wall-street-faellt-kuba-angriff": {
+    "file": "pdi-20261228T180535Z-wall-street-faellt-kuba-angriff.json",
+    "message_id": 4092,
+    "sent_at": "2026-12-28T18:08:26.838589+00:00"
   }
 }
