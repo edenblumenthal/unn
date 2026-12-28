@@ -20,3 +20,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 14 | 01.01.2027 19:26 | Nischenmythos | Rückhol-Betrug: „Wir holen Ihr Geld zurück“ (Thomas, EBA/EIOPA/ESMA) |  | ja
 - 15 | 02.01.2027 19:51 | System-Teaser | „Bin ich zu spät?“ (Influencer-Coin, 5.000 $) |  | ja
 - 16 | 03.01.2027 19:37 | Geschichte | Memecoin gekauft, weil alle darüber redeten (Drei-Ebenen) |  | nein
+- 17 | 04.01.2027 19:41 | Meme | Schwankungen aushalten, Panikverkauf Ende 2024 (Bitcoin 2021/22) | threads/t-29.png | nein

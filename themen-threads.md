@@ -36,3 +36,5 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 30 | 02.01.2027 19:13 | Geschichte | Köder-Wallet mit öffentlicher Seed-Phrase |  | Betrug | Story | Zahlen: Rotation
 - 31 | 03.01.2027 09:43 | Nischenmythos | Streuung mit vielen kleinen Coins (CoinGecko 2026) |  | Einstieg | These | Zahlen: Stellschraube merkmal=Frage im Text
 - 32 | 03.01.2027 18:52 | Aufzählung | Gier bei vier Griffen |  | Psychologie | Story | Zahlen: Rotation
+- 33 | 04.01.2027 09:07 | FAQ | Geldentwertung in Venezuela (475 %, ORF 2025) |  | Geldentwertung | Story | Zahlen: Stellschraube merkmal=Frage im Text
+- 34 | 04.01.2027 19:02 | Chat-Bild | Rückhol-Betrug nach Verlust (Thomas, 2,08 BTC) | threads/t-34.png | Betrug | Story | Zahlen: Rotation
