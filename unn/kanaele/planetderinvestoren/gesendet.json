@@ -1273,5 +1273,10 @@
     "file": "pdi-20261228T000554Z-trump-chip-exportgesetz.json",
     "message_id": 4076,
     "sent_at": "2026-12-28T00:09:22.212571+00:00"
+  },
+  "2026-12-28-kospi-faellt-unter-5200": {
+    "file": "pdi-20261228T020517Z-kospi-faellt-unter-5200.json",
+    "message_id": 4077,
+    "sent_at": "2026-12-28T02:07:15.978923+00:00"
   }
 }
