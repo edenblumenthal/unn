@@ -1,1 +1,1 @@
-2026-12-28T20:07:25.086669+00:00 | 2026-12-28-phoenix-contact-cyberangriff | message_id=4094
+2026-12-28T21:09:06.695964+00:00 | 2026-12-28-nomura-verkauft-laser-digital | message_id=4095
