@@ -1328,5 +1328,10 @@
     "file": "pdi-20261228T150616Z-strategy-kaufpause-strc.json",
     "message_id": 4089,
     "sent_at": "2026-12-28T15:08:11.487685+00:00"
+  },
+  "2026-12-28-chipaktien-fallen-exportgesetz": {
+    "file": "pdi-20261228T160556Z-chipaktien-fallen-exportgesetz.json",
+    "message_id": 4090,
+    "sent_at": "2026-12-28T16:09:44.602628+00:00"
   }
 }
