@@ -68,5 +68,10 @@
     "file": "kfs-20261227T064227Z-kurzcheck.json",
     "message_id": 599,
     "sent_at": "2026-12-27T07:01:21.226343+00:00"
+  },
+  "2026-12-28-makro-kw53": {
+    "file": "kfs-20261228T042606Z-makro-kw53.json",
+    "message_id": 600,
+    "sent_at": "2026-12-28T06:02:53.174470+00:00"
   }
 }
