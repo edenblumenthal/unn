@@ -253,5 +253,10 @@
     "file": "ssc-20261228T161054Z-mythos-weglaufen-ist-feige.json",
     "message_id": 77,
     "sent_at": "2026-12-28T16:13:56.082613+00:00"
+  },
+  "2026-12-28-danach-anzeige-strafantrag": {
+    "file": "ssc-20261228T191044Z-danach-anzeige-strafantrag.json",
+    "message_id": 78,
+    "sent_at": "2026-12-28T19:14:14.510247+00:00"
   }
 }
