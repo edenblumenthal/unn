@@ -19,3 +19,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ | <Format> | <Thema>`. Rotation: 1 Statemen
 - 14 | 01.01.2027 | Erfolgsgeschichte | Damals – Heute: Admin im Coin-Projekt ohne Antwort vom Team, Fake-Account mit meinem Namen, heute ein eigenes System (Gruppen-Kontakte) | Zahlen: Rotation
 - 15 | 02.01.2027 | Visueller Post | Ablauf mit Pfeilen: Peter, 250 € rein, 83.000 € auf dem Bildschirm, 5 € raus, 5 Schritte mit Warnsignal (Fake-Trading über Instagram-Werbung) | Zahlen: Rotation
 - 16 | 03.01.2027 | Frage an die Zielgruppe | Hand aufs Herz: Netzwerkgebühr gezahlt, 0 $ ausgezahlt, hättest du gezahlt? (Gebühr vor Auszahlung, Instagram-Betrüger, Verbraucherzentrale) | Zahlen: Rotation
+- 17 | 04.01.2027 | Schritt-für-Schritt-Anleitung | So kaufe ich heute: 4 grobe Schritte, der Kurs von heute entscheidet keinen (Sparplan statt Timing, Panikverkauf Ende 2024) | Zahlen: Rotation

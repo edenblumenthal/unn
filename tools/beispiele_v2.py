@@ -550,6 +550,62 @@ POSTS[16] = dict(
 
 
 
+# Beitrag 17 (Lauf vom 28.12.2026): Schritt-für-Schritt-Anleitung, Sparplan statt Timing (Panikverkauf Ende 2024)
+_CTA17 = 'Das kostenlose Training findest du im Link in meiner Bio.'
+_S17 = [
+    ('Erst verstehen, dann kaufen', 'Ich kaufe nur, was ich in zwei Sätzen erklären kann. Ein Ja von anderen ersetzt das eigene Verstehen nie.',
+     'Schritt 2 nimmt dem Kurs die Macht'),
+    ('Fester Betrag, fester Tag', 'Wie viel und wann, lege ich vorher fest. Beim Kauf schaue ich auf den Kalender, statt auf den Kurs.',
+     'Schritt 3 gilt für die roten Tage'),
+    ('Die Regel steht vor dem Kursrutsch', 'Was ich bei starkem Minus tue, schreibe ich vorher auf. Am roten Tag lese ich nur ab. Ende 2024 hatte ich keine solche Regel.',
+     'Der letzte Schritt braucht am meisten Geduld'),
+    ('Jahre statt Wochen', 'Mein System ist langfristig gebaut. Heute bringt es mir jedes Jahr einen fünfstelligen Gewinn. Meine Zahl, kein Versprechen für dich.',
+     'Dein Merkzettel'),
+]
+_M17 = ['Nur kaufen, was du in zwei Sätzen erklären kannst', 'Betrag und Tag vorher festlegen',
+        'Die Regel für rote Tage steht vorher auf Papier', 'In Jahren denken statt in Wochen']
+_MC17 = 'Speichere dir das für deinen nächsten roten Tag.'
+POSTS[17] = dict(
+    format='Schritt-für-Schritt-Anleitung',
+    thema='So kaufe ich heute: 4 grobe Schritte, der Kurs von heute entscheidet keinen (Sparplan statt Timing, Panikverkauf Ende 2024)',
+    slides=lambda: [
+        _h('Ende 2024: <em>0\u00a0Bitcoin</em> übrig. Alles in Panik verkauft.',
+           sub='Heute kaufe ich nach 4 festen Schritten. Der Kurs von heute entscheidet keinen davon.',
+           cue='Was die Panik entschieden hat'),
+        _pr(big='100 %', big_sub='meiner Bitcoin hab ich Ende 2024 in Panik verkauft. Entschieden hat das Gefühl des Moments.',
+            cue='Schritt 1 kommt vor jedem Kauf'),
+    ] + [_pt(i + 1, h, t, cue=c) for i, (h, t, c) in enumerate(_S17)] + [
+        _m(_M17, cta=_MC17),
+        _c(_CTA17)],
+    alt=['Schritt-für-Schritt-Anleitung: Ende 2024: 0 Bitcoin übrig. Alles in Panik verkauft. Heute kaufe ich nach 4 festen Schritten, der Kurs von heute entscheidet keinen davon',
+         'Beleg: 100 Prozent meiner Bitcoin hab ich Ende 2024 in Panik verkauft. Entschieden hat das Gefühl des Moments'] +
+        ['Schritt %d: %s. %s' % (i + 1, h, t) for i, (h, t, c) in enumerate(_S17)] +
+        ['Merkzettel: ' + '; '.join(_M17) + '. ' + _MC17, _CTA17],
+    caption=('Mein teuerster Kaufberater war mein eigenes Bauchgefühl.\n\n'
+             'Ich weiß, wie es dir geht. Der Bitcoin-Kurs springt, jeden Tag kommt eine neue Schlagzeile. Und du fragst dich: Jetzt kaufen oder lieber warten?\n\n'
+             'Mir ging es genauso. Ende 2024 hab ich alle meine Bitcoin in Panik verkauft. Davor hab ich lange nach Bestätigung durch andere gesucht. Einen eigenen Plan hatte ich keinen.\n\n'
+             'Das habe ich herausgefunden: Die Frage nach dem richtigen Moment führt dich ins Bauchgefühl. '
+             'Darum hab ich Schritt für Schritt selbst verstanden, was ich kaufe. Daraus wurde ein einfaches, langfristiges System. Grob sieht es so aus:\n\n'
+             '1. Erst verstehen, dann kaufen\n'
+             '– Ich kaufe nur, was ich in zwei Sätzen erklären kann.\n'
+             '– Ein Ja von anderen ersetzt das eigene Verstehen nie.\n\n'
+             '2. Fester Betrag, fester Tag\n'
+             '– Wie viel und wann, lege ich vorher fest.\n'
+             '– Beim Kauf schaue ich auf den Kalender, statt auf den Kurs.\n\n'
+             '3. Die Regel steht vor dem Kursrutsch\n'
+             '– Was ich bei starkem Minus tue, schreibe ich vorher auf.\n'
+             '– Am roten Tag lese ich nur ab. Ende 2024 hatte ich keine solche Regel.\n\n'
+             '4. Jahre statt Wochen\n'
+             '– Mein System ist langfristig gebaut.\n'
+             '– Heute bringt es mir jedes Jahr einen fünfstelligen Gewinn. Meine Zahl, kein Versprechen für dich.\n\n'
+             'Dein Merkzettel:\n' + ''.join('– %s\n' % x for x in _M17) + '\n'
+             'Das sind die groben Schritte. Wie ich Betrag, Kauf und Wallet im Detail aufsetze, zeige ich im Training.\n\n'
+             'Keine Kursprognose, keine Coin-Empfehlung. Für jeden Krypto-Anfänger, der Bitcoin kaufen will, ohne nach Gefühl zu handeln, '
+             'und sein Geld auf Börse und Wallet vor Betrug schützen möchte.\n\n'
+             + _CTA17 + '\n\n' + _HT7))
+
+
+
 def render(n):
     p = POSTS[n]
     for k in ('thema', 'caption'):
