@@ -1348,5 +1348,10 @@
     "file": "pdi-20261228T190541Z-springer-nature-cyberangriff.json",
     "message_id": 4093,
     "sent_at": "2026-12-28T19:09:51.161123+00:00"
+  },
+  "2026-12-28-phoenix-contact-cyberangriff": {
+    "file": "pdi-20261228T200531Z-phoenix-contact-cyberangriff.json",
+    "message_id": 4094,
+    "sent_at": "2026-12-28T20:07:25.086669+00:00"
   }
 }
