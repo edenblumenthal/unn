@@ -263,5 +263,10 @@
     "file": "ssc-20261229T071048Z-lage-lesen-menschenmenge.json",
     "message_id": 79,
     "sent_at": "2026-12-29T07:11:45.078465+00:00"
+  },
+  "2026-12-29-gedankenspiel-ubahn-poebler-helfen": {
+    "file": "ssc-20261229T111048Z-gedankenspiel-ubahn-poebler-helfen.json",
+    "message_id": 80,
+    "sent_at": "2026-12-29T11:13:03.777693+00:00"
   }
 }
