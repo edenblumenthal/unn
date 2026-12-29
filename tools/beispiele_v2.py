@@ -606,6 +606,63 @@ POSTS[17] = dict(
 
 
 
+# Beitrag 18 (Lauf vom 29.12.2026): FAQ beantworten, Bin ich als absoluter Anfänger richtig?
+_CTA18 = 'Das kostenlose Training findest du im Link in meiner Bio.'
+_S18 = [
+    ('Du brauchst kein Vorwissen.',
+     'Jeder fängt bei null an. Ich auch. Mein Wendepunkt kam, als ich Schritt für Schritt selbst verstanden hab, was ich da kaufe.',
+     'Was mich stattdessen Geld gekostet hat'),
+    ('Du brauchst kein Ja von anderen.',
+     'Lange hab ich nach Bestätigung durch andere gesucht. Ein fremdes Ja hat mir nie gesagt, was ich da eigentlich kaufe.',
+     'Der Kontakt, vor dem Anfänger sich hüten sollten'),
+    ('Du brauchst keinen Helfer, der dich anschreibt.',
+     'Ein Betrüger auf Instagram wollte vor der Auszahlung eine „Netzwerkgebühr“. Ich hab gezahlt. Die Auszahlung kam nie.',
+     'Was du als Anfänger wirklich brauchst'),
+    ('Du brauchst eine Frage vor jedem Schritt.',
+     'Kann ich erklären, was ich hier tue? Ja: weiter. Nein: erst verstehen, dann handeln. Aus dieser Frage wurde mein einfaches, langfristiges System.',
+     'Dein Merkzettel'),
+]
+_M18 = ['Null Vorwissen ist der normale Start', 'Ein fremdes Ja ersetzt kein eigenes Verstehen',
+        'Wer vor der Auszahlung Geld will, zahlt nie aus', 'Vor jedem Schritt: Kann ich erklären, was ich tue?']
+_MC18 = 'Speichere dir das für deinen ersten Kauf.'
+POSTS[18] = dict(
+    format='FAQ beantworten',
+    thema='Bin ich als absoluter Anfänger richtig? Null Vorwissen kostete mich nie Geld, geliehenes Wissen 5.000 $ (Influencer-Coin, Bestätigungssuche, Netzwerkgebühr)',
+    slides=lambda: [
+        _h('Null Vorwissen hat mich nie Geld gekostet. Geliehenes Wissen schon: <em>5.000\u00a0$</em>.',
+           sub='Meine Antwort auf die Frage: „Bin ich als absoluter Anfänger richtig?“', label='HÄUFIGE FRAGE',
+           cue='Wohin die 5.000 $ gingen'),
+        _pr(big='5.000 $', big_sub='in einen Influencer-Coin. Mein einziger Kaufgrund: ein bekanntes Gesicht. Verstanden hatte ich ihn nie.',
+            cue='Warum du als Anfänger kein Vorwissen brauchst'),
+    ] + [_pt(i + 1, h, t, cue=c) for i, (h, t, c) in enumerate(_S18)] + [
+        _m(_M18, cta=_MC18),
+        _c(_CTA18)],
+    alt=['FAQ, häufige Frage: Null Vorwissen hat mich nie Geld gekostet. Geliehenes Wissen schon: 5.000 Dollar. Meine Antwort auf die Frage: Bin ich als absoluter Anfänger richtig?',
+         'Beleg: 5.000 Dollar in einen Influencer-Coin. Mein einziger Kaufgrund war ein bekanntes Gesicht. Verstanden hatte ich ihn nie'] +
+        ['Punkt %d: %s %s' % (i + 1, h, t) for i, (h, t, c) in enumerate(_S18)] +
+        ['Merkzettel: ' + '; '.join(_M18) + '. ' + _MC18, _CTA18],
+    caption=('„Bin ich als absoluter Anfänger überhaupt richtig?“ Ja. Genau so hab ich auch angefangen.\n\n'
+             'Diese Frage bekomme ich oft. Meist von Leuten, die unsicher sind, weil sie bei Krypto, Bitcoin, Wallet und Börse bei null stehen.\n\n'
+             'Ich weiß, wie es dir geht. Alle reden, als wüssten sie Bescheid. Und du denkst, du bist zu spät oder zu unwissend.\n\n'
+             'Mir ging es genauso. Teuer wurde es bei mir aus einem anderen Grund:\n'
+             '– 5.000 $ in einen Influencer-Coin. Mein einziger Kaufgrund war ein bekanntes Gesicht.\n'
+             '– Lange hab ich nach Bestätigung durch andere gesucht, statt selbst zu verstehen.\n'
+             '– Ein Betrüger auf Instagram wollte vor der Auszahlung eine „Netzwerkgebühr“. Ich hab gezahlt. Die Auszahlung kam nie.\n\n'
+             'Null Vorwissen hat mich keinen Cent gekostet. Geliehenes Wissen schon.\n\n'
+             'Das habe ich herausgefunden:\n'
+             '– Du brauchst kein Vorwissen. Jeder fängt bei null an.\n'
+             '– Du brauchst kein Ja von anderen. Ein fremdes Ja sagt dir nie, was du kaufst.\n'
+             '– Du brauchst keinen Helfer, der dich anschreibt. Wer vor der Auszahlung Geld will, zahlt nie aus.\n'
+             '– Du brauchst eine Frage vor jedem Schritt: Kann ich erklären, was ich hier tue?\n\n'
+             'Aus dieser Frage wurde Schritt für Schritt mein einfaches, langfristiges System. Heute bringt es mir jedes Jahr einen fünfstelligen Krypto-Gewinn. Meine Zahl, kein Versprechen für dich.\n\n'
+             'Dein Merkzettel:\n' + ''.join('– %s\n' % x for x in _M18) + '\n'
+             'Ich bin kein Genie. Wenn ich das nach 70.000 $ Verlust geschafft habe, schaffst du den sicheren Einstieg auch.\n\n'
+             'Welche drei Fehlgriffe Anfänger am meisten Geld kosten, zeige ich im Training.\n\n'
+             'Keine Coin-Empfehlung, keine Anbieter-Empfehlung, keine Kursprognose. Für jeden Krypto-Anfänger, der Bitcoin kaufen und sich vor Betrug schützen will.\n\n'
+             + _CTA18 + '\n\n' + _HT7))
+
+
+
 def render(n):
     p = POSTS[n]
     for k in ('thema', 'caption'):

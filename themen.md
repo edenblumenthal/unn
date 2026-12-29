@@ -20,3 +20,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ | <Format> | <Thema>`. Rotation: 1 Statemen
 - 15 | 02.01.2027 | Visueller Post | Ablauf mit Pfeilen: Peter, 250 € rein, 83.000 € auf dem Bildschirm, 5 € raus, 5 Schritte mit Warnsignal (Fake-Trading über Instagram-Werbung) | Zahlen: Rotation
 - 16 | 03.01.2027 | Frage an die Zielgruppe | Hand aufs Herz: Netzwerkgebühr gezahlt, 0 $ ausgezahlt, hättest du gezahlt? (Gebühr vor Auszahlung, Instagram-Betrüger, Verbraucherzentrale) | Zahlen: Rotation
 - 17 | 04.01.2027 | Schritt-für-Schritt-Anleitung | So kaufe ich heute: 4 grobe Schritte, der Kurs von heute entscheidet keinen (Sparplan statt Timing, Panikverkauf Ende 2024) | Zahlen: Rotation
+- 18 | 05.01.2027 | FAQ beantworten | Bin ich als absoluter Anfänger richtig? Null Vorwissen kostete mich nie Geld, geliehenes Wissen 5.000 $ (Influencer-Coin, Bestätigungssuche, Netzwerkgebühr) | Zahlen: Rotation
