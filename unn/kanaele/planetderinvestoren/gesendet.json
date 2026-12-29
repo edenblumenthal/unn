@@ -1388,5 +1388,10 @@
     "file": "pdi-20261229T020551Z-gentlemen-tsmc-amd-ibm.json",
     "message_id": 4101,
     "sent_at": "2026-12-29T02:07:45.541423+00:00"
+  },
+  "2026-12-29-nikkei-zurueck-ueber-60000": {
+    "file": "pdi-20261229T030519Z-nikkei-zurueck-ueber-60000.json",
+    "message_id": 4102,
+    "sent_at": "2026-12-29T03:08:55.330706+00:00"
   }
 }
