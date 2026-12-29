@@ -1398,5 +1398,10 @@
     "file": "pdi-20261229T030520Z-putin-gesetz-krypto-mining.json",
     "message_id": 4103,
     "sent_at": "2026-12-29T03:12:59.717145+00:00"
+  },
+  "2026-12-29-polymarket-61-konten-kuba-wetten": {
+    "file": "pdi-20261229T040613Z-polymarket-61-konten-kuba-wetten.json",
+    "message_id": 4104,
+    "sent_at": "2026-12-29T04:09:37.167520+00:00"
   }
 }
