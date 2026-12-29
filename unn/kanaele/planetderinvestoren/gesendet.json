@@ -1443,5 +1443,10 @@
     "file": "pdi-20261229T110604Z-nordkorea-krypto-diebstahl-695-mrd.json",
     "message_id": 4113,
     "sent_at": "2026-12-29T11:08:53.533836+00:00"
+  },
+  "2026-12-29-buterin-quantensicher-konsens": {
+    "file": "pdi-20261229T120512Z-buterin-quantensicher-konsens.json",
+    "message_id": 4114,
+    "sent_at": "2026-12-29T12:06:09.653462+00:00"
   }
 }
