@@ -1493,5 +1493,10 @@
     "file": "pdi-20261229T210528Z-wall-street-schluss-tech-minus.json",
     "message_id": 4124,
     "sent_at": "2026-12-29T21:08:09.557756+00:00"
+  },
+  "2026-12-29-gold-faellt-3555": {
+    "file": "pdi-20261229T220541Z-gold-faellt-3555.json",
+    "message_id": 4125,
+    "sent_at": "2026-12-29T22:09:40.778158+00:00"
   }
 }
