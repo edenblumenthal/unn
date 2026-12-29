@@ -1448,5 +1448,10 @@
     "file": "pdi-20261229T120512Z-buterin-quantensicher-konsens.json",
     "message_id": 4114,
     "sent_at": "2026-12-29T12:06:09.653462+00:00"
+  },
+  "2026-12-29-bitcoin-zurueck-ueber-49000": {
+    "file": "pdi-20261229T130721Z-bitcoin-zurueck-ueber-49000.json",
+    "message_id": 4115,
+    "sent_at": "2026-12-29T13:07:43.009751+00:00"
   }
 }
