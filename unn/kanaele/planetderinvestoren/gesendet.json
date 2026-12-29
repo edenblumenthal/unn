@@ -1488,5 +1488,10 @@
     "file": "pdi-20261229T200621Z-spacex-lunarlink-605-satelliten.json",
     "message_id": 4123,
     "sent_at": "2026-12-29T20:06:42.941706+00:00"
+  },
+  "2026-12-29-wall-street-schluss-tech-minus": {
+    "file": "pdi-20261229T210528Z-wall-street-schluss-tech-minus.json",
+    "message_id": 4124,
+    "sent_at": "2026-12-29T21:08:09.557756+00:00"
   }
 }
