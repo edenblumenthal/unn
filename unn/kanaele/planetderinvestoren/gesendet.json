@@ -1438,5 +1438,10 @@
     "file": "pdi-20261229T100604Z-dax-hoch-seit-november.json",
     "message_id": 4112,
     "sent_at": "2026-12-29T10:07:29.864851+00:00"
+  },
+  "2026-12-29-nordkorea-krypto-diebstahl-695-mrd": {
+    "file": "pdi-20261229T110604Z-nordkorea-krypto-diebstahl-695-mrd.json",
+    "message_id": 4113,
+    "sent_at": "2026-12-29T11:08:53.533836+00:00"
   }
 }
