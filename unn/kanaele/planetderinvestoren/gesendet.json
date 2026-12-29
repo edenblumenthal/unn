@@ -1408,5 +1408,10 @@
     "file": "pdi-20261229T050630Z-wyoming-cyber-notstand.json",
     "message_id": 4105,
     "sent_at": "2026-12-29T05:06:13.238944+00:00"
+  },
+  "2026-12-29-oel-faellt-trotz-kuba": {
+    "file": "pdi-20261229T060800Z-oel-faellt-trotz-kuba.json",
+    "message_id": 4107,
+    "sent_at": "2026-12-29T06:10:55.184902+00:00"
   }
 }
