@@ -388,6 +388,23 @@ PINS = {
      vz_bubble('Für die Auszahlung schaltest du erst das VIP-Level frei.', 'Nachgestellt'),
      ['Job kommt per Messenger', 'Provision in Krypto', 'Erst einzahlen, dann auszahlen'],
      'Speichern, bevor du den nächsten Nebenjob annimmst', marks='warn')),
+    # Eingeplant am 29.12.2026
+ '167': dict(nr=167, datum='05.01.2027', pinnwand='Krypto-Betrug erkennen', uhrzeit='10:52', format='Balken', farbe='schwarz',
+  titel='Krypto Betrug erkennen ab 60: 2,8 Mrd. $ Schaden in einem Jahr (FBI), 3 Regeln für deine Eltern',
+  beschreibung='Krypto Betrug erkennen ist ab 60 besonders wichtig. Laut FBI verloren Menschen über 60 in den USA 2024 rund 2,8 Mrd. $ an Krypto-Betrug, von 9,3 Mrd. $ insgesamt (Quelle: FBI IC3 Report 2024, via The Block). Mich hat ein Betrüger auf Instagram angeschrieben. Vor der Auszahlung wollte er eine „Netzwerkgebühr“. Ich hab gezahlt. Die Auszahlung kam nie. Die drei Regeln im Bild passen auch für deine Eltern. Mehr im kostenlosen Training über den Link.',
+  alt='Krypto Betrug erkennen ab 60: zwei Balken, 9,3 Mrd. $ Schaden gesamt und 2,8 Mrd. $ bei über 60, dazu drei Regeln.',
+  bau=lambda: pin2('', 'Ab 60: <em>2,8 Mrd. $</em> an Krypto-Betrug',
+     vz_bars([('USA 2024, alle Altersgruppen (FBI)', '9,3 Mrd. $', 1), ('Davon Menschen über 60', '2,8 Mrd. $', .30)]),
+     ['Fremder ruft an: auflegen', 'Keine Gebühr vor Auszahlung', 'Eine Nacht vor jeder Überweisung'],
+     'Speichern und deinen Eltern zeigen', size='sm', marks='num')),
+ '168': dict(nr=168, datum='05.01.2027', pinnwand='Krypto für Anfänger', uhrzeit='20:27', format='Kurve', farbe='hell',
+  titel='Krypto für Anfänger: Zu viele News? 1 fester Blick im Monat statt täglich, 3 Regeln gegen Panik',
+  beschreibung='Krypto für Anfänger fühlt sich oft an wie ein Dauerlauf durch Schlagzeilen. Jeden Tag eine neue Meldung, jeden Tag ein neuer Kurs. Ich kenn das. Lange hab ich nach Bestätigung durch andere gesucht. Und Ende 2024 hab ich alle meine Bitcoin in Panik verkauft. Die drei Regeln im Bild sind für Tage voller News. Keine Kursprognose. Wie mein langfristiges System aussieht, zeige ich im kostenlosen Training über den Link.',
+  alt='Krypto für Anfänger: Kurve mit Punkten in festem Abstand, darunter drei Regeln gegen die tägliche News-Flut.',
+  bau=lambda: pin2('light', 'Zu viele News? <em>1\u00a0Blick</em> im Monat',
+     vz_curve('Ein fester Tag im Monat, dazwischen Ruhe'),
+     ['Kurs-App tief verstecken', 'Ein fester Blick im Monat', 'Kurs-Alarme ausschalten'],
+     'Speichern für den nächsten News-Tag', size='sm', marks='num')),
 }
 
 
