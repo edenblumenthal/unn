@@ -1478,5 +1478,10 @@
     "file": "pdi-20261229T190618Z-rigetti-108-qubit-indien.json",
     "message_id": 4121,
     "sent_at": "2026-12-29T19:08:58.476695+00:00"
+  },
+  "2026-12-29-ionq-sp-midcap-400": {
+    "file": "pdi-20261229T190620Z-ionq-sp-midcap-400.json",
+    "message_id": 4122,
+    "sent_at": "2026-12-29T19:13:04.101154+00:00"
   }
 }
