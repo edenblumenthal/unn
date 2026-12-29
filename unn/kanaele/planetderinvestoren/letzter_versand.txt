@@ -1,1 +1,1 @@
-2026-12-29T08:08:26.464071+00:00 | 2026-12-29-japan-10j-rendite-2-77 | message_id=4109
+2026-12-29T08:12:55.662092+00:00 | 2026-12-29-bitcoin-futures-open-interest-14-monate | message_id=4110

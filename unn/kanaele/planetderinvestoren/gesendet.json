@@ -1423,5 +1423,10 @@
     "file": "pdi-20261229T080552Z-japan-10j-rendite-2-77.json",
     "message_id": 4109,
     "sent_at": "2026-12-29T08:08:26.464071+00:00"
+  },
+  "2026-12-29-bitcoin-futures-open-interest-14-monate": {
+    "file": "pdi-20261229T080554Z-bitcoin-futures-open-interest-14-monate.json",
+    "message_id": 4110,
+    "sent_at": "2026-12-29T08:12:55.662092+00:00"
   }
 }
