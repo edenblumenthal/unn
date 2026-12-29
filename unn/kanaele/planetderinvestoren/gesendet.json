@@ -1453,5 +1453,10 @@
     "file": "pdi-20261229T130721Z-bitcoin-zurueck-ueber-49000.json",
     "message_id": 4115,
     "sent_at": "2026-12-29T13:07:43.009751+00:00"
+  },
+  "2026-12-29-bitcoin-jahresminus-44-prozent": {
+    "file": "pdi-20261229T140634Z-bitcoin-jahresminus-44-prozent.json",
+    "message_id": 4117,
+    "sent_at": "2026-12-29T14:09:04.290178+00:00"
   }
 }
