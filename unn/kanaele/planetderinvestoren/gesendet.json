@@ -1433,5 +1433,10 @@
     "file": "pdi-20261229T090525Z-taiex-springt-2-4-prozent.json",
     "message_id": 4111,
     "sent_at": "2026-12-29T09:06:06.189729+00:00"
+  },
+  "2026-12-29-dax-hoch-seit-november": {
+    "file": "pdi-20261229T100604Z-dax-hoch-seit-november.json",
+    "message_id": 4112,
+    "sent_at": "2026-12-29T10:07:29.864851+00:00"
   }
 }
