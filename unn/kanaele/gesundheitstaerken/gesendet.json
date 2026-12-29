@@ -403,5 +403,10 @@
     "file": "gs-20261229T153019Z-klima-dezember-dwd-messreihe.json",
     "message_id": 8817,
     "sent_at": "2026-12-29T15:34:12.009472+00:00"
+  },
+  "2026-12-29-naturmedizin-chili-capsaicin-rueckenschmerz": {
+    "file": "gs-20261229T182416Z-naturmedizin-chili-capsaicin-rueckenschmerz.json",
+    "message_id": 8819,
+    "sent_at": "2026-12-29T18:28:29.867063+00:00"
   }
 }
