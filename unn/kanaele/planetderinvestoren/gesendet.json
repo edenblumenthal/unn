@@ -1473,5 +1473,10 @@
     "file": "pdi-20261229T170616Z-seltene-erden-rally.json",
     "message_id": 4120,
     "sent_at": "2026-12-29T17:07:28.161447+00:00"
+  },
+  "2026-12-29-rigetti-108-qubit-indien": {
+    "file": "pdi-20261229T190618Z-rigetti-108-qubit-indien.json",
+    "message_id": 4121,
+    "sent_at": "2026-12-29T19:08:58.476695+00:00"
   }
 }
