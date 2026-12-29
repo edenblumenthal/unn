@@ -258,5 +258,10 @@
     "file": "ssc-20261228T191044Z-danach-anzeige-strafantrag.json",
     "message_id": 78,
     "sent_at": "2026-12-28T19:14:14.510247+00:00"
+  },
+  "2026-12-29-lage-lesen-menschenmenge": {
+    "file": "ssc-20261229T071048Z-lage-lesen-menschenmenge.json",
+    "message_id": 79,
+    "sent_at": "2026-12-29T07:11:45.078465+00:00"
   }
 }

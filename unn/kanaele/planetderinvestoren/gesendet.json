@@ -1413,5 +1413,10 @@
     "file": "pdi-20261229T060800Z-oel-faellt-trotz-kuba.json",
     "message_id": 4107,
     "sent_at": "2026-12-29T06:10:55.184902+00:00"
+  },
+  "2026-12-29-bitcoin-etf-zufluesse-dritter-tag": {
+    "file": "pdi-20261229T070808Z-bitcoin-etf-zufluesse-dritter-tag.json",
+    "message_id": 4108,
+    "sent_at": "2026-12-29T07:11:41.806191+00:00"
   }
 }
