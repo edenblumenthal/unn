@@ -38,3 +38,5 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 32 | 03.01.2027 18:52 | Aufzählung | Gier bei vier Griffen |  | Psychologie | Story | Zahlen: Rotation
 - 33 | 04.01.2027 09:07 | FAQ | Geldentwertung in Venezuela (475 %, ORF 2025) |  | Geldentwertung | Story | Zahlen: Stellschraube merkmal=Frage im Text
 - 34 | 04.01.2027 19:02 | Chat-Bild | Rückhol-Betrug nach Verlust (Thomas, 2,08 BTC) | threads/t-34.png | Betrug | Story | Zahlen: Rotation
+- 35 | 05.01.2027 08:41 | Erfolgsgeschichte | Influencer-Coin mit Rug Pull, heute System (5.000 $) |  | Betrug | Story | Zahlen: Stellschraube merkmal=Frage im Text
+- 36 | 05.01.2027 18:53 | Statement | Herzklopfen beim Memecoin-Kauf |  | Psychologie | These | Zahlen: Rotation
