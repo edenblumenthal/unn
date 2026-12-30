@@ -35,7 +35,9 @@ mitglied = (api("getChatMember", {"chat_id": gruppe, "user_id": ich.get("id")}).
 print("Bot-Status in der Gruppe:", mitglied.get("status"), "| anonym:", mitglied.get("is_anonymous"))
 antwort = api("sendMessage", {"chat_id": gruppe, "text": "Test"})
 if antwort.get("ok"):
-    print("GESENDET, message_id", antwort["result"]["message_id"])
+    r = antwort["result"]
+    print("GESENDET, message_id", r["message_id"])
+    print("Absender laut Telegram: from =", (r.get("from") or {}).get("first_name"), "| sender_chat =", (r.get("sender_chat") or {}).get("title"), "| Gruppentitel =", (r.get("chat") or {}).get("title"))
 else:
     print("NICHT GESENDET:", antwort.get("description"))
     sys.exit(1)
