@@ -1593,5 +1593,10 @@
     "file": "pdi-20261230T160525Z-snap-vergleich-500-mio.json",
     "message_id": 4149,
     "sent_at": "2026-12-30T16:09:51.159325+00:00"
+  },
+  "2026-12-30-broadcom-finanziert-oracle-chips": {
+    "file": "pdi-20261230T170526Z-broadcom-finanziert-oracle-chips.json",
+    "message_id": 4150,
+    "sent_at": "2026-12-30T17:06:44.390298+00:00"
   }
 }
