@@ -44,3 +44,5 @@ Stand aus dem Metricool-Planer am 12.12.2026: Die Pins bis Nummer 130 sind verge
 - 166 | 04.01.2027 20:34 | Krypto-Betrug erkennen | Beispielsatz (akzent) | Job-Betrug mit Krypto: Für den Nebenjob erst einzahlen? 3 Warnsignale vor dem „VIP-Level“ (EVZ) | pinterest/p-166.png | eingeplant | Zahlen: Rotation
 - 167 | 05.01.2027 10:52 | Krypto-Betrug erkennen | Balken (schwarz) | Krypto Betrug erkennen ab 60: 2,8 Mrd. $ Schaden in einem Jahr (FBI), 3 Regeln für deine Eltern | pinterest/p-167.png | eingeplant | Zahlen: Rotation
 - 168 | 05.01.2027 20:27 | Krypto für Anfänger | Kurve (hell) | Krypto für Anfänger: Zu viele News? 1 fester Blick im Monat statt täglich, 3 Regeln gegen Panik | pinterest/p-168.png | eingeplant | Zahlen: Rotation
+- 169 | 06.01.2027 11:26 | Krypto-Betrug erkennen | Zahl (schwarz) | Krypto Betrug erkennen: 83.000 € im Konto, 5 € ausgezahlt? 3 Warnsignale vor der nächsten Einzahlung | pinterest/p-169.png | eingeplant | Zahlen: Rotation
+- 170 | 06.01.2027 20:51 | Krypto für Anfänger | Karte (hell) | Kryptowährung erklärt: 4 Begriffe, ohne die du blind kaufst (ich hab 5.000 $ verloren) | pinterest/p-170.png | eingeplant | Zahlen: Rotation

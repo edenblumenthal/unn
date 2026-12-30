@@ -405,6 +405,23 @@ PINS = {
      vz_curve('Ein fester Tag im Monat, dazwischen Ruhe'),
      ['Kurs-App tief verstecken', 'Ein fester Blick im Monat', 'Kurs-Alarme ausschalten'],
      'Speichern für den nächsten News-Tag', size='sm', marks='num')),
+    # Eingeplant am 30.12.2026
+ '169': dict(nr=169, datum='06.01.2027', pinnwand='Krypto-Betrug erkennen', uhrzeit='11:26', format='Zahl', farbe='schwarz',
+  titel='Krypto Betrug erkennen: 83.000 € im Konto, 5 € ausgezahlt? 3 Warnsignale vor der nächsten Einzahlung',
+  beschreibung='Krypto Betrug erkennen fängt oft bei einem Konto an, das hohe Gewinne zeigt. Peter (Name geändert) aus meiner Community sah 83.000 € auf seinem Handelskonto. Ausgezahlt wurden 5 €. Eine „Laura“ rief mehrmals täglich an und handelte für ihn. Statt einer Auszahlung landete Geld von Fremden auf seinem Girokonto. Laut Anzeige sind rund 62.000 € weg. Die drei Warnsignale im Bild gehst du vor jeder Einzahlung durch. Mehr im kostenlosen Training über den Link.',
+  alt='Krypto Betrug erkennen: große Zahl 83.000 € im Konto, nur 5 € ausgezahlt, darunter drei Warnsignale.',
+  bau=lambda: pin2('', 'Gewinn nur auf dem Bildschirm? <em>3</em> Warnsignale',
+     vz_num('83.000 €', 'im Konto angezeigt, 5 € ausgezahlt (Name geändert)'),
+     ['Konto zeigt riesige Gewinne', 'Fremde handeln für dich', 'Fremdes Geld auf deinem Konto'],
+     'Speichern vor der nächsten Einzahlung', size='sm', marks='warn')),
+ '170': dict(nr=170, datum='06.01.2027', pinnwand='Krypto für Anfänger', uhrzeit='20:51', format='Karte', farbe='hell',
+  titel='Kryptowährung erklärt: 4 Begriffe, ohne die du blind kaufst (ich hab 5.000 $ verloren)',
+  beschreibung='Kryptowährung erklärt in vier Begriffen, die du vor dem ersten Kauf kennen solltest. Ich hab früher gekauft, was ich nie verstanden hab. 5.000 $ steckten in einem Influencer-Coin, mein einziger Grund war ein bekanntes Gesicht. Das Geld war weg. Mein Wendepunkt kam, als ich Schritt für Schritt selbst verstanden hab, was ich kaufe. Diese vier Wörter stehen ganz am Anfang. Wie es danach weitergeht, zeige ich im kostenlosen Training über den Link.',
+  alt='Kryptowährung erklärt: Karte Blockchain als Kassenbuch, darunter Börse, Wallet und 12 Wörter als Begriffe.',
+  bau=lambda: pin2('light', 'Kryptowährung erklärt: <em>4</em> Begriffe vor dem Kauf',
+     vz_card('Blockchain', 'ein Kassenbuch, das jeder sehen kann'),
+     ['Börse: hier kaufst du', 'Wallet: hält deine Schlüssel', '12 Wörter: Schlüssel zu allem'],
+     'Speichern für deinen ersten Kauf', size='sm', marks='num', start=2)),
 }
 
 
