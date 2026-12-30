@@ -428,5 +428,10 @@
     "file": "gs-20261230T122405Z-naturmedizin-kurkuma-voellegefuehl.json",
     "message_id": 8829,
     "sent_at": "2026-12-30T12:26:28.892800+00:00"
+  },
+  "2026-12-30-studie-vitamin-d-krebssterblichkeit-mangel": {
+    "file": "gs-20261230T152509Z-studie-vitamin-d-krebssterblichkeit-mangel.json",
+    "message_id": 8831,
+    "sent_at": "2026-12-30T15:29:10.484140+00:00"
   }
 }
