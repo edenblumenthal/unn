@@ -1558,5 +1558,10 @@
     "file": "pdi-20261230T110519Z-jio-payments-bank-cyberangriff.json",
     "message_id": 4142,
     "sent_at": "2026-12-30T11:08:45.862322+00:00"
+  },
+  "2026-12-30-binance-stablecoin-zufluss-1-9-mrd": {
+    "file": "pdi-20261230T120544Z-binance-stablecoin-zufluss-1-9-mrd.json",
+    "message_id": 4143,
+    "sent_at": "2026-12-30T12:06:08.870545+00:00"
   }
 }
