@@ -1508,5 +1508,10 @@
     "file": "pdi-20261230T000521Z-bitcoin-unter-48000.json",
     "message_id": 4128,
     "sent_at": "2026-12-30T00:08:17.876394+00:00"
+  },
+  "2026-12-30-kospi-faellt-letzter-handelstag": {
+    "file": "pdi-20261230T010530Z-kospi-faellt-letzter-handelstag.json",
+    "message_id": 4129,
+    "sent_at": "2026-12-30T01:05:51.723821+00:00"
   }
 }
