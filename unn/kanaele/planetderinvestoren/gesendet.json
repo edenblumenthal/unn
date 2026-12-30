@@ -1618,5 +1618,10 @@
     "file": "pdi-20261230T210605Z-wall-street-dow-unter-50000.json",
     "message_id": 4157,
     "sent_at": "2026-12-30T21:06:29.830022+00:00"
+  },
+  "2026-12-30-bittensor-hack-36-mio": {
+    "file": "pdi-20261230T230515Z-bittensor-hack-36-mio.json",
+    "message_id": 4158,
+    "sent_at": "2026-12-30T23:08:15.627307+00:00"
   }
 }
