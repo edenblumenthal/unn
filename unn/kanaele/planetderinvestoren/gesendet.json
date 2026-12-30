@@ -1513,5 +1513,10 @@
     "file": "pdi-20261230T010530Z-kospi-faellt-letzter-handelstag.json",
     "message_id": 4129,
     "sent_at": "2026-12-30T01:05:51.723821+00:00"
+  },
+  "2026-12-30-dollar-22-monats-hoch": {
+    "file": "pdi-20261230T030530Z-dollar-22-monats-hoch.json",
+    "message_id": 4130,
+    "sent_at": "2026-12-30T03:07:58.760857+00:00"
   }
 }

@@ -1,1 +1,1 @@
-2026-12-30T01:05:51.723821+00:00 | 2026-12-30-kospi-faellt-letzter-handelstag | message_id=4129
+2026-12-30T03:07:58.760857+00:00 | 2026-12-30-dollar-22-monats-hoch | message_id=4130
