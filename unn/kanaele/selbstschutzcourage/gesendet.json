@@ -283,5 +283,10 @@
     "file": "ssc-20261230T071045Z-lage-lesen-treppenhaus-hausflur.json",
     "message_id": 83,
     "sent_at": "2026-12-30T07:12:10.882895+00:00"
+  },
+  "2026-12-30-gedankenspiel-parkplatz-hilfe-einladen": {
+    "file": "ssc-20261230T111054Z-gedankenspiel-parkplatz-hilfe-einladen.json",
+    "message_id": 84,
+    "sent_at": "2026-12-30T11:12:55.968797+00:00"
   }
 }
