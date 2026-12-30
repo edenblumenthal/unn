@@ -1523,5 +1523,10 @@
     "file": "pdi-20261230T040523Z-trump-erwaegt-iran-militaer.json",
     "message_id": 4132,
     "sent_at": "2026-12-30T04:08:51.647731+00:00"
+  },
+  "2026-12-30-fbi-ermittelt-gemini-hack": {
+    "file": "pdi-20261230T050611Z-fbi-ermittelt-gemini-hack.json",
+    "message_id": 4135,
+    "sent_at": "2026-12-30T05:13:47.569295+00:00"
   }
 }
