@@ -1553,5 +1553,10 @@
     "file": "pdi-20261230T100456Z-dax-achter-gewinntag.json",
     "message_id": 4141,
     "sent_at": "2026-12-30T10:07:31.871430+00:00"
+  },
+  "2026-12-30-jio-payments-bank-cyberangriff": {
+    "file": "pdi-20261230T110519Z-jio-payments-bank-cyberangriff.json",
+    "message_id": 4142,
+    "sent_at": "2026-12-30T11:08:45.862322+00:00"
   }
 }
