@@ -662,6 +662,60 @@ POSTS[18] = dict(
              + _CTA18 + '\n\n' + _HT7))
 
 
+# Beitrag 19 (Lauf vom 30.12.2026): Aufzählung, 4 Warnsignale vor jedem Coin (CoinGecko: 53 % gescheitert)
+_CTA19 = 'Speichere dir das, bevor du deinen nächsten Coin kaufst.'
+_SRC19 = 'CoinGecko, How Many Cryptocurrencies Have Failed?, Stand 17.04.2026'
+_S19 = [
+    ('Ein bekanntes Gesicht ist der Kaufgrund.',
+     'Ein Influencer zeigte seinen Coin. Ich kaufte für 5.000 $. Was ich da gekauft hatte, hab ich nie verstanden. Das Geld war weg.',
+     'Warnsignal 2 sitzt in der Gruppe'),
+    ('Das Team bleibt unsichtbar.',
+     'Ich war Admin in der Telegram-Gruppe eines Coin-Projekts. Auf meine Fragen nach dem Entwicklerteam kam nie eine Antwort.',
+     'Warnsignal 3 fühlt sich gut an'),
+    ('Der Kauf macht Herzklopfen.',
+     'Mein Memecoin war aufregend. Was dahintersteckte, wusste ich kaum. Am Ende stand ein Verlust.',
+     'Warnsignal 4 ist dein Test in 10 Sekunden'),
+    ('Du kannst ihn keinem in zwei Sätzen erklären.',
+     'Das ist heute meine feste Grenze. Kein Erklären, kein Kauf. An dieser Frage wäre jeder meiner drei Coins oben gescheitert.',
+     'Dein Merkzettel'),
+]
+_M19 = ['Ein Gesicht ist kein Kaufgrund', 'Kein bekanntes Team, kein Kauf',
+        'Herzklopfen beim Kauf ist ein Warnsignal', 'In zwei Sätzen erklären oder Finger weg']
+POSTS[19] = dict(
+    format='Aufzählung',
+    thema='4 Warnsignale vor jedem Coin: 53 % aller Coins gescheitert (CoinGecko), 5.000 $ Influencer-Coin, Team ohne Antwort, Memecoin (Bitcoin gegen Altcoins)',
+    slides=lambda: [
+        _h('<em>53 %</em> aller Coins sind gescheitert. Ich hab 5.000\u00a0$ auf einen gesetzt.',
+           sub='4 Warnsignale, die ich heute vor jedem Coin prüfe.', label='AUFZÄHLUNG',
+           cue='Die Zahl hinter den 53 %'),
+        _pr(big='13,4 Mio.', big_sub='von über 25,2 Mio. gelisteten Coins werden seit Mitte 2021 nie mehr gehandelt.',
+            source=_SRC19, cue='Warnsignal 1 hat mich 5.000 $ gekostet'),
+    ] + [_pt(i + 1, h, t, cue=c) for i, (h, t, c) in enumerate(_S19)] + [
+        _m(_M19, head='4 Warnsignale'),
+        _c(_CTA19)],
+    alt=['Aufzählung: 53 Prozent aller Coins sind gescheitert. Ich hab 5.000 Dollar auf einen gesetzt. 4 Warnsignale, die ich heute vor jedem Coin prüfe',
+         'Beleg: 13,4 Millionen von über 25,2 Millionen gelisteten Coins werden seit Mitte 2021 nie mehr gehandelt. Quelle: CoinGecko, Stand 17.04.2026'] +
+        ['Warnsignal %d: %s %s' % (i + 1, h, t) for i, (h, t, c) in enumerate(_S19)] +
+        ['Merkzettel, 4 Warnsignale: ' + '; '.join(_M19), _CTA19],
+    caption=('Mehr als jeder zweite Coin wird heute von keinem mehr gehandelt.\n\n'
+             'CoinGecko hat nachgezählt: Von über 25,2 Mio. Coins, die seit Juli 2021 gelistet wurden, sind 13,4 Mio. gescheitert. '
+             'Das sind 53,2 % (Quelle: CoinGecko, How Many Cryptocurrencies Have Failed?, Stand 17.04.2026).\n\n'
+             'Ich weiß, wie es dir geht. Ein neuer Coin, alle reden darüber, und du willst früh dabei sein.\n\n'
+             'Mir ging es genauso. Diese 4 Warnsignale hatte ich bei meinen eigenen Käufen vor mir:\n\n'
+             '1. Ein bekanntes Gesicht ist der Kaufgrund\n'
+             '– Ein Influencer zeigte seinen Coin. Ich kaufte für 5.000 $. Verstanden hab ich ihn nie. Das Geld war weg.\n\n'
+             '2. Das Team bleibt unsichtbar\n'
+             '– Als Admin in der Telegram-Gruppe eines Coin-Projekts fragte ich nach dem Entwicklerteam. Eine Antwort kam nie.\n\n'
+             '3. Der Kauf macht Herzklopfen\n'
+             '– Mein Memecoin war aufregend. Was dahintersteckte, wusste ich kaum. Am Ende stand ein Verlust.\n\n'
+             '4. Du kannst ihn keinem in zwei Sätzen erklären\n'
+             '– Das ist heute meine feste Grenze. Kein Erklären, kein Kauf.\n\n'
+             'Das habe ich herausgefunden: Langweilig kaufen schützt dein Geld besser als jede heiße Empfehlung.\n\n'
+             'Dein Merkzettel:\n' + ''.join('– %s\n' % x for x in _M19) + '\n'
+             'Keine Coin-Empfehlung, keine Kursprognose. Für jeden Krypto-Anfänger, der Bitcoin oder einen anderen Coin an einer Börse kaufen will und sich vor Betrug und Fehlgriffen schützen will.\n\n'
+             'Wie viele Coins hast du schon gekauft, die du keinem erklären konntest? Schreib die Zahl in die Kommentare.\n\n'
+             + _CTA19 + '\n\n' + _HT7))
+
 
 def render(n):
     p = POSTS[n]
