@@ -31,8 +31,8 @@ if not gruppe:
     print("Keine verknuepfte Diskussionsgruppe gefunden:", chat.get("description", "linked_chat_id leer"))
     sys.exit(1)
 ich = (api("getMe", {}).get("result") or {})
-status = (api("getChatMember", {"chat_id": gruppe, "user_id": ich.get("id")}).get("result") or {}).get("status")
-print("Bot-Status in der Gruppe:", status)
+mitglied = (api("getChatMember", {"chat_id": gruppe, "user_id": ich.get("id")}).get("result") or {})
+print("Bot-Status in der Gruppe:", mitglied.get("status"), "| anonym:", mitglied.get("is_anonymous"))
 antwort = api("sendMessage", {"chat_id": gruppe, "text": "Test"})
 if antwort.get("ok"):
     print("GESENDET, message_id", antwort["result"]["message_id"])
