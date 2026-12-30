@@ -1528,5 +1528,10 @@
     "file": "pdi-20261230T050611Z-fbi-ermittelt-gemini-hack.json",
     "message_id": 4135,
     "sent_at": "2026-12-30T05:13:47.569295+00:00"
+  },
+  "2026-12-30-oracle-16-mrd-openai-chips": {
+    "file": "pdi-20261230T060515Z-oracle-16-mrd-openai-chips.json",
+    "message_id": 4136,
+    "sent_at": "2026-12-30T06:06:37.189888+00:00"
   }
 }
