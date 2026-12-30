@@ -1518,5 +1518,10 @@
     "file": "pdi-20261230T030530Z-dollar-22-monats-hoch.json",
     "message_id": 4130,
     "sent_at": "2026-12-30T03:07:58.760857+00:00"
+  },
+  "2026-12-30-trump-erwaegt-iran-militaer": {
+    "file": "pdi-20261230T040523Z-trump-erwaegt-iran-militaer.json",
+    "message_id": 4132,
+    "sent_at": "2026-12-30T04:08:51.647731+00:00"
   }
 }
