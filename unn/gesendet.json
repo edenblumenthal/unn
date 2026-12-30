@@ -1606,5 +1606,10 @@
     "file": "unn-20261229T215441Z.json",
     "message_id": 31090,
     "sent_at": "2026-12-29T21:55:53.641562+00:00"
+  },
+  "2026-12-30-kiew-ballistischer-angriff-vor-waffenruhe": {
+    "file": "unn-20261230T005529Z.json",
+    "message_id": 31091,
+    "sent_at": "2026-12-30T00:59:10.444476+00:00"
   }
 }
