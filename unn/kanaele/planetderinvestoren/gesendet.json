@@ -1503,5 +1503,10 @@
     "file": "pdi-20261229T230644Z-ki-chefs-anhoerung-9-februar.json",
     "message_id": 4126,
     "sent_at": "2026-12-29T23:07:02.514700+00:00"
+  },
+  "2026-12-30-bitcoin-unter-48000": {
+    "file": "pdi-20261230T000521Z-bitcoin-unter-48000.json",
+    "message_id": 4128,
+    "sent_at": "2026-12-30T00:08:17.876394+00:00"
   }
 }
