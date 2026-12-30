@@ -1573,5 +1573,10 @@
     "file": "pdi-20261230T130612Z-bitcoin-etf-abfluesse-12-7-mio.json",
     "message_id": 4145,
     "sent_at": "2026-12-30T13:11:09.328171+00:00"
+  },
+  "2026-12-30-sharon-ai-920-mio-gpu-vertrag": {
+    "file": "pdi-20261230T140525Z-sharon-ai-920-mio-gpu-vertrag.json",
+    "message_id": 4146,
+    "sent_at": "2026-12-30T14:07:59.140499+00:00"
   }
 }
