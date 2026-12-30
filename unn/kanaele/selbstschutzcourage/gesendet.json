@@ -278,5 +278,10 @@
     "file": "ssc-20261229T191049Z-gedankenspiel-nachts-geraeusch-wohnung.json",
     "message_id": 82,
     "sent_at": "2026-12-29T19:13:07.402595+00:00"
+  },
+  "2026-12-30-lage-lesen-treppenhaus-hausflur": {
+    "file": "ssc-20261230T071045Z-lage-lesen-treppenhaus-hausflur.json",
+    "message_id": 83,
+    "sent_at": "2026-12-30T07:12:10.882895+00:00"
   }
 }
