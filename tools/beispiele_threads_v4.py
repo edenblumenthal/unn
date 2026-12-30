@@ -153,6 +153,8 @@ RESERVE = [
          text='Fünfstellig USDT in einer fremden Wallet. Gier zahlte die Gebühr.\n\nDie 12 Wörter standen öffentlich unter meinem Video. Ich loggte mich ein und zahlte rund 10 $ in TRX. Nach Minuten weg, mehrmals.\n\nFremdes Geld, das auf dich wartet, wartet auf deins.\n\nHättest du dich eingeloggt?'),
     dict(thema='Gier bei vier Griffen', feld='Psychologie', var='These', frei_ab='2027-01-17', verwendet=None,
          text='Gier fühlt sich an wie Mut. Sie kostet wie Leichtsinn.\n\nMein Memecoin war aufregend. Was dahintersteckt, wusste ich kaum. Das Geld war weg.\n\nWer sich beim Kauf mutig fühlt, prüft besser zweimal.\n\nWann hast du zuletzt aus Aufregung gekauft?'),
+    {'thema': 'Wallet-Drainer per Permit-Signatur (Scam Sniffer 2025)', 'feld': 'Betrug', 'var': 'These', 'frei_ab': '2027-01-20', 'verwendet': None, 'text': 'Eine Unterschrift in der Wallet ist eine Vollmacht für Fremde.\n\nIm September 2025 verlor eine Person so 6,5 Mio. $. Per Permit-Signatur, laut Scam Sniffer.\nGereicht hat ein Klick im Wallet-Fenster. Die 12 Wörter blieben geheim.\n\nWer unterschreibt, ohne zu lesen, gibt den Schlüssel ab.\n\nWas zeigt deine Wallet, bevor du unterschreibst?'},
+    {'thema': 'Wallet-Drainer per Permit-Signatur (Scam Sniffer 2025)', 'feld': 'Betrug', 'var': 'Story', 'frei_ab': '2027-01-20', 'verwendet': None, 'text': 'Sah echt aus. Darauf hab ich mich verlassen. 70.000 $ weg.\n\nBei mir war es eine Wallet-App. Den Anbieter gab es als Handy-App nie.\nWallet-Drainer nutzen denselben Griff. Eine Seite, die echt aussieht, und ein Fenster zum Unterschreiben.\n\nEchtes Aussehen ist der billigste Teil eines Betrugs.\n\nWorauf verlässt du dich, wenn eine Seite echt wirkt?'},
 ]
 
 if __name__ == '__main__':

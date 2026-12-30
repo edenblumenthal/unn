@@ -40,3 +40,5 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 34 | 04.01.2027 19:02 | Chat-Bild | Rückhol-Betrug nach Verlust (Thomas, 2,08 BTC) | threads/t-34.png | Betrug | Story | Zahlen: Rotation
 - 35 | 05.01.2027 08:41 | Erfolgsgeschichte | Influencer-Coin mit Rug Pull, heute System (5.000 $) |  | Betrug | Story | Zahlen: Stellschraube merkmal=Frage im Text
 - 36 | 05.01.2027 18:53 | Statement | Herzklopfen beim Memecoin-Kauf |  | Psychologie | These | Zahlen: Rotation
+- 37 | 06.01.2027 08:57 | Frage an die Zielgruppe | Fake-Admin schreibt privat an (Telegram-Gruppe, 4.000 bis 5.000 €) |  | Betrug | Frage | Zahlen: Stellschraube merkmal=Frage im Text
+- 38 | 06.01.2027 19:04 | Thread | Wallet-Drainer per Permit-Signatur (6,5 Mio. $, Scam Sniffer 2025) |  | Betrug | Fall | Zahlen: Rotation · eigene Antworten 5
