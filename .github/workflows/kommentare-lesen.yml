@@ -1,0 +1,30 @@
+name: Kommentare lesen
+# Liest die Kommentare der Diskussionsgruppe und legt sie verschluesselt im Zweig ab. Sendet nichts.
+on:
+  push:
+    paths:
+      - unn/kommentare/lesen_anstoss.txt
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kommentare-konto
+  cancel-in-progress: false
+
+jobs:
+  lesen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      KEY: ${{ secrets.TELEGRAM_TOKEN_SELBSTSCHUTZCOURAGE }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet --break-system-packages telethon || python3 -m pip install --quiet telethon
+      - run: python3 unn/kommentare/lesen.py
+      - run: |
+          git config user.name "UNN Bot"
+          git config user.email "unn@users.noreply.github.com"
+          git add unn/kommentare/kommentare.enc unn/kommentare/kommentare.key.enc
+          git commit -q -m "Kommentare: gelesen" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin "${{ github.ref_name }}" && git push -q origin "HEAD:${{ github.ref_name }}" && exit 0; sleep 4; done; exit 1
