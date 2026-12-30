@@ -1651,5 +1651,10 @@
     "file": "unn-20261230T135622Z.json",
     "message_id": 31106,
     "sent_at": "2026-12-30T13:59:59.279108+00:00"
+  },
+  "2026-12-30-gefangenenaustausch-erste-stufe-abgeschlossen": {
+    "file": "unn-20261230T155629Z.json",
+    "message_id": 31108,
+    "sent_at": "2026-12-30T15:57:38.690331+00:00"
   }
 }
