@@ -293,5 +293,10 @@
     "file": "ssc-20261230T161040Z-mythos-kraft-entscheidet.json",
     "message_id": 85,
     "sent_at": "2026-12-30T16:13:58.588840+00:00"
+  },
+  "2026-12-30-recht-messer-fuehren": {
+    "file": "ssc-20261230T191103Z-recht-messer-fuehren.json",
+    "message_id": 86,
+    "sent_at": "2026-12-30T19:12:49.477637+00:00"
   }
 }

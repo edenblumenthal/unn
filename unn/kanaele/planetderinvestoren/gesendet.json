@@ -1603,5 +1603,10 @@
     "file": "pdi-20261230T180526Z-oelpreis-faellt-us-lager.json",
     "message_id": 4152,
     "sent_at": "2026-12-30T18:07:50.851198+00:00"
+  },
+  "2026-12-30-fed-protokoll-weitere-erhoehungen": {
+    "file": "pdi-20261230T191038Z-fed-protokoll-weitere-erhoehungen.json",
+    "message_id": 4153,
+    "sent_at": "2026-12-30T19:12:46.307758+00:00"
   }
 }
