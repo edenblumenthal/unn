@@ -1631,5 +1631,10 @@
     "file": "unn-20261230T055426Z.json",
     "message_id": 31096,
     "sent_at": "2026-12-30T05:56:10.122732+00:00"
+  },
+  "2026-12-30-bda-umfrage-neun-von-zehn-unzufrieden": {
+    "file": "unn-20261230T065242Z.json",
+    "message_id": 31097,
+    "sent_at": "2026-12-30T06:53:18.170116+00:00"
   }
 }
