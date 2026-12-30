@@ -1563,5 +1563,10 @@
     "file": "pdi-20261230T120544Z-binance-stablecoin-zufluss-1-9-mrd.json",
     "message_id": 4143,
     "sent_at": "2026-12-30T12:06:08.870545+00:00"
+  },
+  "2026-12-30-satoshi-1-117-mio-btc": {
+    "file": "pdi-20261230T130611Z-satoshi-1-117-mio-btc.json",
+    "message_id": 4144,
+    "sent_at": "2026-12-30T13:07:03.246985+00:00"
   }
 }
