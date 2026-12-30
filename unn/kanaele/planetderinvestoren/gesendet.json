@@ -1588,5 +1588,10 @@
     "file": "pdi-20261230T160523Z-cyber-aktien-rally-gemini.json",
     "message_id": 4148,
     "sent_at": "2026-12-30T16:05:43.740181+00:00"
+  },
+  "2026-12-30-snap-vergleich-500-mio": {
+    "file": "pdi-20261230T160525Z-snap-vergleich-500-mio.json",
+    "message_id": 4149,
+    "sent_at": "2026-12-30T16:09:51.159325+00:00"
   }
 }
