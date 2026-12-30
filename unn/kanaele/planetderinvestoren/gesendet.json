@@ -1568,5 +1568,10 @@
     "file": "pdi-20261230T130611Z-satoshi-1-117-mio-btc.json",
     "message_id": 4144,
     "sent_at": "2026-12-30T13:07:03.246985+00:00"
+  },
+  "2026-12-30-bitcoin-etf-abfluesse-12-7-mio": {
+    "file": "pdi-20261230T130612Z-bitcoin-etf-abfluesse-12-7-mio.json",
+    "message_id": 4145,
+    "sent_at": "2026-12-30T13:11:09.328171+00:00"
   }
 }
