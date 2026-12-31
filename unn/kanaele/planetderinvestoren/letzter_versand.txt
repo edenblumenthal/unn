@@ -1,1 +1,1 @@
-2026-12-31T13:09:06.605222+00:00 | 2026-12-31-usa-kupferzoll-15-prozent | message_id=4171
+2026-12-31T14:06:23.437663+00:00 | 2026-12-31-bitcoin-jahresminus-43-prozent | message_id=4173

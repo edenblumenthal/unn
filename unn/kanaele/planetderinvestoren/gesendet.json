@@ -1688,5 +1688,10 @@
     "file": "pdi-20261231T130528Z-usa-kupferzoll-15-prozent.json",
     "message_id": 4171,
     "sent_at": "2026-12-31T13:09:06.605222+00:00"
+  },
+  "2026-12-31-bitcoin-jahresminus-43-prozent": {
+    "file": "pdi-20261231T140458Z-bitcoin-jahresminus-43-prozent.json",
+    "message_id": 4173,
+    "sent_at": "2026-12-31T14:06:23.437663+00:00"
   }
 }
