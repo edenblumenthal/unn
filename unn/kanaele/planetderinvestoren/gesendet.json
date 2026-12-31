@@ -1623,5 +1623,10 @@
     "file": "pdi-20261230T230515Z-bittensor-hack-36-mio.json",
     "message_id": 4158,
     "sent_at": "2026-12-30T23:08:15.627307+00:00"
+  },
+  "2026-12-31-rhode-island-justiz-cyberangriff": {
+    "file": "pdi-20261231T000510Z-rhode-island-justiz-cyberangriff.json",
+    "message_id": 4159,
+    "sent_at": "2026-12-31T00:05:22.433663+00:00"
   }
 }
