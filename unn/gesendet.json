@@ -1756,5 +1756,10 @@
     "file": "unn-20261231T125516Z.json",
     "message_id": 31139,
     "sent_at": "2026-12-31T12:57:44.450997+00:00"
+  },
+  "2026-12-31-tankrabatt-ende-chaos-tankstellen": {
+    "file": "unn-20261231T145540Z.json",
+    "message_id": 31140,
+    "sent_at": "2026-12-31T14:59:52.991380+00:00"
   }
 }
