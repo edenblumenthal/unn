@@ -1713,5 +1713,10 @@
     "file": "pdi-20261231T180533Z-wall-street-letzter-handelstag-oel.json",
     "message_id": 4177,
     "sent_at": "2026-12-31T18:06:37.964896+00:00"
+  },
+  "2026-12-31-bitcoin-wieder-unter-50000": {
+    "file": "pdi-20261231T190638Z-bitcoin-wieder-unter-50000.json",
+    "message_id": 4178,
+    "sent_at": "2026-12-31T19:07:19.420627+00:00"
   }
 }
