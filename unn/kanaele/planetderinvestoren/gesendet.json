@@ -1723,5 +1723,10 @@
     "file": "pdi-20261231T200537Z-anthropic-aktie-minus-6-sicherheit.json",
     "message_id": 4179,
     "sent_at": "2026-12-31T20:08:04.450816+00:00"
+  },
+  "2026-12-31-krypto-hacks-2026-rekord-9-mrd": {
+    "file": "pdi-20261231T210601Z-krypto-hacks-2026-rekord-9-mrd.json",
+    "message_id": 4180,
+    "sent_at": "2026-12-31T21:09:04.926897+00:00"
   }
 }
