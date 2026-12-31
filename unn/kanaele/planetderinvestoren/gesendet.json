@@ -1718,5 +1718,10 @@
     "file": "pdi-20261231T190638Z-bitcoin-wieder-unter-50000.json",
     "message_id": 4178,
     "sent_at": "2026-12-31T19:07:19.420627+00:00"
+  },
+  "2026-12-31-anthropic-aktie-minus-6-sicherheit": {
+    "file": "pdi-20261231T200537Z-anthropic-aktie-minus-6-sicherheit.json",
+    "message_id": 4179,
+    "sent_at": "2026-12-31T20:08:04.450816+00:00"
   }
 }
