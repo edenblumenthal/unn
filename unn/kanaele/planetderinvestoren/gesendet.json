@@ -1733,5 +1733,10 @@
     "file": "pdi-20261231T220505Z-wall-street-jahresschluss-2026.json",
     "message_id": 4181,
     "sent_at": "2026-12-31T22:05:53.112781+00:00"
+  },
+  "2026-12-31-certik-dezember-179-mio": {
+    "file": "pdi-20261231T230458Z-certik-dezember-179-mio.json",
+    "message_id": 4182,
+    "sent_at": "2026-12-31T23:06:43.761590+00:00"
   }
 }
