@@ -458,5 +458,10 @@
     "file": "gs-20261231T122700Z-alltag-alkoholpause-januar.json",
     "message_id": 8847,
     "sent_at": "2026-12-31T12:28:06.178682+00:00"
+  },
+  "2026-12-31-studie-neujahrsvorsaetze-smart": {
+    "file": "gs-20261231T153100Z-studie-neujahrsvorsaetze-smart.json",
+    "message_id": 8850,
+    "sent_at": "2026-12-31T15:32:40.365423+00:00"
   }
 }
