@@ -1,1 +1,1 @@
-2026-12-31T12:07:35.155169+00:00 | 2026-12-31-stoxx600-jahresplus-12-prozent | message_id=4170
+2026-12-31T13:09:06.605222+00:00 | 2026-12-31-usa-kupferzoll-15-prozent | message_id=4171
