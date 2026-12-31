@@ -1708,5 +1708,10 @@
     "file": "pdi-20261231T171207Z-us-rendite-10j-5-18-prozent.json",
     "message_id": 4176,
     "sent_at": "2026-12-31T17:13:58.530142+00:00"
+  },
+  "2026-12-31-wall-street-letzter-handelstag-oel": {
+    "file": "pdi-20261231T180533Z-wall-street-letzter-handelstag-oel.json",
+    "message_id": 4177,
+    "sent_at": "2026-12-31T18:06:37.964896+00:00"
   }
 }
