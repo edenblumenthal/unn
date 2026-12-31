@@ -1633,5 +1633,10 @@
     "file": "pdi-20261231T010502Z-anthropic-hackversuche-abgewehrt.json",
     "message_id": 4160,
     "sent_at": "2026-12-31T01:06:33.745408+00:00"
+  },
+  "2026-12-31-bitcoin-rally-knapp-50000": {
+    "file": "pdi-20261231T020548Z-bitcoin-rally-knapp-50000.json",
+    "message_id": 4161,
+    "sent_at": "2026-12-31T02:07:45.306687+00:00"
   }
 }
