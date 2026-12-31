@@ -422,6 +422,24 @@ PINS = {
      vz_card('Blockchain', 'ein Kassenbuch, das jeder sehen kann'),
      ['Börse: hier kaufst du', 'Wallet: hält deine Schlüssel', '12 Wörter: Schlüssel zu allem'],
      'Speichern für deinen ersten Kauf', size='sm', marks='num', start=2)),
+    # Eingeplant am 31.12.2026
+ '171': dict(nr=171, datum='07.01.2027', pinnwand='Krypto-Betrug erkennen', uhrzeit='10:47', format='Entscheidungsbaum', farbe='akzent',
+  titel='Bitcoin-Automat Betrug: 10.000 $ Verlust im Mittel (FTC)? 3 Fragen, bevor du Bargeld einwirfst',
+  beschreibung='Bitcoin-Automat Betrug kostet Betroffene in den USA im Mittel 10.000 $ pro Fall (Quelle: FTC, erstes Halbjahr 2024). Meist ruft jemand als Behörde, Firma oder Support an und will dein Erspartes „schützen“. Du sollst Bargeld abheben und es per QR-Code in einen Automaten werfen. Ich hab 70.000 $ an eine Wallet-App verloren, die echt aussah. Echt wirken beweist nichts. Die drei Fragen im Bild gehst du vor jedem Abheben durch. Mehr im kostenlosen Training über den Link.',
+  alt='Bitcoin-Automat Betrug: Entscheidungsbaum mit drei Fragen, bevor du Bargeld in einen Automaten wirfst.',
+  bau=lambda: pin2('acc', '<em>10.000\u00a0$</em> in den Bitcoin-Automaten? 3\u00a0Fragen davor',
+     vz_flow(['Will ein Anrufer an dein Erspartes?', 'Sollst du dafür Bargeld abheben?', 'Kommt dazu ein QR-Code?'],
+             'Kein Ja. Trotzdem auflegen und selbst zurückrufen.'),
+     [], 'Speichern, bevor du Bargeld abhebst', size='sm')),
+ '172': dict(nr=172, datum='07.01.2027', pinnwand='Krypto-Betrug erkennen', uhrzeit='21:03', format='Echt gegen Fake', farbe='schwarz',
+  titel='Krypto Betrug erkennen: Tipps aus der WhatsApp-Gruppe echt? 3 Zeichen für Fake (Verbraucherzentrale)',
+  beschreibung='Krypto Betrug erkennen in WhatsApp-Gruppen fängt beim Versprechen an. Laut Verbraucherzentrale locken Betrüger dort mit bekannten Namen, einer „Assistenz“ und hohen Renditen. Am Ende geht das Geld an eine fremde Wallet und wird nie angelegt (Stand: 17.09.2026). Lange hab ich vor jedem Kauf die Bestätigung von anderen gesucht. Ein Ja aus der Gruppe hat mir nie gesagt, was ich da kaufe. Der Vergleich im Bild ist nachgestellt. Mehr im kostenlosen Training über den Link.',
+  alt='Krypto Betrug erkennen: nachgestellter Vergleich, echte Info mit Haken, Fake-WhatsApp-Gruppe mit Kreuzen und Stempel.',
+  bau=lambda: pin2('', 'WhatsApp-Gruppe mit Krypto-Tipps: <em>echt</em> oder Fake?',
+     vz_vs2('Echte Info', ['Nennt die Risiken', 'Kein Zeitdruck', 'Du kaufst selbst'],
+            'Fake-Gruppe', ['Hohe Rendite, „sicher“', 'Nur wenige Plätze frei', 'Geld an fremde Wallet'],
+            stamp='Fake', note='Nachgestellt'),
+     [], 'Speichern vor dem nächsten Gruppen-Link', size='sm')),
 }
 
 
