@@ -463,5 +463,10 @@
     "file": "gs-20261231T153100Z-studie-neujahrsvorsaetze-smart.json",
     "message_id": 8850,
     "sent_at": "2026-12-31T15:32:40.365423+00:00"
+  },
+  "2026-12-31-studie-alzheimer-bluttest-diagnose": {
+    "file": "gs-20261231T182941Z-studie-alzheimer-bluttest-diagnose.json",
+    "message_id": 8853,
+    "sent_at": "2026-12-31T18:30:55.032946+00:00"
   }
 }
