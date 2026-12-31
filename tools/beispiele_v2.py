@@ -783,7 +783,7 @@ POSTS[20] = dict(
              '1. „Schicken Sie mir einen Screenshot … damit ich sehen kann.“ Ein Screenshot zeigt einem Fremden, was in deiner Wallet liegt.\n'
              '2. „Die Münze steigt jetzt, also ist es zu Ihrem eigenen Vorteil …“ Gewinn plus Eile, damit du handelst, bevor du nachdenkst.\n'
              '3. „… damit ich Ihnen unsere Dapp senden kann, um die Wallet vor unbekannten internen Hacks zu schützen.“ Eine fremde App zum Schutz ist das stärkste Warnsignal.\n\n'
-             'Und als sie zweifelte, kam: „Sie werden sicherlich Ihr gesamtes Geld zurückbekommen.“\n\n'
+             'Auch dieser Satz fiel im Chat: „Sie werden sicherlich Ihr gesamtes Geld zurückbekommen.“\n\n'
              'Lena hat den „Support“ blockiert und sich Hilfe vor Ort gesucht.\n\n'
              'Die milde Seite: Fragen darfst du. Lange hab ich selbst bei anderen nach Bestätigung gesucht. Frag ohne Beträge, ohne Screenshot, ohne Wallet-Details. Und antworte keinem, der dich danach privat anschreibt.\n\n'
              'Dein Merkzettel:\n' + ''.join('– %s\n' % x for x in _M20) + '\n'
