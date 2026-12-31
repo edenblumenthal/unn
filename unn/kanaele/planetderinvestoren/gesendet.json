@@ -1653,5 +1653,10 @@
     "file": "pdi-20261231T060533Z-china-pmi-dezember-49-5.json",
     "message_id": 4164,
     "sent_at": "2026-12-31T06:07:51.454749+00:00"
+  },
+  "2026-12-31-blackrock-ethb-rekordabfluss": {
+    "file": "pdi-20261231T071138Z-blackrock-ethb-rekordabfluss.json",
+    "message_id": 4165,
+    "sent_at": "2026-12-31T07:13:04.498813+00:00"
   }
 }

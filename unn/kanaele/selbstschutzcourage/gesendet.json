@@ -298,5 +298,10 @@
     "file": "ssc-20261230T191103Z-recht-messer-fuehren.json",
     "message_id": 86,
     "sent_at": "2026-12-30T19:12:49.477637+00:00"
+  },
+  "2026-12-31-lage-lesen-silvesternacht-plan": {
+    "file": "ssc-20261231T071200Z-lage-lesen-silvesternacht-plan.json",
+    "message_id": 87,
+    "sent_at": "2026-12-31T07:13:09.805926+00:00"
   }
 }
