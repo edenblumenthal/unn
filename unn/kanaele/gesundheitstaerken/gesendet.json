@@ -453,5 +453,10 @@
     "file": "gs-20261231T092800Z-alltag-honig-husten-kinder.json",
     "message_id": 8844,
     "sent_at": "2026-12-31T09:27:48.966855+00:00"
+  },
+  "2026-12-31-alltag-alkoholpause-januar": {
+    "file": "gs-20261231T122700Z-alltag-alkoholpause-januar.json",
+    "message_id": 8847,
+    "sent_at": "2026-12-31T12:28:06.178682+00:00"
   }
 }
