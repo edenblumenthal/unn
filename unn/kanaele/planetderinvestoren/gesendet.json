@@ -1638,5 +1638,10 @@
     "file": "pdi-20261231T020548Z-bitcoin-rally-knapp-50000.json",
     "message_id": 4161,
     "sent_at": "2026-12-31T02:07:45.306687+00:00"
+  },
+  "2026-12-31-bitcoin-ueber-51000": {
+    "file": "pdi-20261231T040524Z-bitcoin-ueber-51000.json",
+    "message_id": 4162,
+    "sent_at": "2026-12-31T04:05:42.045174+00:00"
   }
 }
