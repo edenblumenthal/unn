@@ -1673,5 +1673,10 @@
     "file": "pdi-20261231T100511Z-ether-vierwochenhoch.json",
     "message_id": 4168,
     "sent_at": "2026-12-31T10:08:53.276142+00:00"
+  },
+  "2026-12-31-globale-fusionen-5-2-billionen": {
+    "file": "pdi-20261231T110526Z-globale-fusionen-5-2-billionen.json",
+    "message_id": 4169,
+    "sent_at": "2026-12-31T11:06:10.456953+00:00"
   }
 }
