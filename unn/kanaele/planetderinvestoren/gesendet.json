@@ -1628,5 +1628,10 @@
     "file": "pdi-20261231T000510Z-rhode-island-justiz-cyberangriff.json",
     "message_id": 4159,
     "sent_at": "2026-12-31T00:05:22.433663+00:00"
+  },
+  "2026-12-31-anthropic-hackversuche-abgewehrt": {
+    "file": "pdi-20261231T010502Z-anthropic-hackversuche-abgewehrt.json",
+    "message_id": 4160,
+    "sent_at": "2026-12-31T01:06:33.745408+00:00"
   }
 }
