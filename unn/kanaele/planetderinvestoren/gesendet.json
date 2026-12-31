@@ -1698,5 +1698,10 @@
     "file": "pdi-20261231T150535Z-gold-silber-jahresminus.json",
     "message_id": 4174,
     "sent_at": "2026-12-31T15:07:39.676131+00:00"
+  },
+  "2026-12-31-sp500-schwaechstes-jahr-seit-2022": {
+    "file": "pdi-20261231T150541Z-sp500-schwaechstes-jahr-seit-2022.json",
+    "message_id": 4175,
+    "sent_at": "2026-12-31T15:11:47.504752+00:00"
   }
 }
