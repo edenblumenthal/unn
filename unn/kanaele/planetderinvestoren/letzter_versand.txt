@@ -1,1 +1,1 @@
-2026-12-31T08:06:08.745731+00:00 | 2026-12-31-bitcoin-short-liquidationen-424-mio | message_id=4166
+2026-12-31T09:07:20.861333+00:00 | 2026-12-31-oelpreis-iran-plus-4-prozent | message_id=4167
