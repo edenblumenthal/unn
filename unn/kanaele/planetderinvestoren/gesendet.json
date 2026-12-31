@@ -1728,5 +1728,10 @@
     "file": "pdi-20261231T210601Z-krypto-hacks-2026-rekord-9-mrd.json",
     "message_id": 4180,
     "sent_at": "2026-12-31T21:09:04.926897+00:00"
+  },
+  "2026-12-31-wall-street-jahresschluss-2026": {
+    "file": "pdi-20261231T220505Z-wall-street-jahresschluss-2026.json",
+    "message_id": 4181,
+    "sent_at": "2026-12-31T22:05:53.112781+00:00"
   }
 }
