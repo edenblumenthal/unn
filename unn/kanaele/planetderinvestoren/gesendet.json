@@ -1703,5 +1703,10 @@
     "file": "pdi-20261231T150541Z-sp500-schwaechstes-jahr-seit-2022.json",
     "message_id": 4175,
     "sent_at": "2026-12-31T15:11:47.504752+00:00"
+  },
+  "2026-12-31-us-rendite-10j-5-18-prozent": {
+    "file": "pdi-20261231T171207Z-us-rendite-10j-5-18-prozent.json",
+    "message_id": 4176,
+    "sent_at": "2026-12-31T17:13:58.530142+00:00"
   }
 }
