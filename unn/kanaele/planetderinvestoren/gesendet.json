@@ -1643,5 +1643,10 @@
     "file": "pdi-20261231T040524Z-bitcoin-ueber-51000.json",
     "message_id": 4162,
     "sent_at": "2026-12-31T04:05:42.045174+00:00"
+  },
+  "2026-12-31-hang-seng-jahresminus-11-prozent": {
+    "file": "pdi-20261231T050555Z-hang-seng-jahresminus-11-prozent.json",
+    "message_id": 4163,
+    "sent_at": "2026-12-31T05:06:58.012163+00:00"
   }
 }
