@@ -303,5 +303,10 @@
     "file": "ssc-20261231T071200Z-lage-lesen-silvesternacht-plan.json",
     "message_id": 87,
     "sent_at": "2026-12-31T07:13:09.805926+00:00"
+  },
+  "2026-12-31-gedankenspiel-taxi-falsche-route": {
+    "file": "ssc-20261231T111045Z-gedankenspiel-taxi-falsche-route.json",
+    "message_id": 88,
+    "sent_at": "2026-12-31T11:14:26.073581+00:00"
   }
 }
