@@ -1678,5 +1678,10 @@
     "file": "pdi-20261231T110526Z-globale-fusionen-5-2-billionen.json",
     "message_id": 4169,
     "sent_at": "2026-12-31T11:06:10.456953+00:00"
+  },
+  "2026-12-31-stoxx600-jahresplus-12-prozent": {
+    "file": "pdi-20261231T120540Z-stoxx600-jahresplus-12-prozent.json",
+    "message_id": 4170,
+    "sent_at": "2026-12-31T12:07:35.155169+00:00"
   }
 }
