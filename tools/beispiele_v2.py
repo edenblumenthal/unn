@@ -730,3 +730,63 @@ def render(n):
 if __name__ == '__main__':
     for n in ([int(a) for a in sys.argv[1:]] or sorted(POSTS)):
         render(n)
+
+
+# ---------------- Beitrag 20: Statement-Karussell (31.12.2026 angelegt, Veröffentlichung 07.01.2027)
+from gen import s_chat
+_CTA20 = 'Schick das jemandem, der in Krypto-Gruppen unterwegs ist.'
+_CAP20 = 'Zitat des falschen Supports aus Lenas Chat'
+_Q20 = [
+    ('Satz 1: Der Screenshot', '„Schicken Sie mir einen Screenshot … damit ich sehen kann.“',
+     'Ein Screenshot zeigt einem Fremden, was in deiner Wallet liegt und welche App du nutzt.',
+     'Satz 2 setzt dich unter Druck'),
+    ('Satz 2: Der Zeitdruck', '„Die Münze steigt jetzt, also ist es zu Ihrem eigenen Vorteil …“',
+     'Gewinn plus Eile. Wer drängt, will, dass du handelst, bevor du nachdenkst.',
+     'Satz 3 klingt nach Schutz'),
+    ('Satz 3: Die fremde App', '„… damit ich Ihnen unsere Dapp senden kann, um die Wallet vor unbekannten internen Hacks zu schützen.“',
+     'Eine App von einem Fremden, die deine Wallet schützen soll, ist das stärkste Warnsignal.',
+     'Und jetzt die milde Seite'),
+]
+_M20 = ['Frag öffentlich, antworte privat keinem', 'Kein Screenshot deiner Wallet an Fremde',
+        '„Jetzt sofort“ heißt: erst recht warten', 'Keine App und kein Link von einem Helfer',
+        'Echter Support schreibt dir nie zuerst']
+POSTS[20] = dict(
+    format='Statement-Karussell',
+    thema='Frag in einer Krypto-Gruppe nie öffentlich nach Hilfe: Lena, rund 1.000 € aus zwei Wallets, 3 Sätze des falschen Supports (falscher Support)',
+    slides=lambda: [
+        s_hook('Frag in einer Krypto-Gruppe <em>nie</em> öffentlich nach Hilfe.',
+               sub='Lena (Name geändert) tat es. Danach fehlten rund 1.000\u00a0€.', label='STATEMENT',
+               cue='Was dann passierte'),
+        s_proof(head='Lena (Name geändert), aus meiner Community', big='1.000 €',
+                big_sub='rund, in wenigen Wochen, aus zwei Wallets. Begonnen hat es mit ihrer Bitte um Hilfe in einer Krypto-Gruppe. Gemeldet hat sich ein „Community Support“.',
+                cue='Der Satz, an dem du es zuerst erkennst'),
+    ] + [s_chat([('er', q)], tag=t, note=n, cue=c, caption=_CAP20) for (t, q, n, c) in _Q20] + [
+        s_point('', 'Fragen darfst du. Nur anders.',
+                'Lange hab ich selbst bei anderen nach Bestätigung gesucht. Fragen ist menschlich. Frag ohne Beträge, ohne Screenshot, ohne Wallet-Details. Und antworte keinem, der dich danach privat anschreibt.',
+                cue='Dein Merkzettel'),
+        s_memo(_M20),
+        s_cta(_CTA20)],
+    alt=['Statement: Frag in einer Krypto-Gruppe nie öffentlich nach Hilfe. Lena, Name geändert, tat es. Danach fehlten rund 1.000 Euro',
+         'Beleg: Lena, Name geändert, aus meiner Community. Rund 1.000 Euro in wenigen Wochen aus zwei Wallets. Begonnen hat es mit ihrer Bitte um Hilfe in einer Krypto-Gruppe, gemeldet hat sich ein Community Support'] +
+        ['%s. Chatblase des falschen Supports: %s %s' % (t, q, n) for (t, q, n, c) in _Q20] +
+        ['Fragen darfst du, nur anders: ohne Beträge, ohne Screenshot, ohne Wallet-Details, und keinem antworten, der dich danach privat anschreibt',
+         'Merkzettel: ' + '; '.join(_M20), _CTA20],
+    caption=('Rund 1.000 € in wenigen Wochen. Begonnen hat es mit einer einzigen Frage.\n\n'
+             'Meine These: Frag in einer Krypto-Gruppe nie öffentlich nach Hilfe mit deiner Wallet.\n\n'
+             'Ich weiß, wie es dir geht. Du steckst fest, die Börse oder die Wallet macht etwas Seltsames, und in der Gruppe sind doch so viele, die sich auskennen.\n\n'
+             'Lena (Name geändert) aus meiner Community hat genau das getan. Sie ist anonym und mit ihrer Zustimmung hier.\n'
+             '– Sie bat in einer Krypto-Gruppe um Hilfe.\n'
+             '– Ein „Community Support“ meldete sich bei ihr.\n'
+             '– Sie folgte seinen Anweisungen. Währenddessen wurde ihre Wallet leergeräumt.\n'
+             '– In wenigen Wochen fehlten rund 1.000 € aus zwei Wallets.\n\n'
+             'Drei Sätze aus ihrem Chat, an denen du den falschen Support erkennst:\n'
+             '1. „Schicken Sie mir einen Screenshot … damit ich sehen kann.“ Ein Screenshot zeigt einem Fremden, was in deiner Wallet liegt.\n'
+             '2. „Die Münze steigt jetzt, also ist es zu Ihrem eigenen Vorteil …“ Gewinn plus Eile, damit du handelst, bevor du nachdenkst.\n'
+             '3. „… damit ich Ihnen unsere Dapp senden kann, um die Wallet vor unbekannten internen Hacks zu schützen.“ Eine fremde App zum Schutz ist das stärkste Warnsignal.\n\n'
+             'Und als sie zweifelte, kam: „Sie werden sicherlich Ihr gesamtes Geld zurückbekommen.“\n\n'
+             'Lena hat den „Support“ blockiert und sich Hilfe vor Ort gesucht.\n\n'
+             'Die milde Seite: Fragen darfst du. Lange hab ich selbst bei anderen nach Bestätigung gesucht. Frag ohne Beträge, ohne Screenshot, ohne Wallet-Details. Und antworte keinem, der dich danach privat anschreibt.\n\n'
+             'Dein Merkzettel:\n' + ''.join('– %s\n' % x for x in _M20) + '\n'
+             'Keine Coin-Empfehlung, keine Anbieter-Empfehlung. Für jeden Krypto-Anfänger, der in Gruppen zu Bitcoin, Wallet und Börse unterwegs ist und sich vor Betrug schützen will.\n\n'
+             'Hat dich nach einer Frage in einer Gruppe schon mal ein „Support“ privat angeschrieben? Schreib Ja oder Nein in die Kommentare.\n\n'
+             + _CTA20 + '\n\n' + _HT7))

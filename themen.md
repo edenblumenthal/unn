@@ -22,3 +22,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ | <Format> | <Thema>`. Rotation: 1 Statemen
 - 17 | 04.01.2027 | Schritt-für-Schritt-Anleitung | So kaufe ich heute: 4 grobe Schritte, der Kurs von heute entscheidet keinen (Sparplan statt Timing, Panikverkauf Ende 2024) | Zahlen: Rotation
 - 18 | 05.01.2027 | FAQ beantworten | Bin ich als absoluter Anfänger richtig? Null Vorwissen kostete mich nie Geld, geliehenes Wissen 5.000 $ (Influencer-Coin, Bestätigungssuche, Netzwerkgebühr) | Zahlen: Rotation
 - 19 | 06.01.2027 | Aufzählung | 4 Warnsignale vor jedem Coin: 53 % aller Coins gescheitert (CoinGecko), 5.000 $ Influencer-Coin, Team ohne Antwort, Memecoin (Bitcoin gegen Altcoins) | Zahlen: Rotation
+- 20 | 07.01.2027 | Statement-Karussell | Frag in einer Krypto-Gruppe nie öffentlich nach Hilfe: Lena, rund 1.000 € aus zwei Wallets, 3 Sätze des falschen Supports (falscher Support) | Zahlen: Rotation
