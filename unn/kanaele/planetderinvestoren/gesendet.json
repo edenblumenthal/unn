@@ -1668,5 +1668,10 @@
     "file": "pdi-20261231T090516Z-oelpreis-iran-plus-4-prozent.json",
     "message_id": 4167,
     "sent_at": "2026-12-31T09:07:20.861333+00:00"
+  },
+  "2026-12-31-ether-vierwochenhoch": {
+    "file": "pdi-20261231T100511Z-ether-vierwochenhoch.json",
+    "message_id": 4168,
+    "sent_at": "2026-12-31T10:08:53.276142+00:00"
   }
 }
