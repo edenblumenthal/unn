@@ -1,1 +1,1 @@
-2026-12-31T07:13:04.498813+00:00 | 2026-12-31-blackrock-ethb-rekordabfluss | message_id=4165
+2026-12-31T08:06:08.745731+00:00 | 2026-12-31-bitcoin-short-liquidationen-424-mio | message_id=4166
