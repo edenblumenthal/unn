@@ -1786,5 +1786,10 @@
     "file": "unn-20261231T235402Z.json",
     "message_id": 31147,
     "sent_at": "2026-12-31T23:55:24.903506+00:00"
+  },
+  "2027-01-01-berlin-rigaer-strasse-angriff-polizei": {
+    "file": "unn-20261231T235403Z.json",
+    "message_id": 31149,
+    "sent_at": "2026-12-31T23:59:32.038017+00:00"
   }
 }
