@@ -1773,5 +1773,10 @@
     "file": "pdi-20270101T080500Z-kalifornien-ki-kennzeichnung-hosting.json",
     "message_id": 4192,
     "sent_at": "2027-01-01T08:09:09.643184+00:00"
+  },
+  "2027-01-01-bitcoin-jahresverlust-2026": {
+    "file": "pdi-20270101T090511Z-bitcoin-jahresverlust-2026.json",
+    "message_id": 4193,
+    "sent_at": "2027-01-01T09:06:20.920439+00:00"
   }
 }
