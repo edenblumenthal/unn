@@ -498,5 +498,10 @@
     "file": "gs-20270101T182440Z-naturmedizin-chinarinde-appetit.json",
     "message_id": 8876,
     "sent_at": "2027-01-01T18:26:51.617860+00:00"
+  },
+  "2027-01-01-alltag-ausschlafen-wochenende-schlafmangel": {
+    "file": "gs-20270101T202405Z-alltag-ausschlafen-wochenende-schlafmangel.json",
+    "message_id": 8880,
+    "sent_at": "2027-01-01T20:25:08.255375+00:00"
   }
 }
