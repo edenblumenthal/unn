@@ -790,3 +790,39 @@ POSTS[20] = dict(
              'Keine Coin-Empfehlung, keine Anbieter-Empfehlung. Für jeden Krypto-Anfänger, der in Gruppen zu Bitcoin, Wallet und Börse unterwegs ist und sich vor Betrug schützen will.\n\n'
              'Hat dich nach einer Frage in einer Gruppe schon mal ein „Support“ privat angeschrieben? Schreib Ja oder Nein in die Kommentare.\n\n'
              + _CTA20 + '\n\n' + _HT7))
+
+
+# ---------------- Beitrag 21: Gegenüberstellung (01.01.2027 angelegt, Veröffentlichung 08.01.2027)
+_CTA21 = 'Speichere dir das, bevor du zum ersten Mal mit Krypto bezahlst.'
+_SRC21 = 'BTC Map, Global Metrics, Stand 31.08.2026; Mastercard, „Was ist eine Krypto-Karte?“, 13.04.2026'
+_L21 = ['Mit Bitcoin kannst du nirgends bezahlen.',
+        'Eine Krypto-Karte zahlt an der Kasse in Bitcoin.',
+        'Mit Krypto zu bezahlen kostet nichts extra.',
+        'Krypto im Alltag gibt es nur im Internet.']
+_R21 = ['BTC Map zeigt 26.914 Geschäfte mit Bitcoin.',
+        'Die Karte verkauft deine Krypto. Die Kasse bekommt Euro.',
+        'Beim Verkauf zahlst du oft einen Aufschlag, den Spread.',
+        'In Venezuela, wo ich lebe, ist Krypto Alltag.']
+POSTS[21] = dict(
+    format='Gegenüberstellung',
+    thema='Vorurteil – Was stimmt: Bezahlen mit Bitcoin, 26.914 Geschäfte auf BTC Map, Krypto-Karte verkauft bei jedem Einkauf (Bezahlen im Alltag)',
+    slides=lambda: [_vs_mit_quelle('Was viele denken', _L21, 'Was stimmt', _R21,
+                                   title='<em>26.914</em> Geschäfte nehmen Bitcoin. Mit der Krypto-Karte verkaufst du bei jedem Einkauf.',
+                                   cta=_CTA21, label='BEZAHLEN', source=_SRC21)],
+    alt=['Gegenüberstellung: 26.914 Geschäfte nehmen Bitcoin. Mit der Krypto-Karte verkaufst du bei jedem Einkauf. '
+         'Was viele denken: Mit Bitcoin kannst du nirgends bezahlen; eine Krypto-Karte zahlt an der Kasse in Bitcoin; '
+         'mit Krypto zu bezahlen kostet nichts extra; Krypto im Alltag gibt es nur im Internet. '
+         'Was stimmt: BTC Map zeigt 26.914 Geschäfte mit Bitcoin; die Karte verkauft deine Krypto, die Kasse bekommt Euro; '
+         'beim Verkauf zahlst du oft einen Aufschlag, den Spread; in Venezuela, wo ich lebe, ist Krypto Alltag. '
+         + _CTA21 + ' Quelle: BTC Map, Stand 31.08.2026, und Mastercard, 13.04.2026.'],
+    caption=('Bezahlen mit Bitcoin gibt es in zwei Wegen. Nur bei einem kommt an der Kasse Bitcoin an.\n\n'
+             'Ich lebe in Venezuela. Hier ist Krypto Alltag. Wenn ich mit Leuten aus Deutschland, Österreich oder der Schweiz rede, höre ich oft: „Damit kann man doch nirgends bezahlen.“\n\n'
+             'Was viele denken – und was stimmt:\n'
+             '– „Mit Bitcoin kannst du nirgends bezahlen.“ BTC Map, eine offene Karte, zeigt 26.914 Geschäfte weltweit, die Bitcoin nehmen (Quelle: BTC Map, Global Metrics, Stand 31.08.2026).\n'
+             '– „Eine Krypto-Karte zahlt in Bitcoin.“ Die Karte verkauft deine Krypto in Sekunden. Das Geschäft bekommt ganz normal Euro und merkt davon nichts (Quelle: Mastercard, „Was ist eine Krypto-Karte?“, 13.04.2026).\n'
+             '– „Bezahlen mit Krypto kostet nichts extra.“ Bei jedem Einkauf mit der Karte wird verkauft. Dabei zahlst du oft einen Aufschlag auf den Kurs, den Spread. Mastercard nennt das selbst versteckte Kosten (gleiche Quelle).\n'
+             '– „Krypto im Alltag gibt es nur im Internet.“ In Venezuela ist das längst anders.\n\n'
+             'Heißt für dich: Bei Geschäften auf der BTC Map bezahlst du mit Bitcoin selbst. Mit einer Krypto-Karte zahlst du überall, wo Kartenzahlung geht, und verkaufst dabei jedes Mal.\n\n'
+             'Keine Anbieter-Empfehlung, keine Coin-Empfehlung. Für jeden Krypto-Anfänger, der wissen will, was er mit Bitcoin aus Wallet oder Börse im Alltag anfangen kann.\n\n'
+             'Hast du schon mal mit Bitcoin bezahlt? Schreib Ja oder Nein in die Kommentare.\n\n'
+             + _CTA21 + '\n\n' + _HT7))
