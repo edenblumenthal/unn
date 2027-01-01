@@ -1793,5 +1793,10 @@
     "file": "pdi-20270101T120509Z-colorado-ki-gesetz-in-kraft.json",
     "message_id": 4196,
     "sent_at": "2027-01-01T12:06:17.833638+00:00"
+  },
+  "2027-01-01-us-chip-exportgesetz-in-kraft": {
+    "file": "pdi-20270101T130520Z-us-chip-exportgesetz-in-kraft.json",
+    "message_id": 4197,
+    "sent_at": "2027-01-01T13:07:41.362829+00:00"
   }
 }
