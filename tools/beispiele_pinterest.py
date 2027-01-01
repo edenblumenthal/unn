@@ -440,6 +440,23 @@ PINS = {
             'Fake-Gruppe', ['Hohe Rendite, „sicher“', 'Nur wenige Plätze frei', 'Geld an fremde Wallet'],
             stamp='Fake', note='Nachgestellt'),
      [], 'Speichern vor dem nächsten Gruppen-Link', size='sm')),
+    # Eingeplant am 01.01.2027
+ '173': dict(nr=173, datum='08.01.2027', pinnwand='Krypto-Betrug erkennen', uhrzeit='11:21', format='Beispielsatz', farbe='hell',
+  titel='Phishing Krypto: Gratis-Token in der Wallet? 3 Warnsignale beim falschen Airdrop (FBI)',
+  beschreibung='Phishing Krypto kommt manchmal als Geschenk. Plötzlich liegen fremde Token in deiner Wallet, dazu ein Link zum Abholen. Vor dieser Masche warnt das FBI. Die Seite hinter dem Link will Zugangsdaten und die Seed-Phrase, danach ist die Wallet leer (Quelle: FBI, Warnung vom 05.06.2025). Ich hab 70.000 $ an eine Wallet-App verloren, die echt aussah. Echt aussehen beweist gar nichts. Der Satz im Bild ist nachgestellt. Mehr im kostenlosen Training über den Link.',
+  alt='Phishing Krypto: nachgestellter Satz zum Gratis-Token in einer Sprechblase, darunter drei Warnsignale.',
+  bau=lambda: pin2('light', 'Gratis-Token in der Wallet? <em>3 Warnsignale</em>',
+     vz_bubble('Dein Gratis-Token ist da. Hol ihn über den Link ab.', 'Nachgestellt'),
+     ['Token, die du nie bestellt hast', 'Ein Link zum Abholen', 'Seite will deine 12 Wörter'],
+     'Speichern, bevor du den nächsten Token abholst', marks='warn')),
+ '174': dict(nr=174, datum='08.01.2027', pinnwand='Bitcoin sicher aufbewahren', uhrzeit='20:38', format='Balken', farbe='schwarz',
+  titel='Krypto Wallet geplündert: 158.000 Fälle in einem Jahr (Chainalysis), 3 Regeln, die dich schützen',
+  beschreibung='Eine Krypto Wallet auf dem eigenen Handy ist nur so sicher wie ihre 12 Wörter. Laut Chainalysis gab es 2025 rund 158.000 Diebstähle aus privaten Wallets, mit mindestens 80.000 Betroffenen (Quelle: Chainalysis, via The Block). Mich hat es auch getroffen. 70.000 $ waren weg, über eine gefälschte Wallet-App. Sie sah echt aus, den Anbieter gab es als Handy-App nie. Die drei Regeln im Bild schützen deine 12 Wörter. Mehr im kostenlosen Training über den Link.',
+  alt='Krypto Wallet: zwei Balken, 158.000 Diebstähle aus privaten Wallets und 80.000 Betroffene, dazu drei Regeln.',
+  bau=lambda: pin2('', '<em>158.000</em> Diebstähle aus privaten Wallets',
+     vz_bars([('Diebstähle in einem Jahr (Chainalysis)', '158.000', 1), ('Betroffene Menschen, mindestens', '80.000', .51)]),
+     ['12 Wörter nur auf Papier', 'App nur vom Anbieter selbst', 'Keine fremden Links verbinden'],
+     'Speichern, bevor du die nächste App lädst', size='sm', marks='num')),
 }
 
 
