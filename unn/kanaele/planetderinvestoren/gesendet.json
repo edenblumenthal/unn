@@ -1768,5 +1768,10 @@
     "file": "pdi-20270101T070510Z-gold-jahresverlust-2026.json",
     "message_id": 4191,
     "sent_at": "2027-01-01T07:07:56.595866+00:00"
+  },
+  "2027-01-01-kalifornien-ki-kennzeichnung-hosting": {
+    "file": "pdi-20270101T080500Z-kalifornien-ki-kennzeichnung-hosting.json",
+    "message_id": 4192,
+    "sent_at": "2027-01-01T08:09:09.643184+00:00"
   }
 }
