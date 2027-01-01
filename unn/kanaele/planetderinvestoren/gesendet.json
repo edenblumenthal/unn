@@ -1828,5 +1828,10 @@
     "file": "pdi-20270101T200503Z-lockbit-poste-italiane.json",
     "message_id": 4203,
     "sent_at": "2027-01-01T20:08:51.609068+00:00"
+  },
+  "2027-01-01-a2a-hack-kundendaten": {
+    "file": "pdi-20270101T210518Z-a2a-hack-kundendaten.json",
+    "message_id": 4204,
+    "sent_at": "2027-01-01T21:05:41.936761+00:00"
   }
 }
