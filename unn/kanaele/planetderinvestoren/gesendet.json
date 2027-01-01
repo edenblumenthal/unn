@@ -1753,5 +1753,10 @@
     "file": "pdi-20270101T040501Z-new-york-raise-act-in-kraft.json",
     "message_id": 4185,
     "sent_at": "2027-01-01T04:06:03.136676+00:00"
+  },
+  "2027-01-01-ki-labs-externe-sicherheitspruefer": {
+    "file": "pdi-20270101T050539Z-ki-labs-externe-sicherheitspruefer.json",
+    "message_id": 4186,
+    "sent_at": "2027-01-01T05:06:36.297825+00:00"
   }
 }
