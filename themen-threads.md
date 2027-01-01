@@ -44,3 +44,5 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 38 | 06.01.2027 19:04 | Thread | Wallet-Drainer per Permit-Signatur (6,5 Mio. $, Scam Sniffer 2025) |  | Betrug | Fall | Zahlen: Rotation · eigene Antworten 5
 - 39 | 07.01.2027 08:46 | Meme | Bestätigungssuche vor dem Kauf | threads/t-39.png | Psychologie | These | Zahlen: Stellschraube merkmal=Frage im Text
 - 40 | 07.01.2027 18:39 | Geschichte | Anrufer will Seed-Phrase zum Synchronisieren |  | Sicherheit | Fall | Zahlen: Rotation
+- 41 | 08.01.2027 09:16 | Nischenmythos | Selbstgebaute Token USDTS und USDCF |  | Betrug | These | Zahlen: Stellschraube merkmal=Nutzwert zum Aufheben
+- 42 | 08.01.2027 18:43 | Aufzählung | Panikverkauf Ende 2024 |  | Psychologie | Story | Zahlen: Rotation

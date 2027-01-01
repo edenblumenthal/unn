@@ -24,3 +24,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 18 | 05.01.2027 19:28 | Frage an die Zielgruppe | Geldentwertung: Preise in Dollar in Venezuela, woran misst du dein Erspartes |  | nein
 - 19 | 06.01.2027 19:46 | Aufzählung | Vier Dinge, die echt aussahen (Wallet-App, Influencer-Coin, Cloud-Mining, Netzwerkgebühr) |  | ja
 - 20 | 07.01.2027 19:33 | Chat-Bild plus Damals–Heute | Falscher Community Support in einer Krypto-Gruppe (Lena) | facebook/f-20.png | ja
+- 21 | 08.01.2027 19:42 | Nischenmythos | „Vor der Auszahlung fällt eben eine Gebühr an“ (Netzwerkgebühr, Verbraucherzentrale) |  | ja
