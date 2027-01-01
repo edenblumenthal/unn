@@ -1823,5 +1823,10 @@
     "file": "pdi-20270101T190713Z-relay-hack-10-9-mio.json",
     "message_id": 4202,
     "sent_at": "2027-01-01T19:07:44.587134+00:00"
+  },
+  "2027-01-01-lockbit-poste-italiane": {
+    "file": "pdi-20270101T200503Z-lockbit-poste-italiane.json",
+    "message_id": 4203,
+    "sent_at": "2027-01-01T20:08:51.609068+00:00"
   }
 }
