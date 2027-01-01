@@ -478,5 +478,10 @@
     "file": "gs-20270101T062506Z-naturmedizin-sonnenhut-erkaeltung.json",
     "message_id": 8860,
     "sent_at": "2027-01-01T06:27:25.647807+00:00"
+  },
+  "2027-01-01-naturmedizin-teufelskralle-gelenkschmerz": {
+    "file": "gs-20270101T092359Z-naturmedizin-teufelskralle-gelenkschmerz.json",
+    "message_id": 8862,
+    "sent_at": "2027-01-01T09:26:49.119920+00:00"
   }
 }
