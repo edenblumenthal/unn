@@ -1783,5 +1783,10 @@
     "file": "pdi-20270101T100459Z-brasilien-krypto-24h-sperre.json",
     "message_id": 4194,
     "sent_at": "2027-01-01T10:07:41.508340+00:00"
+  },
+  "2027-01-01-bitcoin-unter-50000-neujahr": {
+    "file": "pdi-20270101T110515Z-bitcoin-unter-50000-neujahr.json",
+    "message_id": 4195,
+    "sent_at": "2027-01-01T11:08:59.462365+00:00"
   }
 }
