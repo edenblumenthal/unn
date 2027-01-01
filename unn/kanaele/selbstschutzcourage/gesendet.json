@@ -328,5 +328,10 @@
     "file": "ssc-20270101T111130Z-gedankenspiel-radweg-wuetender-radler.json",
     "message_id": 92,
     "sent_at": "2027-01-01T11:13:09.784964+00:00"
+  },
+  "2027-01-01-mythos-wochenendkurs-reicht": {
+    "file": "ssc-20270101T161200Z-mythos-wochenendkurs-reicht.json",
+    "message_id": 93,
+    "sent_at": "2027-01-01T16:12:05.075988+00:00"
   }
 }
