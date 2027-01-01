@@ -1758,5 +1758,10 @@
     "file": "pdi-20270101T050539Z-ki-labs-externe-sicherheitspruefer.json",
     "message_id": 4186,
     "sent_at": "2027-01-01T05:06:36.297825+00:00"
+  },
+  "2027-01-01-grok-5-beta-start": {
+    "file": "pdi-20270101T060602Z-grok-5-beta-start.json",
+    "message_id": 4189,
+    "sent_at": "2027-01-01T06:07:11.692223+00:00"
   }
 }
