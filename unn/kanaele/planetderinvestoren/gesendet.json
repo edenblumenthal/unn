@@ -1803,5 +1803,10 @@
     "file": "pdi-20270101T140606Z-usa-autozoll-kanada-35-prozent.json",
     "message_id": 4198,
     "sent_at": "2027-01-01T14:09:31.946194+00:00"
+  },
+  "2027-01-01-michelin-cybervorfall": {
+    "file": "pdi-20270101T160648Z-michelin-cybervorfall.json",
+    "message_id": 4199,
+    "sent_at": "2027-01-01T16:07:54.060155+00:00"
   }
 }
