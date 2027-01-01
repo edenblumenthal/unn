@@ -493,5 +493,10 @@
     "file": "gs-20270101T152452Z-datencheck-hpv-impfung-cidrap.json",
     "message_id": 8872,
     "sent_at": "2027-01-01T15:27:06.267075+00:00"
+  },
+  "2027-01-01-naturmedizin-chinarinde-appetit": {
+    "file": "gs-20270101T182440Z-naturmedizin-chinarinde-appetit.json",
+    "message_id": 8876,
+    "sent_at": "2027-01-01T18:26:51.617860+00:00"
   }
 }
