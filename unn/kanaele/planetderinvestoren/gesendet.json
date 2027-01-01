@@ -1778,5 +1778,10 @@
     "file": "pdi-20270101T090511Z-bitcoin-jahresverlust-2026.json",
     "message_id": 4193,
     "sent_at": "2027-01-01T09:06:20.920439+00:00"
+  },
+  "2027-01-01-brasilien-krypto-24h-sperre": {
+    "file": "pdi-20270101T100459Z-brasilien-krypto-24h-sperre.json",
+    "message_id": 4194,
+    "sent_at": "2027-01-01T10:07:41.508340+00:00"
   }
 }
