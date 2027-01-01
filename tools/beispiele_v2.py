@@ -816,11 +816,11 @@ POSTS[21] = dict(
          'beim Verkauf zahlst du oft einen Aufschlag, den Spread; in Venezuela, wo ich lebe, ist Krypto Alltag. '
          + _CTA21 + ' Quelle: BTC Map, Stand 31.08.2026, und Mastercard, 13.04.2026.'],
     caption=('Bezahlen mit Bitcoin gibt es in zwei Wegen. Nur bei einem kommt an der Kasse Bitcoin an.\n\n'
-             'Ich lebe in Venezuela. Hier ist Krypto Alltag. Wenn ich mit Leuten aus Deutschland, Österreich oder der Schweiz rede, höre ich oft: „Damit kann man doch nirgends bezahlen.“\n\n'
+             'Ich lebe in Venezuela. Hier ist Krypto Alltag. Ein Satz hält sich trotzdem: „Damit kann man doch nirgends bezahlen.“\n\n'
              'Was viele denken – und was stimmt:\n'
              '– „Mit Bitcoin kannst du nirgends bezahlen.“ BTC Map, eine offene Karte, zeigt 26.914 Geschäfte weltweit, die Bitcoin nehmen (Quelle: BTC Map, Global Metrics, Stand 31.08.2026).\n'
              '– „Eine Krypto-Karte zahlt in Bitcoin.“ Die Karte verkauft deine Krypto in Sekunden. Das Geschäft bekommt ganz normal Euro und merkt davon nichts (Quelle: Mastercard, „Was ist eine Krypto-Karte?“, 13.04.2026).\n'
-             '– „Bezahlen mit Krypto kostet nichts extra.“ Bei jedem Einkauf mit der Karte wird verkauft. Dabei zahlst du oft einen Aufschlag auf den Kurs, den Spread. Mastercard nennt das selbst versteckte Kosten (gleiche Quelle).\n'
+             '– „Bezahlen mit Krypto kostet nichts extra.“ Bei jedem Einkauf mit der Karte wird verkauft. Dabei zahlst du oft einen Aufschlag auf den Kurs, den Spread. Laut Mastercard kann das wie versteckte Kosten wirken (gleiche Quelle).\n'
              '– „Krypto im Alltag gibt es nur im Internet.“ In Venezuela ist das längst anders.\n\n'
              'Heißt für dich: Bei Geschäften auf der BTC Map bezahlst du mit Bitcoin selbst. Mit einer Krypto-Karte zahlst du überall, wo Kartenzahlung geht, und verkaufst dabei jedes Mal.\n\n'
              'Keine Anbieter-Empfehlung, keine Coin-Empfehlung. Für jeden Krypto-Anfänger, der wissen will, was er mit Bitcoin aus Wallet oder Börse im Alltag anfangen kann.\n\n'
