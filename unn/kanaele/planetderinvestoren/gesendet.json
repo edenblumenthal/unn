@@ -1848,5 +1848,10 @@
     "file": "pdi-20270102T010504Z-bitcoin-faellt-iran-angriffe.json",
     "message_id": 4207,
     "sent_at": "2027-01-02T01:09:08.432734+00:00"
+  },
+  "2027-01-02-iran-raketen-israel-notstand": {
+    "file": "pdi-20270102T020517Z-iran-raketen-israel-notstand.json",
+    "message_id": 4208,
+    "sent_at": "2027-01-02T02:06:10.387720+00:00"
   }
 }
