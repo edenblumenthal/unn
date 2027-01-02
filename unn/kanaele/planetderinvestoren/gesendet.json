@@ -1878,5 +1878,10 @@
     "file": "pdi-20270102T060518Z-fordow-getroffen.json",
     "message_id": 4213,
     "sent_at": "2027-01-02T06:06:17.731177+00:00"
+  },
+  "2027-01-02-irgc-tanker-verbot-golf": {
+    "file": "pdi-20270102T070530Z-irgc-tanker-verbot-golf.json",
+    "message_id": 4214,
+    "sent_at": "2027-01-02T07:08:02.234077+00:00"
   }
 }
