@@ -1,6 +1,6 @@
 # Auswertung der Zahlen (automatisch, täglich)
 
-Stand: 01.01.2027 07:14 Uhr deutscher Zeit · gültig bis 04.01.2027
+Stand: 02.01.2027 07:14 Uhr deutscher Zeit · gültig bis 05.01.2027
 
 ## Grundregeln (Vorgabe von Chris)
 
@@ -36,8 +36,9 @@ Bewertete Beiträge (bis 90 Tage): 67
 - bislang kein Beitrag mit mindestens 20 Reichweite oder 3 gewichteten Reaktionen
 
 ### Hauptfenster 28 Tage (Themen, Formate, Grundrichtung)
-Signal 28 Tage: 18 Beiträge, Reichweite 0, gewichtete Reaktionen 0,0 (nötig: 6 Beiträge, 300 Reichweite, 15 Reaktionen) – reicht für Entscheidungen bislang nur teilweise.
+Signal 28 Tage: 19 Beiträge, Reichweite 0, gewichtete Reaktionen 0,0 (nötig: 6 Beiträge, 300 Reichweite, 15 Reaktionen) – reicht für Entscheidungen bislang nur teilweise.
 #### Format
+- Nischenmythos entlarven: Index 0,90, 1,00-fach des Medians (2)
 - Gegenüberstellung: Index 0,90, 1,00-fach des Medians (2)
 - Statement-Karussell: Index 0,90, 1,00-fach des Medians (2)
 - FAQ beantworten: Index 0,90, 1,00-fach des Medians (1)
@@ -45,37 +46,37 @@ Signal 28 Tage: 18 Beiträge, Reichweite 0, gewichtete Reaktionen 0,0 (nötig: 6
 - Frage an die Zielgruppe: Index 0,90, 1,00-fach des Medians (1)
 - Visueller Post: Index 0,90, 1,00-fach des Medians (1)
 - Erfolgsgeschichte: Index 0,90, 1,00-fach des Medians (1)
-- Nischenmythos entlarven: Index 0,90, 1,00-fach des Medians (1)
 - Aufzählung: Index 0,90, 1,00-fach des Medians (1)
 #### Themenfeld
-- Betrug: Index 0,90, 1,00-fach des Medians (8)
+- Betrug: Index 0,90, 1,00-fach des Medians (9)
 - Sicherheit: Index 0,90, 1,00-fach des Medians (5)
 - sonstiges: Index 0,90, 1,00-fach des Medians (2)
 - Geldentwertung: Index 0,90, 1,00-fach des Medians (1)
 - Psychologie: Index 0,90, 1,00-fach des Medians (1)
 - Einstieg: Index 0,90, 1,00-fach des Medians (1)
 #### Art
-- Karussell: Index 0,90, 1,00-fach des Medians (11)
+- Karussell: Index 0,90, 1,00-fach des Medians (12)
 - Einzelbild: Index 0,90, 1,00-fach des Medians (7)
 
 ### Schnelles Fenster 7 Tage (Hooks und Einstiege)
 Signal 7 Tage: 5 Beiträge, Reichweite 0, gewichtete Reaktionen 0,0 (nötig: 3 Beiträge, 100 Reichweite, 5 Reaktionen) – reicht für Entscheidungen bislang nur teilweise.
 #### Top-Hooks: Mechanik übernehmen, Wortlaut und Fall neu
-1. „Er wollte meine Seed-Phrase zum „Synchronisieren“. Ich gab ihm zwölf ausgedachte Wörter.“ · Aussage · Gegenüberstellung · 30.12. · Index 0,90, 0 Speichern, 0 Teilen
-2. „„Mit 50 € lohnt sich Bitcoin kaum.“ Für deinen ersten Kauf ist genau das der Punkt.“ · Zahl und Schaden · Statement-Karussell · 29.12. · Index 0,90, 0 Speichern, 0 Teilen
-3. „Wenig Zeit hat mich nie Geld gekostet. Wenig Verständnis schon: 75.000 $.“ · Zahl und Schaden · FAQ beantworten · 27.12. · Index 0,90, 0 Speichern, 0 Teilen
-4. „Eine App auf meinem Handy. Sie sah aus wie das Original. Gekostet hat sie mich 70.000 $.“ · Zahl und Schaden · Schritt-für-Schritt-Anleitung · 26.12. · Index 0,90, 0 Speichern, 0 Teilen
-5. „Auf dem Konto steht dieselbe Zahl. Im Einkaufswagen liegt weniger.“ · Aussage · Frage an die Zielgruppe · 25.12. · Index 0,90, 0 Speichern, 0 Teilen
+1. „Fast jeder Betrug, den ich erlebt hab, saß neben dem Bitcoin. Nie im Bitcoin.“ · Warnung · Nischenmythos entlarven · 31.12. · Index 0,90, 0 Speichern, 0 Teilen
+2. „Er wollte meine Seed-Phrase zum „Synchronisieren“. Ich gab ihm zwölf ausgedachte Wörter.“ · Aussage · Gegenüberstellung · 30.12. · Index 0,90, 0 Speichern, 0 Teilen
+3. „„Mit 50 € lohnt sich Bitcoin kaum.“ Für deinen ersten Kauf ist genau das der Punkt.“ · Zahl und Schaden · Statement-Karussell · 29.12. · Index 0,90, 0 Speichern, 0 Teilen
+4. „Wenig Zeit hat mich nie Geld gekostet. Wenig Verständnis schon: 75.000 $.“ · Zahl und Schaden · FAQ beantworten · 27.12. · Index 0,90, 0 Speichern, 0 Teilen
+5. „Eine App auf meinem Handy. Sie sah aus wie das Original. Gekostet hat sie mich 70.000 $.“ · Zahl und Schaden · Schritt-für-Schritt-Anleitung · 26.12. · Index 0,90, 0 Speichern, 0 Teilen
 #### Schwächste Hooks: Mechanik als erste Zeile meiden, solange eine stärkere Wahl möglich ist
-1. „Auf dem Konto steht dieselbe Zahl. Im Einkaufswagen liegt weniger.“ · Aussage · Frage an die Zielgruppe · 25.12. · Index 0,90, 0 Speichern, 0 Teilen
-2. „Eine App auf meinem Handy. Sie sah aus wie das Original. Gekostet hat sie mich 70.000 $.“ · Zahl und Schaden · Schritt-für-Schritt-Anleitung · 26.12. · Index 0,90, 0 Speichern, 0 Teilen
-3. „Wenig Zeit hat mich nie Geld gekostet. Wenig Verständnis schon: 75.000 $.“ · Zahl und Schaden · FAQ beantworten · 27.12. · Index 0,90, 0 Speichern, 0 Teilen
+1. „Eine App auf meinem Handy. Sie sah aus wie das Original. Gekostet hat sie mich 70.000 $.“ · Zahl und Schaden · Schritt-für-Schritt-Anleitung · 26.12. · Index 0,90, 0 Speichern, 0 Teilen
+2. „Wenig Zeit hat mich nie Geld gekostet. Wenig Verständnis schon: 75.000 $.“ · Zahl und Schaden · FAQ beantworten · 27.12. · Index 0,90, 0 Speichern, 0 Teilen
+3. „„Mit 50 € lohnt sich Bitcoin kaum.“ Für deinen ersten Kauf ist genau das der Punkt.“ · Zahl und Schaden · Statement-Karussell · 29.12. · Index 0,90, 0 Speichern, 0 Teilen
 #### Hook-Mechanik
 - Zahl und Schaden: Index 0,90, 1,00-fach des Medians (3)
-- Aussage: Index 0,90, 1,00-fach des Medians (2)
+- Warnung: Index 0,90, 1,00-fach des Medians (1)
+- Aussage: Index 0,90, 1,00-fach des Medians (1)
 #### Hook-Länge
-- 8 bis 12 Wörter: Index 0,90, 1,00-fach des Medians (3)
-- über 12 Wörter: Index 0,90, 1,00-fach des Medians (2)
+- über 12 Wörter: Index 0,90, 1,00-fach des Medians (3)
+- 8 bis 12 Wörter: Index 0,90, 1,00-fach des Medians (2)
 
 ### Ergebnisse bisheriger Stellschrauben
 - bislang keine markierten Beiträge mit Zahlen
@@ -84,7 +85,7 @@ Signal 7 Tage: 5 Beiträge, Reichweite 0, gewichtete Reaktionen 0,0 (nötig: 3 B
 
 Verbindung in Metricool: steht.
 Follower: 2 (+0 zum Vortag, +0 in 7 Tagen)
-Letzte 7 Tage: 14 Beiträge · Impressionen 45 · Kommentare 1 · Interaktionen 1
+Letzte 7 Tage: 14 Beiträge · Impressionen 55 · Kommentare 0 · Interaktionen 0
 Bewertete Beiträge (bis 90 Tage): 138
 Hinweis: Metricool zählt bei Threads die eigenen Folgebeiträge einer Antwortkette als Antworten mit. Diese werden abgezogen (Angabe „eigene Antworten N“ in der Themenliste; ohne Angabe gelten bei Format Thread oder ab 4 Antworten alle als eigene).
 
@@ -120,54 +121,53 @@ Hinweis: Metricool zählt bei Threads die eigenen Folgebeiträge einer Antwortke
 - Gemeinsame Muster: Themenfeld „Sicherheit“ (2 Vorbilder, sonst 28 %)
 
 ### Hauptfenster 28 Tage (Themen, Formate, Grundrichtung)
-Signal 28 Tage: 38 Beiträge, Reichweite 344, gewichtete Reaktionen 7,0 (nötig: 6 Beiträge, 300 Reichweite, 15 Reaktionen) – reicht für Entscheidungen bislang nur teilweise.
+Signal 28 Tage: 39 Beiträge, Reichweite 363, gewichtete Reaktionen 5,8 (nötig: 6 Beiträge, 300 Reichweite, 15 Reaktionen) – reicht für Entscheidungen bislang nur teilweise.
 #### Format
-- FAQ: Index 2,77, 4,99-fach des Medians (2)
-- Nischenmythos: Index 2,12, 3,82-fach des Medians (3)
-- Chat-Bild: Index 0,76, 1,37-fach des Medians (2)
-- Meme: Index 0,65, 1,17-fach des Medians (2)
-- Thread: Index 0,55, 0,99-fach des Medians (3)
-- Geschichte: Index 0,55, 0,99-fach des Medians (2)
-- Erfolgsgeschichte: Index 0,54, 0,97-fach des Medians (3)
-- Aufzählung: Index 0,54, 0,97-fach des Medians (3)
-- Statement: Index 0,53, 0,95-fach des Medians (1)
-- Frage an die Zielgruppe: Index 0,53, 0,95-fach des Medians (1)
+- FAQ: Index 2,77, 4,95-fach des Medians (2)
+- Nischenmythos: Index 2,12, 3,79-fach des Medians (3)
+- Chat-Bild: Index 0,76, 1,36-fach des Medians (2)
+- Meme: Index 0,67, 1,20-fach des Medians (2)
+- Erfolgsgeschichte: Index 0,55, 0,98-fach des Medians (3)
+- Thread: Index 0,55, 0,98-fach des Medians (3)
+- Frage an die Zielgruppe: Index 0,55, 0,98-fach des Medians (2)
+- Statement: Index 0,55, 0,98-fach des Medians (2)
+- Geschichte: Index 0,55, 0,98-fach des Medians (2)
+- Aufzählung: Index 0,54, 0,96-fach des Medians (3)
 #### Themenfeld
-- sonstiges: Index 5,00, 9,01-fach des Medians (1)
-- Geldentwertung: Index 2,77, 4,99-fach des Medians (2)
-- Einstieg: Index 1,33, 2,40-fach des Medians (4)
-- Sicherheit: Index 0,57, 1,03-fach des Medians (10)
-- Betrug: Index 0,55, 0,99-fach des Medians (18)
+- Sicherheit: Index 0,57, 1,02-fach des Medians (10)
+- Einstieg: Index 0,56, 1,00-fach des Medians (5)
+- Geldentwertung: Index 0,56, 1,00-fach des Medians (3)
+- Betrug: Index 0,55, 0,98-fach des Medians (18)
 - Psychologie: Index 0,53, 0,95-fach des Medians (3)
 #### Variante
-- These: Index 1,33, 2,40-fach des Medians (4)
-- Story: Index 0,57, 1,03-fach des Medians (10)
-- Fall: Index 0,55, 0,99-fach des Medians (7)
-- Frage: Index 0,53, 0,95-fach des Medians (1)
+- Story: Index 0,57, 1,02-fach des Medians (10)
+- These: Index 0,56, 1,00-fach des Medians (5)
+- Fall: Index 0,55, 0,98-fach des Medians (7)
+- Frage: Index 0,55, 0,98-fach des Medians (2)
 
 ### Schnelles Fenster 7 Tage (Hooks und Einstiege)
-Signal 7 Tage: 11 Beiträge, Reichweite 42, gewichtete Reaktionen 1,0 (nötig: 3 Beiträge, 100 Reichweite, 5 Reaktionen) – reicht für Entscheidungen bislang nur teilweise.
+Signal 7 Tage: 11 Beiträge, Reichweite 54, gewichtete Reaktionen 0,0 (nötig: 3 Beiträge, 100 Reichweite, 5 Reaktionen) – reicht für Entscheidungen bislang nur teilweise.
 #### Top-Hooks: Mechanik übernehmen, Wortlaut und Fall neu
-1. „„Wie viel Geld für den Anfang?“ Meine Antwort: null Euro.“ · Aussage · FAQ · 25.12. · Index 5,00, Reichweite 2
-2. „Vier Sätze von Betrügern. Zwei kosteten mich Geld.“ · Warnung · Aufzählung · 30.12. · Index 0,63, Reichweite 13
-3. „Zwei-, dreimal Gebühr gezahlt. Zurück kam ein beleidigter Satz.“ · Warnung · Chat-Bild · 26.12. · Index 0,58, Reichweite 7
-4. „Admin im Projekt. Antwort vom Entwicklerteam: keine.“ · Aussage · Geschichte · 29.12. · Index 0,56, Reichweite 5
-5. „Guthaben auf der Börse. Auszahlung im November 2022: gestoppt.“ · Zahl · Nischenmythos · 29.12. · Index 0,55, Reichweite 3
+1. „Vier Sätze von Betrügern. Zwei kosteten mich Geld.“ · Warnung · Aufzählung · 30.12. · Index 0,67, Reichweite 17
+2. „Zwei-, dreimal Gebühr gezahlt. Zurück kam ein beleidigter Satz.“ · Warnung · Chat-Bild · 26.12. · Index 0,58, Reichweite 7
+3. „Verkauft nach Gefühl. Plan dahinter: keiner.“ · Aussage · Frage an die Zielgruppe · 01.01. · Index 0,56, Reichweite 5
+4. „7,9 % Inflation in einem Jahr. Dein Kontoauszug zeigt davon nichts.“ · Zahl · Statement · 31.12. · Index 0,56, Reichweite 5
+5. „Admin im Projekt. Antwort vom Entwicklerteam: keine.“ · Aussage · Geschichte · 29.12. · Index 0,56, Reichweite 5
 #### Schwächste Hooks: Mechanik als erste Zeile meiden, solange eine stärkere Wahl möglich ist
 1. „Schick 1 Bitcoin, krieg 2 zurück. Zurück kommt nichts.“ · Zahl · Statement · 27.12. · Index 0,53, Reichweite 1
-2. „Heute jedes Jahr fünfstellig im Plus. Davor: 70.000 $ durch eine App.“ · Zahl und Schaden · Erfolgsgeschichte · 31.12. · Index 0,53, Reichweite 1
-3. „Vier Fragen vor jedem Kauf. Früher hab ich keine gestellt.“ · Aussage · Aufzählung · 25.12. · Index 0,54, Reichweite 2
+2. „4.000 bis 5.000 $ für feste Renditen. Fest blieb nur der Verlust.“ · Zahl und Schaden · Erfolgsgeschichte · 26.12. · Index 0,54, Reichweite 2
+3. „Hilfe gesucht, „Support“ gefunden. Echt daran: nichts.“ · Aussage · Thread · 28.12. · Index 0,54, Reichweite 2
 #### Hook-Mechanik
-- Warnung: Index 0,60, 1,09-fach des Medians (2)
-- Aussage: Index 0,55, 1,00-fach des Medians (5)
-- Zahl und Schaden: Index 0,54, 0,98-fach des Medians (2)
-- Zahl: Index 0,54, 0,98-fach des Medians (2)
+- Warnung: Index 0,62, 1,13-fach des Medians (2)
+- Aussage: Index 0,56, 1,02-fach des Medians (4)
+- Zahl: Index 0,55, 1,00-fach des Medians (3)
+- Zahl und Schaden: Index 0,55, 1,00-fach des Medians (2)
 #### Hook-Länge
-- 8 bis 12 Wörter: Index 0,55, 1,00-fach des Medians (8)
-- bis 7 Wörter: Index 0,55, 1,00-fach des Medians (3)
+- bis 7 Wörter: Index 0,56, 1,02-fach des Medians (4)
+- 8 bis 12 Wörter: Index 0,55, 1,00-fach des Medians (7)
 
 ### Ergebnisse bisheriger Stellschrauben
-- merkmal=Frage im Text: neutral (7 Beiträge, 0,99-fach des Medians)
+- merkmal=Frage im Text: neutral (8 Beiträge, 0,99-fach des Medians)
 
 ## Pinterest (chrisalcatrez)
 
@@ -188,49 +188,49 @@ Bewertete Beiträge (bis 90 Tage): 128
 ### Hauptfenster 28 Tage (Themen, Formate, Grundrichtung)
 Signal 28 Tage: 41 Beiträge, Reichweite 5, gewichtete Reaktionen 0,5 (nötig: 6 Beiträge, 300 Reichweite, 15 Reaktionen) – reicht für Entscheidungen bislang nur teilweise.
 #### Format
+- Balken: Index 0,90, 1,00-fach des Medians (4)
 - Beispielsatz: Index 0,90, 1,00-fach des Medians (4)
 - Echt gegen Fake: Index 0,90, 1,00-fach des Medians (4)
 - Entscheidungsbaum: Index 0,90, 1,00-fach des Medians (4)
 - Zahl: Index 0,90, 1,00-fach des Medians (3)
 - Kurve: Index 0,90, 1,00-fach des Medians (3)
-- Balken: Index 0,90, 1,00-fach des Medians (3)
 - Stempel: Index 0,90, 1,00-fach des Medians (2)
 - Karussell (4 Folien): Index 0,90, 1,00-fach des Medians (2)
 - Foto: Index 0,90, 1,00-fach des Medians (2)
 - Karte: Index 0,90, 1,00-fach des Medians (1)
 #### Farbe
-- schwarz: Index 0,90, 1,00-fach des Medians (12)
+- schwarz: Index 0,90, 1,00-fach des Medians (13)
 - hell: Index 0,90, 1,00-fach des Medians (11)
 - akzent: Index 0,90, 1,00-fach des Medians (5)
 #### Pinnwand
 - Krypto-Betrug erkennen: Index 0,90, 1,00-fach des Medians (10)
 - Krypto für Anfänger: Index 0,90, 1,00-fach des Medians (9)
 - Bitcoin sicher aufbewahren: Index 0,90, 1,00-fach des Medians (5)
-- Geld anlegen und Inflation: Index 0,90, 1,00-fach des Medians (3)
+- Geld anlegen und Inflation: Index 0,90, 1,00-fach des Medians (4)
 - Pinnwand unbekannt: Index 0,90, 1,00-fach des Medians (1)
 #### Themenfeld
 - sonstiges: Index 0,91, 1,01-fach des Medians (1)
 - Betrug: Index 0,90, 1,00-fach des Medians (18)
-- Einstieg: Index 0,90, 1,00-fach des Medians (14)
+- Einstieg: Index 0,90, 1,00-fach des Medians (13)
 - Sicherheit: Index 0,90, 1,00-fach des Medians (6)
+- Geldentwertung: Index 0,90, 1,00-fach des Medians (2)
 - Psychologie: Index 0,90, 1,00-fach des Medians (1)
-- Geldentwertung: Index 0,90, 1,00-fach des Medians (1)
 
 ### Schnelles Fenster 7 Tage (Hooks und Einstiege)
-Signal 7 Tage: 13 Beiträge, Reichweite 0, gewichtete Reaktionen 0,0 (nötig: 3 Beiträge, 100 Reichweite, 5 Reaktionen) – reicht für Entscheidungen bislang nur teilweise.
+Signal 7 Tage: 12 Beiträge, Reichweite 0, gewichtete Reaktionen 0,0 (nötig: 3 Beiträge, 100 Reichweite, 5 Reaktionen) – reicht für Entscheidungen bislang nur teilweise.
 #### Top-Hooks: Mechanik übernehmen, Wortlaut und Fall neu
-1. „Bitcoin zu spät? 3 Regeln gegen Kaufdruck, bevor du aus Angst vor dem Verpassen kaufst“ · Zahl · Beispielsatz · 31.12. · Index 0,90, 0 Speichern, 0 Klicks
-2. „Krypto Betrug erkennen auf Instagram: echter Anbieter oder Fake-Trader? 3 Zeichen vor der Zahlung“ · Warnung · Echt gegen Fake · 30.12. · Index 0,90, 0 Speichern, 0 Klicks
-3. „Krypto Wallet verifizieren? 3 Fragen, bevor du deine 12 Wörter eintippst (Seed-Phrase-Falle)“ · Warnung · Entscheidungsbaum · 30.12. · Index 0,90, 0 Speichern, 0 Klicks
-4. „Krypto Betrug erkennen: Fremder will Fernzugriff auf deinen Rechner? 3 Warnsignale (vzbv)“ · Warnung · Stempel · 29.12. · Index 0,90, 0 Speichern, 0 Klicks
-5. „Bitcoin für Anfänger: Nur 21 Mio. Stück, nie mehr (BTC-ECHO), 3 Fakten vor dem ersten Kauf“ · Zahl · Zahl · 29.12. · Index 0,90, 0 Speichern, 0 Klicks
+1. „Geldentwertung: 1.000 € kaufen nach 4 Jahren nur 838 € (Destatis), 3 Regeln für dein Erspartes“ · Zahl und Schaden · Balken · 31.12. · Index 0,90, 0 Speichern, 0 Klicks
+2. „Bitcoin zu spät? 3 Regeln gegen Kaufdruck, bevor du aus Angst vor dem Verpassen kaufst“ · Zahl · Beispielsatz · 31.12. · Index 0,90, 0 Speichern, 0 Klicks
+3. „Krypto Betrug erkennen auf Instagram: echter Anbieter oder Fake-Trader? 3 Zeichen vor der Zahlung“ · Warnung · Echt gegen Fake · 30.12. · Index 0,90, 0 Speichern, 0 Klicks
+4. „Krypto Wallet verifizieren? 3 Fragen, bevor du deine 12 Wörter eintippst (Seed-Phrase-Falle)“ · Warnung · Entscheidungsbaum · 30.12. · Index 0,90, 0 Speichern, 0 Klicks
+5. „Krypto Betrug erkennen: Fremder will Fernzugriff auf deinen Rechner? 3 Warnsignale (vzbv)“ · Warnung · Stempel · 29.12. · Index 0,90, 0 Speichern, 0 Klicks
 #### Schwächste Hooks: Mechanik als erste Zeile meiden, solange eine stärkere Wahl möglich ist
-1. „Krypto für Anfänger: Kaufst du, weil andere Ja sagen? 1 Satz vor jedem Kauf, 3 Regeln“ · Zahl · Karte · 25.12. · Index 0,90, 0 Speichern, 0 Klicks
-2. „Krypto Sicherheit für Anfänger: 4 Regeln aus 70.000 $ Verlust, bevor du die erste Wallet nutzt“ · Zahl und Schaden · Foto · 25.12. · Index 0,90, 0 Speichern, 0 Klicks
-3. „Falscher Support Krypto: 3 Fragen, bevor du im Chat antwortest (Wallets leergeräumt)“ · Zahl · Entscheidungsbaum · 26.12. · Index 0,90, 0 Speichern, 0 Klicks
+1. „Falscher Support Krypto: 3 Fragen, bevor du im Chat antwortest (Wallets leergeräumt)“ · Zahl · Entscheidungsbaum · 26.12. · Index 0,90, 0 Speichern, 0 Klicks
+2. „Inflation Erspartes: echte Anlage oder Fake-Rendite? 3 Zeichen, bevor du dein Geld anlegst“ · Warnung · Echt gegen Fake · 26.12. · Index 0,90, 0 Speichern, 0 Klicks
+3. „Memecoin oder Influencer-Coin? 3 Warnzeichen vor dem Kauf (ich hab 5.000 $ verloren)“ · Zahl und Schaden · Karussell (4 Folien) · 27.12. · Index 0,90, 0 Speichern, 0 Klicks
 #### Hook-Mechanik
-- Zahl: Index 0,90, 1,00-fach des Medians (5)
 - Warnung: Index 0,90, 1,00-fach des Medians (5)
+- Zahl: Index 0,90, 1,00-fach des Medians (4)
 - Zahl und Schaden: Index 0,90, 1,00-fach des Medians (3)
 
 ### Ergebnisse bisheriger Stellschrauben
