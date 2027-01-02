@@ -457,6 +457,23 @@ PINS = {
      vz_bars([('Diebstähle in einem Jahr (Chainalysis)', '158.000', 1), ('Betroffene Menschen, mindestens', '80.000', .51)]),
      ['12 Wörter nur auf Papier', 'App nur vom Anbieter selbst', 'Keine fremden Links verbinden'],
      'Speichern, bevor du die nächste App lädst', size='sm', marks='num')),
+    # Eingeplant am 02.01.2027
+ '175': dict(nr=175, datum='09.01.2027', pinnwand='Krypto für Anfänger', uhrzeit='11:46', format='Kurve', farbe='hell',
+  titel='Bitcoin Sparplan: Kurs steigt und du willst mehr kaufen? 3 Regeln gegen Gier',
+  beschreibung='Ein Bitcoin Sparplan kommt oft an grünen Tagen ins Rutschen. Der Kurs steigt und du willst schnell mehr kaufen. Ich kenn das. Aus Gier hab ich 4.000 bis 5.000 $ in ein Cloud-Mining mit festen Renditen gesteckt. Verstanden hab ich es nie, das Geld war weg. Heute steht mein Betrag fest, bevor ich auf den Kurs schaue. Keine Kursprognose. Wie mein langfristiges System aufgebaut ist, zeige ich im kostenlosen Training über den Link.',
+  alt='Bitcoin Sparplan: Kurve mit Punkten in festem Abstand, darunter drei Regeln gegen Gier an grünen Tagen.',
+  bau=lambda: pin2('light', 'Kurs steigt? <em>3\u00a0Regeln</em> gegen Gier',
+     vz_curve('Fester Betrag, fester Abstand, auch im Hoch'),
+     ['Betrag vorher festlegen', 'Grüne Tage ändern nichts', 'Erhöhen erst nach einer Nacht'],
+     'Speichern für den nächsten Kurssprung', marks='num')),
+ '176': dict(nr=176, datum='09.01.2027', pinnwand='Bitcoin sicher aufbewahren', uhrzeit='20:23', format='Zahl', farbe='akzent',
+  titel='Krypto Sicherheit: SIM-Swap kostete 68 Mio. $ in einem Jahr (FBI), 3 Regeln für deine Handynummer',
+  beschreibung='Krypto Sicherheit hängt oft an deiner Handynummer. Beim SIM-Swap bringen Betrüger den Mobilfunkanbieter dazu, deine Nummer auf ihre Karte zu legen. Ab dann landen deine SMS-Codes bei ihnen. Laut FBI gingen so 2021 in den USA über 68 Mio. $ verloren (Quelle: FBI IC3, Warnung vom 08.02.2022). Ich hab erlebt, wie ein Fake-Account mit meinem Namen Mitglieder anschrieb. Danach waren Wallets leer. Wer deine Identität übernimmt, braucht kein Passwort von dir. Mehr im kostenlosen Training über den Link.',
+  alt='Krypto Sicherheit: große Zahl 68 Mio. $ Schaden durch SIM-Swap (FBI), darunter drei Regeln für die Handynummer.',
+  bau=lambda: pin2('acc', 'SIM-Swap: Wer deine <em>Nummer</em> hat, hat deine Codes',
+     vz_num('68 Mio. $', 'Schaden durch SIM-Swap in einem Jahr (FBI)'),
+     ['Keine SMS als Zweitfaktor', 'Kennwort beim Anbieter setzen', 'Kein Netz? Sofort anrufen'],
+     'Speichern, bevor du SMS-Codes nutzt', size='sm', marks='num')),
 }
 
 

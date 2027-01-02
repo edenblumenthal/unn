@@ -50,3 +50,5 @@ Stand aus dem Metricool-Planer am 12.12.2026: Die Pins bis Nummer 130 sind verge
 - 172 | 07.01.2027 21:03 | Krypto-Betrug erkennen | Echt gegen Fake (schwarz) | Krypto Betrug erkennen: Tipps aus der WhatsApp-Gruppe echt? 3 Zeichen für Fake (Verbraucherzentrale) | pinterest/p-172.png | eingeplant | Zahlen: Rotation
 - 173 | 08.01.2027 11:21 | Krypto-Betrug erkennen | Beispielsatz (hell) | Phishing Krypto: Gratis-Token in der Wallet? 3 Warnsignale beim falschen Airdrop (FBI) | pinterest/p-173.png | eingeplant | Zahlen: Rotation
 - 174 | 08.01.2027 20:38 | Bitcoin sicher aufbewahren | Balken (schwarz) | Krypto Wallet geplündert: 158.000 Fälle in einem Jahr (Chainalysis), 3 Regeln, die dich schützen | pinterest/p-174.png | eingeplant | Zahlen: Rotation
+- 175 | 09.01.2027 11:46 | Krypto für Anfänger | Kurve (hell) | Bitcoin Sparplan: Kurs steigt und du willst mehr kaufen? 3 Regeln gegen Gier | pinterest/p-175.png | eingeplant | Zahlen: Rotation
+- 176 | 09.01.2027 20:23 | Bitcoin sicher aufbewahren | Zahl (akzent) | Krypto Sicherheit: SIM-Swap kostete 68 Mio. $ in einem Jahr (FBI), 3 Regeln für deine Handynummer | pinterest/p-176.png | eingeplant | Zahlen: Rotation
