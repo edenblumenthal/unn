@@ -513,5 +513,10 @@
     "file": "gs-20270102T093000Z-naturmedizin-rosmarin-verdauung.json",
     "message_id": 8890,
     "sent_at": "2027-01-02T09:31:22.580104+00:00"
+  },
+  "2027-01-02-alltag-fermentiertes-darmvielfalt": {
+    "file": "gs-20270102T123000Z-alltag-fermentiertes-darmvielfalt.json",
+    "message_id": 8893,
+    "sent_at": "2027-01-02T12:27:20.889260+00:00"
   }
 }
