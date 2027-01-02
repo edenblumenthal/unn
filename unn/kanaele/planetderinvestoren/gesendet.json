@@ -1868,5 +1868,10 @@
     "file": "pdi-20270102T050517Z-trump-khamenei-50-50.json",
     "message_id": 4211,
     "sent_at": "2027-01-02T05:09:15.014056+00:00"
+  },
+  "2027-01-02-usa-moab-iran-insel": {
+    "file": "pdi-20270102T050524Z-usa-moab-iran-insel.json",
+    "message_id": 4212,
+    "sent_at": "2027-01-02T05:13:21.851914+00:00"
   }
 }
