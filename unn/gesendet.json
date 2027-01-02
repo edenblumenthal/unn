@@ -1896,5 +1896,10 @@
     "file": "unn-20270101T235321Z.json",
     "message_id": 31181,
     "sent_at": "2027-01-01T23:57:54.740093+00:00"
+  },
+  "2027-01-02-iran-raketensalven-israel-sirenen": {
+    "file": "unn-20270102T005329Z.json",
+    "message_id": 31182,
+    "sent_at": "2027-01-02T00:54:38.847710+00:00"
   }
 }
