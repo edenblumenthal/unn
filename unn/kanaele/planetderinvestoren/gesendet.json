@@ -1898,5 +1898,10 @@
     "file": "pdi-20270102T090524Z-us-geheimdienst-iran-chemie.json",
     "message_id": 4217,
     "sent_at": "2027-01-02T09:06:45.265199+00:00"
+  },
+  "2027-01-02-oel-wochenende-8-prozent": {
+    "file": "pdi-20270102T100500Z-oel-wochenende-8-prozent.json",
+    "message_id": 4218,
+    "sent_at": "2027-01-02T10:08:14.535236+00:00"
   }
 }
