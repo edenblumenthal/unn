@@ -826,3 +826,54 @@ POSTS[21] = dict(
              'Keine Anbieter-Empfehlung, keine Coin-Empfehlung. Für jeden Krypto-Anfänger, der wissen will, was er mit Bitcoin aus Wallet oder Börse im Alltag anfangen kann.\n\n'
              'Hast du schon mal mit Bitcoin bezahlt? Schreib Ja oder Nein in die Kommentare.\n\n'
              + _CTA21 + '\n\n' + _HT7))
+
+
+# ---------------- Beitrag 22: Nischenmythos entlarven (02.01.2027 angelegt, Veröffentlichung 09.01.2027)
+_CTA22 = 'Schick das jemandem, der seine Bitcoin in einer eigenen Wallet hat.'
+_SRC22 = 'ESMA, EBA und EIOPA, Factsheet „Crypto-Betrug“, 2025'
+_M22 = ['Keine Geldwäsche-Regel will deine 12 Wörter',
+        'Wer die 12 Wörter hat, hat dein Geld',
+        'Ein Gesetz in der Nachricht ist ein Druckmittel',
+        'Seriöse Firmen fragen nie nach Sicherheitscodes',
+        'Im Zweifel: Chat zu, Anbieter über eigene Wege fragen']
+POSTS[22] = dict(
+    format='Nischenmythos entlarven',
+    thema='Mythos: Wegen neuer Geldwäscheregeln musst du deine Wallet verifizieren (Elena, Markus, Leon, Sabine, falscher AML-Supporter, ESMA-Factsheet)',
+    slides=lambda: [
+        s_hook('„Neue Geldwäsche-Regeln: Verifiziere deine Wallet.“', label='MYTHOS',
+               sub='4 Menschen aus meiner Community glaubten diesen Satz. Bei <em>allen 4</em> war danach das Geld weg.',
+               cue='Was genau die vier erlebt haben'),
+        s_proof(big='4 von 4', big_sub='Elena, Markus, Leon und Sabine (Namen geändert) gaben einem „AML-Supporter“ ihre Seed-Phrase. Danach war das Geld weg.',
+                cue='Warum die Nachricht so echt klang'),
+        s_point(1, 'Das Gesetz als Köder', 'AML heißt Kampf gegen Geldwäsche. Der „Supporter“ schrieb von neuen Regeln. Ein Gesetz im Rücken wirkt amtlich. Genau darum nutzen Betrüger es.',
+                cue='Der 2. Punkt entscheidet alles'),
+        s_point(2, 'Die 12 Wörter sind der Schlüssel', 'Die Seed-Phrase ist kein Ausweis. Sie ist der Schlüssel zu deiner Wallet. Wer sie kennt, kann dein Geld bewegen. Von überall.',
+                source=_SRC22, cue='Der Satz der EU-Aufsicht dazu'),
+        s_proof(quote='Seriöse Unternehmen fragen nie nach Ihren Passwörtern oder Sicherheitscodes per E-Mail, SMS oder Telefon.',
+                quote_from='ESMA, EBA und EIOPA, Factsheet „Crypto-Betrug“, 2025',
+                label='WAS STIMMT', cue='Dein Test in 5 Sekunden'),
+        s_point('Ergebnis', 'Mein 5-Sekunden-Test',
+                'Will jemand meine 12 Wörter? Dann ist es Betrug. Egal welcher Name, welches Logo, welches Gesetz. Ich antworte nie und schließe den Chat.',
+                cue='Dein Merkzettel'),
+        s_memo(_M22),
+        s_cta(_CTA22)],
+    alt=['Mythos: Neue Geldwäsche-Regeln, verifiziere deine Wallet. 4 Menschen aus meiner Community glaubten diesen Satz, bei allen 4 war danach das Geld weg',
+         'Beleg: 4 von 4. Elena, Markus, Leon und Sabine, Namen geändert, gaben einem AML-Supporter ihre Seed-Phrase. Danach war das Geld weg',
+         'Punkt 1, das Gesetz als Köder: AML heißt Kampf gegen Geldwäsche. Der Supporter schrieb von neuen Regeln. Ein Gesetz im Rücken wirkt amtlich, genau darum nutzen Betrüger es',
+         'Punkt 2, die 12 Wörter sind der Schlüssel: Die Seed-Phrase ist kein Ausweis, sie ist der Schlüssel zu deiner Wallet. Wer sie kennt, kann dein Geld bewegen, von überall. Quelle: ESMA, EBA und EIOPA, Factsheet Crypto-Betrug, 2025',
+         'Was stimmt: Seriöse Unternehmen fragen nie nach Ihren Passwörtern oder Sicherheitscodes per E-Mail, SMS oder Telefon. ESMA, EBA und EIOPA, Factsheet Crypto-Betrug, 2025',
+         'Ergebnis, mein 5-Sekunden-Test: Will jemand meine 12 Wörter, dann ist es Betrug. Egal welcher Name, welches Logo, welches Gesetz. Ich antworte nie und schließe den Chat',
+         'Merkzettel: ' + '; '.join(_M22),
+         _CTA22],
+    caption=('Keine Geldwäsche-Regel der Welt will deine 12 Wörter. Keine einzige. Nie.\n\n'
+             'Der Mythos: Wegen neuer Geldwäsche-Regeln musst du deine Wallet aktualisieren und verifizieren.\n\n'
+             'Vier Menschen aus meiner Community haben genau das gelesen. Elena, Markus, Leon und Sabine (Namen geändert). Ein angeblicher „AML-Supporter“ schrieb ihnen. AML heißt Kampf gegen Geldwäsche. Er verlangte ihre Seed-Phrase. Alle vier gaben sie heraus. Danach war das Geld weg.\n\n'
+             'Warum das so gut funktioniert:\n'
+             '– Ein Gesetz in der Nachricht wirkt amtlich. Wer will schon Ärger mit Geldwäsche-Regeln?\n'
+             '– Die Seed-Phrase ist kein Ausweis. Sie ist der Schlüssel zu deiner Wallet. Laut EU-Aufsicht kann jeder, der Zugriff auf diese Informationen hat, die Kontrolle über deine Krypto übernehmen (Quelle: ESMA, EBA und EIOPA, Factsheet „Crypto-Betrug“, 2025).\n'
+             '– Im selben Factsheet steht: „Seriöse Unternehmen fragen nie nach Ihren Passwörtern oder Sicherheitscodes per E-Mail, SMS oder Telefon.“\n\n'
+             'Mein 5-Sekunden-Test: Will jemand meine 12 Wörter? Dann ist es Betrug. Egal welcher Name, welches Logo, welches Gesetz.\n\n'
+             'Dein Merkzettel:\n' + ''.join('– %s\n' % x for x in _M22) + '\n'
+             'Für jeden Krypto-Anfänger, der Bitcoin in einer eigenen Wallet statt auf der Börse hat und sich vor Betrug schützen will.\n\n'
+             'Hat dir schon mal jemand geschrieben, deine Wallet müsse verifiziert werden? Schreib Ja oder Nein in die Kommentare.\n\n'
+             + _CTA22 + '\n\n' + _HT7))
