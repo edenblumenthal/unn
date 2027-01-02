@@ -1863,5 +1863,10 @@
     "file": "pdi-20270102T040534Z-iran-wohnhaeuser-fuehrung.json",
     "message_id": 4210,
     "sent_at": "2027-01-02T04:08:16.831275+00:00"
+  },
+  "2027-01-02-trump-khamenei-50-50": {
+    "file": "pdi-20270102T050517Z-trump-khamenei-50-50.json",
+    "message_id": 4211,
+    "sent_at": "2027-01-02T05:09:15.014056+00:00"
   }
 }
