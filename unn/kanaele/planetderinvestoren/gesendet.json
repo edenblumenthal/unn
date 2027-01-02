@@ -1838,5 +1838,10 @@
     "file": "pdi-20270101T220538Z-bitcoin-48300-jahresstart.json",
     "message_id": 4205,
     "sent_at": "2027-01-01T22:06:35.114442+00:00"
+  },
+  "2027-01-02-usa-israel-angriffe-iran": {
+    "file": "pdi-20270102T000701Z-usa-israel-angriffe-iran.json",
+    "message_id": 4206,
+    "sent_at": "2027-01-02T00:08:04.473270+00:00"
   }
 }
