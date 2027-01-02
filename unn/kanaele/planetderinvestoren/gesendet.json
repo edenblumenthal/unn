@@ -1903,5 +1903,10 @@
     "file": "pdi-20270102T100500Z-oel-wochenende-8-prozent.json",
     "message_id": 4218,
     "sent_at": "2027-01-02T10:08:14.535236+00:00"
+  },
+  "2027-01-02-us-botschaften-riad-bagdad": {
+    "file": "pdi-20270102T110506Z-us-botschaften-riad-bagdad.json",
+    "message_id": 4219,
+    "sent_at": "2027-01-02T11:05:35.728662+00:00"
   }
 }
