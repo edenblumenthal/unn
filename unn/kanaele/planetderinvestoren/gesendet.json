@@ -1873,5 +1873,10 @@
     "file": "pdi-20270102T050524Z-usa-moab-iran-insel.json",
     "message_id": 4212,
     "sent_at": "2027-01-02T05:13:21.851914+00:00"
+  },
+  "2027-01-02-fordow-getroffen": {
+    "file": "pdi-20270102T060518Z-fordow-getroffen.json",
+    "message_id": 4213,
+    "sent_at": "2027-01-02T06:06:17.731177+00:00"
   }
 }
