@@ -25,3 +25,4 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 19 | 06.01.2027 19:46 | Aufzählung | Vier Dinge, die echt aussahen (Wallet-App, Influencer-Coin, Cloud-Mining, Netzwerkgebühr) |  | ja
 - 20 | 07.01.2027 19:33 | Chat-Bild plus Damals–Heute | Falscher Community Support in einer Krypto-Gruppe (Lena) | facebook/f-20.png | ja
 - 21 | 08.01.2027 19:42 | Nischenmythos | „Vor der Auszahlung fällt eben eine Gebühr an“ (Netzwerkgebühr, Verbraucherzentrale) |  | ja
+- 22 | 09.01.2027 19:47 | FAQ | „Wie viel Geld brauche ich für den Start?“ (10 $ Köder-Wallet, 70.000 $ Wallet-App) |  | ja

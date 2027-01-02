@@ -46,3 +46,5 @@ Format der Zeilen: `- N | TT.MM.JJJJ HH:MM | <Format> | <Thema> | <Bildpfad oder
 - 40 | 07.01.2027 18:39 | Geschichte | Anrufer will Seed-Phrase zum Synchronisieren |  | Sicherheit | Fall | Zahlen: Rotation
 - 41 | 08.01.2027 09:16 | Nischenmythos | Selbstgebaute Token USDTS und USDCF |  | Betrug | These | Zahlen: Stellschraube merkmal=Nutzwert zum Aufheben
 - 42 | 08.01.2027 18:43 | Aufzählung | Panikverkauf Ende 2024 |  | Psychologie | Story | Zahlen: Rotation
+- 43 | 09.01.2027 09:34 | FAQ | Cloud-Mining mit festen Renditen (4.000 bis 5.000 $) |  | Betrug | These | Zahlen: Stellschraube merkmal=Nutzwert zum Aufheben
+- 44 | 09.01.2027 19:08 | Chat-Bild | Netzwerkgebühr beim Fake-Trader, drei Begründungen an eine Solana-Adresse | threads/t-44.png | Betrug | Fall | Zahlen: Rotation
