@@ -1853,5 +1853,10 @@
     "file": "pdi-20270102T020517Z-iran-raketen-israel-notstand.json",
     "message_id": 4208,
     "sent_at": "2027-01-02T02:06:10.387720+00:00"
+  },
+  "2027-01-02-jalili-getoetet": {
+    "file": "pdi-20270102T030459Z-jalili-getoetet.json",
+    "message_id": 4209,
+    "sent_at": "2027-01-02T03:07:15.329449+00:00"
   }
 }
